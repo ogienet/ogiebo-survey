@@ -1,0 +1,36 @@
+tic,period_d,reported_by,note
+158563959,6.473799,"Lastovka et al. 2026, arXiv:2610.28518",their table gives 6.0000 days; the same dips return every 6.4738 days in our data
+160551250,2.639149,"Lastovka et al. 2026, arXiv:2610.28518",
+160601892,2.310257,"Lastovka et al. 2026, arXiv:2610.28518",
+198178835,1.811477,"Lastovka et al. 2026, arXiv:2610.28518",
+198187999,3.8994,"Lastovka et al. 2026, arXiv:2610.28518",
+198355020,7.062013,"Lastovka et al. 2026, arXiv:2610.28518",
+198356466,3.312421,"Lastovka et al. 2026, arXiv:2610.28518",
+198381906,4.366441,"Lastovka et al. 2026, arXiv:2610.28518",
+198392766,7.609441,"Lastovka et al. 2026, arXiv:2610.28518",
+198556042,4.362136,"Lastovka et al. 2026, arXiv:2610.28518",their table gives 4.0000 days and a false-positive probability of 1; the same dips return every 4.3621 days in our data
+207501179,5.579368,"Lastovka et al. 2026, arXiv:2610.28518",
+219775604,2.119157,"Lastovka et al. 2026, arXiv:2610.28518",also found by the first three surveys; Kostov et al. 2025 list it as an eclipsing binary
+219789029,7.520601,"Lastovka et al. 2026, arXiv:2610.28518",
+219799142,2.5393,"Lastovka et al. 2026, arXiv:2610.28518",
+219854818,3.059471,"Lastovka et al. 2026, arXiv:2610.28518",Kostov et al. 2025 list it as an eclipsing binary
+230135119,3.917283,"Lastovka et al. 2026, arXiv:2610.28518",
+233008520,3.37456,"Lastovka et al. 2026, arXiv:2610.28518",
+233198793,5.604022,"Lastovka et al. 2026, arXiv:2610.28518",
+236763819,3.9537,"Lastovka et al. 2026, arXiv:2610.28518",
+237096618,2.352178,"Lastovka et al. 2026, arXiv:2610.28518",
+237100982,6.416355,"Lastovka et al. 2026, arXiv:2610.28518",Kostov et al. 2025 list it as an eclipsing binary
+287151358,1.454234,"Lastovka et al. 2026, arXiv:2610.28518",also found by the first three surveys; Kostov et al. 2025 list it as an eclipsing binary
+356735570,1.678702,"Lastovka et al. 2026, arXiv:2610.28518",also in the LessWrong post of jonathanbreitg
+376847407,8.13138,"Lastovka et al. 2026, arXiv:2610.28518",
+288133137,3.457887,"Benoit 2026, doi:10.5281/zenodo.24151900",Kostov et al. 2025 list it as an eclipsing binary
+401320412,3.37774,"Benoit 2026, doi:10.5281/zenodo.24342152",
+21015230,4.477844,"Benoit 2026, doi:10.5281/zenodo.24620999",
+165311940,3.234904,"jonathanbreitg 2026, LessWrong, https://www.lesswrong.com/posts/kdybMpcFJ5iwCDJsd/how-i-discovered-an-exoplanet-and-the-science-apocalypse",
+224608257,6.812063,"jonathanbreitg 2026, LessWrong, https://www.lesswrong.com/posts/kdybMpcFJ5iwCDJsd/how-i-discovered-an-exoplanet-and-the-science-apocalypse","also in the table of Lastovka et al. 2026, with a period of 7.0000 days"
+258509677,6.760567,"jonathanbreitg 2026, LessWrong, https://www.lesswrong.com/posts/kdybMpcFJ5iwCDJsd/how-i-discovered-an-exoplanet-and-the-science-apocalypse",
+274809983,1.7634,"dhillonv10 2026, https://skydex.org/tic-274809983-01",
+309964948,3.4163,"dhillonv10 2026, https://skydex.org/tic-309964948-01",the first three surveys met it at a third of its period
+459868484,3.809212,"dhillonv10 2026, https://skydex.org/tic-459868484-01",
+467362681,2.501656,"Gaia Collaboration 2026, arXiv:2612.15775",
+453353493,5.46757,"Brzozowiec 2026, doi:10.5281/zenodo.25285736",passes all eight tests

@@ -47,3 +47,35 @@ tic,our_period_d,passed_our_tests,same_star,published_by,source,note
 242942527,1.396456,no,no,Crossfield et al. 2016 (K2),https://ui.adsabs.harvard.edu/abs/2016ApJS..226....7C/abstract,"EPIC 210666756.01, 8 arcseconds away"
 640392006,1.39645,no,no,Crossfield et al. 2016 (K2),https://ui.adsabs.harvard.edu/abs/2016ApJS..226....7C/abstract,"EPIC 210666756.01, 2 arcseconds away"
 101306786,0.732633,no,no,Aggarwal 2026,https://doi.org/10.5281/zenodo.24440416,"candidate on TIC 101306789, 39 arcseconds away"
+158563959,6.473799,automatic round only,yes,Lastovka et al. 2026,https://arxiv.org/abs/2610.28518,their table gives 6.0000 days; the same dips return every 6.4738 days in our data
+160551250,2.639149,automatic round only,yes,Lastovka et al. 2026,https://arxiv.org/abs/2610.28518,
+160601892,2.310257,automatic round only,yes,Lastovka et al. 2026,https://arxiv.org/abs/2610.28518,
+198178835,1.811477,automatic round only,yes,Lastovka et al. 2026,https://arxiv.org/abs/2610.28518,
+198187999,3.8994,automatic round only,yes,Lastovka et al. 2026,https://arxiv.org/abs/2610.28518,
+198355020,7.062013,automatic round only,yes,Lastovka et al. 2026,https://arxiv.org/abs/2610.28518,
+198356466,3.312421,automatic round only,yes,Lastovka et al. 2026,https://arxiv.org/abs/2610.28518,
+198381906,4.366441,automatic round only,yes,Lastovka et al. 2026,https://arxiv.org/abs/2610.28518,
+198392766,7.609441,automatic round only,yes,Lastovka et al. 2026,https://arxiv.org/abs/2610.28518,
+198556042,4.362136,automatic round only,yes,Lastovka et al. 2026,https://arxiv.org/abs/2610.28518,their table gives 4.0000 days and a false-positive probability of 1; the same dips return every 4.3621 days in our data
+207501179,5.579368,automatic round only,yes,Lastovka et al. 2026,https://arxiv.org/abs/2610.28518,
+219789029,7.520601,automatic round only,yes,Lastovka et al. 2026,https://arxiv.org/abs/2610.28518,
+219799142,2.5393,automatic round only,yes,Lastovka et al. 2026,https://arxiv.org/abs/2610.28518,
+219854818,3.059471,automatic round only,yes,Lastovka et al. 2026,https://arxiv.org/abs/2610.28518,Kostov et al. 2025 list it as an eclipsing binary
+230135119,3.917283,automatic round only,yes,Lastovka et al. 2026,https://arxiv.org/abs/2610.28518,
+233008520,3.37456,automatic round only,yes,Lastovka et al. 2026,https://arxiv.org/abs/2610.28518,
+233198793,5.604022,automatic round only,yes,Lastovka et al. 2026,https://arxiv.org/abs/2610.28518,
+236763819,3.9537,automatic round only,yes,Lastovka et al. 2026,https://arxiv.org/abs/2610.28518,
+237096618,2.352178,automatic round only,yes,Lastovka et al. 2026,https://arxiv.org/abs/2610.28518,
+237100982,6.416355,automatic round only,yes,Lastovka et al. 2026,https://arxiv.org/abs/2610.28518,Kostov et al. 2025 list it as an eclipsing binary
+356735570,1.678702,automatic round only,yes,Lastovka et al. 2026,https://arxiv.org/abs/2610.28518,also in the LessWrong post of jonathanbreitg
+376847407,8.13138,automatic round only,yes,Lastovka et al. 2026,https://arxiv.org/abs/2610.28518,
+288133137,3.457887,automatic round only,yes,Benoit 2026,https://doi.org/10.5281/zenodo.24151900,Kostov et al. 2025 list it as an eclipsing binary
+401320412,3.37774,automatic round only,yes,Benoit 2026,https://doi.org/10.5281/zenodo.24342152,
+21015230,4.477844,automatic round only,yes,Benoit 2026,https://doi.org/10.5281/zenodo.24620999,
+165311940,3.234904,automatic round only,yes,"jonathanbreitg 2026, LessWrong",https://www.lesswrong.com/posts/kdybMpcFJ5iwCDJsd/how-i-discovered-an-exoplanet-and-the-science-apocalypse,
+224608257,6.812063,automatic round only,yes,"jonathanbreitg 2026, LessWrong",https://www.lesswrong.com/posts/kdybMpcFJ5iwCDJsd/how-i-discovered-an-exoplanet-and-the-science-apocalypse,"also in the table of Lastovka et al. 2026, with a period of 7.0000 days"
+258509677,6.760567,automatic round only,yes,"jonathanbreitg 2026, LessWrong",https://www.lesswrong.com/posts/kdybMpcFJ5iwCDJsd/how-i-discovered-an-exoplanet-and-the-science-apocalypse,
+274809983,1.7634,automatic round only,yes,dhillonv10 2026,https://skydex.org/tic-274809983-01,
+459868484,3.809212,automatic round only,yes,dhillonv10 2026,https://skydex.org/tic-459868484-01,
+467362681,2.501656,automatic round only,yes,Gaia Collaboration 2026,https://arxiv.org/abs/2612.15775,
+453353493,5.46757,yes,yes,Brzozowiec 2026,https://doi.org/10.5281/zenodo.25285736,

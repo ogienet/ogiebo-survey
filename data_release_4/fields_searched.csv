@@ -1,0 +1,20 @@
+field,light_curves_searched,years_0.45_to_2.2_d_stars_checked,years_0.45_to_2.2_d_signals_passing_light_curve_cuts,years_0.45_to_2.2_d_already_listed_or_judged_before,years_0.45_to_2.2_d_unlisted_signals,years_2.2_to_10_d_stars_checked,years_2.2_to_10_d_signals_passing_light_curve_cuts,years_2.2_to_10_d_already_listed_or_judged_before,years_2.2_to_10_d_unlisted_signals
+sector 14 camera 3,285340,133,29,9,20,192,118,44,74
+sector 14 camera 4,170844,78,26,8,18,70,44,19,25
+sector 15 camera 2,1072657,933,357,29,328,708,395,56,339
+sector 15 camera 3,264079,130,37,14,23,165,94,32,62
+sector 15 camera 4,130254,43,19,8,11,54,38,18,20
+sector 16 camera 3,261373,106,32,10,22,149,82,31,51
+sector 16 camera 4,127352,42,19,13,6,57,35,23,12
+sector 17 camera 3,1237451,2133,875,43,832,1042,609,55,554
+sector 17 camera 4,372266,178,40,22,18,179,104,39,65
+sector 18 camera 4,367740,156,45,25,20,174,91,29,62
+sector 19 camera 3,455881,357,105,27,78,330,192,36,156
+sector 19 camera 4,365223,186,41,19,22,212,115,39,76
+sector 20 camera 4,371917,218,51,22,29,257,129,44,85
+sector 21 camera 4,372113,196,54,28,26,246,130,45,85
+sector 22 camera 4,365193,173,37,21,16,168,90,35,55
+sector 23 camera 4,370581,178,43,20,23,235,116,44,72
+sector 24 camera 4,1282238,1825,848,15,833,1087,649,60,589
+sector 25 camera 4,731829,757,280,27,253,431,244,37,207
+all 18 fields,8604331,7822,2938,360,2578,5756,3275,686,2589

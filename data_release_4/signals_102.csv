@@ -1,0 +1,103 @@
+name,tic,ra_deg,dec_deg,tess_mag,period_d,mid_dip_btjd,depth_pct,radius_rjup_first_estimate,planet_odds_pct,planet_odds_cautious_pct,outcome,found_by,first_seen_in
+Ogiebo-57,378293255,358.12153,60.83262,13.89,1.12306,1765.3073,0.73,1.53,100.0,100.0,"candidate, solid","new fields, years of 0.45 to 2.2 days",sector 17 camera 3
+Ogiebo-58,305859183,318.00564,65.29479,14.49,2.126482,1740.4853,1.9,1.15,94.9,75.5,"candidate, solid","new fields, years of 0.45 to 2.2 days",sector 17 camera 3
+Ogiebo-59,427588058,348.06495,71.69278,14.65,2.228884,1766.4621,1.55,1.09,94.6,75.6,"candidate, solid","new fields, years of 2.2 to 10 days",sector 17 camera 3
+Ogiebo-60,341873250,275.18519,73.24372,13.96,2.371626,1683.48,0.87,1.3,99.8,99.2,"candidate, solid","new fields, years of 2.2 to 10 days",sector 15 camera 3
+Ogiebo-61,147897925,164.82343,66.19601,13.57,3.042744,1685.7179,1.87,1.1,96.5,89.3,"candidate, solid","new fields, years of 2.2 to 10 days",sector 14 camera 4
+Ogiebo-62,379632242,34.2416,68.76908,14.34,3.060245,1793.0956,2.18,1.29,97.4,80.7,"candidate, solid","new fields, years of 2.2 to 10 days",sector 25 camera 4
+Ogiebo-63,198146616,210.03288,42.03773,13.71,3.12577,1740.2801,2.18,1.09,98.7,93.0,"candidate, solid","new fields, years of 2.2 to 10 days",sector 16 camera 4
+Ogiebo-64,407572708,3.33309,78.20067,15.06,3.521284,1791.9455,2.1,1.33,99.0,94.9,"candidate, solid","new fields, years of 2.2 to 10 days",sector 19 camera 3
+Ogiebo-65,431425445,356.38287,51.55415,13.59,3.568798,1765.6411,0.76,1.44,99.8,96.1,"candidate, solid","new fields, years of 2.2 to 10 days",sector 24 camera 4
+Ogiebo-66,315156720,347.22906,57.74425,13.53,3.663842,1765.7434,1.01,1.42,97.1,79.8,"candidate, solid","new fields, years of 2.2 to 10 days",sector 17 camera 3
+Ogiebo-67,377977800,352.13811,65.82753,13.74,3.823077,1765.8862,0.56,1.51,99.9,99.7,"candidate, solid","new fields, years of 2.2 to 10 days",sector 17 camera 3
+Ogiebo-68,314208677,319.00389,55.86972,14.36,4.144425,1713.8778,0.83,1.65,100.0,99.4,"candidate, solid","new fields, years of 2.2 to 10 days",sector 17 camera 3
+Ogiebo-69,383674218,278.98659,61.26772,14.22,4.2037,1714.184,0.68,1.08,92.0,72.7,"candidate, solid","new fields, years of 2.2 to 10 days",sector 15 camera 2
+Ogiebo-70,428776001,26.93311,81.10742,14.04,4.285174,1794.5354,1.35,1.06,93.6,78.7,"candidate, solid",second look at the earlier fields,sector 26 camera 4
+Ogiebo-71,427585725,346.07682,71.22383,15.05,4.64541,1768.3141,1.67,1.35,94.2,74.6,"candidate, solid","new fields, years of 2.2 to 10 days",sector 24 camera 4
+Ogiebo-72,428773526,26.26343,83.07304,14.1,4.895231,1791.5475,1.54,1.09,94.2,80.9,"candidate, solid","new fields, years of 2.2 to 10 days",sector 19 camera 3
+Ogiebo-73,285879503,309.52122,49.23005,13.93,4.944444,1714.198,0.99,1.7,99.6,78.1,"candidate, solid","new fields, years of 2.2 to 10 days",sector 15 camera 2
+Ogiebo-74,290082493,307.09563,53.65738,14.29,5.363409,1715.4058,2.42,1.14,96.6,88.9,"candidate, solid","new fields, years of 2.2 to 10 days",sector 15 camera 2
+Ogiebo-75,358825071,347.47258,70.21919,13.63,6.719557,1765.5035,1.39,0.98,98.3,86.6,"candidate, solid","new fields, years of 2.2 to 10 days",sector 17 camera 3
+Ogiebo-76,249674160,337.55811,51.56393,13.81,2.275065,1740.5126,0.8,1.34,98.6,91.8,"candidate, weak","new fields, years of 2.2 to 10 days",sector 17 camera 3
+Ogiebo-77,255875708,14.29567,62.11528,14.56,3.027498,1791.9491,1.33,1.03,92.7,73.2,"candidate, weak","new fields, years of 2.2 to 10 days",sector 24 camera 4
+Ogiebo-78,418291693,55.86073,75.91692,14.29,3.282969,1817.0972,1.08,1.43,99.6,95.4,"candidate, weak","new fields, years of 2.2 to 10 days",sector 19 camera 3
+Ogiebo-79,325056068,330.5335,52.3482,13.62,3.309083,1740.732,0.75,1.35,95.5,72.1,"candidate, weak","new fields, years of 2.2 to 10 days",sector 17 camera 3
+Ogiebo-80,148932571,188.95684,69.32404,14.49,3.600045,1684.9778,1.59,1.19,94.9,72.0,"candidate, weak","new fields, years of 2.2 to 10 days",sector 15 camera 4
+Ogiebo-81,188312369,308.18857,46.52939,13.68,3.90453,1711.803,0.64,1.33,99.7,98.6,"candidate, weak","new fields, years of 2.2 to 10 days",sector 15 camera 2
+Ogiebo-82,404714620,30.11808,15.24138,13.62,4.694587,2450.1691,2.16,1.14,97.6,90.4,"candidate, weak",second look at the earlier fields,sector 42 camera 3
+,189907694,95.77409,44.29267,13.76,1.264815,1843.7759,1.4,1.56,100.0,99.5,open: size uncertain by 28%,second look at the earlier fields,sector 20 camera 1
+,13389037,344.54881,63.07046,14.9,1.493575,1765.4829,0.81,1.45,99.8,98.8,open: noisy Gaia spectra fit two similar stars slightly better than one,"new fields, years of 0.45 to 2.2 days",sector 17 camera 3
+,336389250,334.17351,64.28051,14.54,1.527962,1739.4343,0.66,1.44,99.8,99.5,"open: hint of a second eclipse, hidden star not excluded",second look at the earlier fields,sector 18 camera 3
+,155873841,139.97779,67.51557,13.73,0.6401,1683.6058,2.45,1.79,98.6,91.6,rejected: two equal stars that circle each other in 1.2802 days,"new fields, years of 0.45 to 2.2 days",sector 14 camera 4
+,289970536,118.34115,81.82079,13.71,9.059035,1816.2405,1.16,1.09,97.2,88.6,"open: grazing, size uncertain by 20%","new fields, years of 2.2 to 10 days",sector 19 camera 3
+,367332770,333.95568,68.50917,14.58,3.493896,1765.2783,1.24,1.36,94.7,67.6,"open: good odds, but low cautious odds","new fields, years of 2.2 to 10 days",sector 24 camera 4
+,137607145,145.61903,82.99307,14.33,2.808489,1818.0812,1.3,1.17,92.6,65.2,"open: good odds, but low cautious odds","new fields, years of 2.2 to 10 days",sector 19 camera 3
+,354418752,348.01698,76.93928,14.41,6.907569,1818.4729,1.32,0.9,89.4,66.7,"open: good odds, but low cautious odds","new fields, years of 2.2 to 10 days",sector 19 camera 3
+,366678144,333.92703,74.03614,14.54,4.019421,1768.4613,1.25,1.03,86.7,61.3,"open: good odds, but low cautious odds","new fields, years of 2.2 to 10 days",sector 19 camera 3
+,468293311,7.02903,78.85655,14.71,3.313805,1791.9352,1.05,1.29,86.7,57.0,"open: good odds, but low cautious odds","new fields, years of 2.2 to 10 days",sector 24 camera 4
+,1978857393,305.94178,56.12947,14.9,2.092909,1683.5787,2.66,2.05,86.7,64.7,"open: good odds, but low cautious odds",second look at the earlier fields,sector 16 camera 2
+,159508245,246.73305,79.29871,13.78,6.541068,1715.2364,0.77,1.1,86.5,66.3,"open: good odds, but low cautious odds","new fields, years of 2.2 to 10 days",sector 15 camera 3
+,388383929,339.94123,54.19742,14.23,4.519835,1741.0014,1.54,1.6,84.8,50.5,"open: good odds, but low cautious odds","new fields, years of 2.2 to 10 days",sector 17 camera 3
+,1001109907,208.07643,48.07582,14.0,2.053735,1739.6756,2.58,1.12,83.4,36.3,"open: good odds, but low cautious odds",second look at the earlier fields,sector 22 camera 3
+,259100588,291.07783,69.31525,14.59,4.0844,1956.2244,1.45,1.09,83.2,54.8,"open: good odds, but low cautious odds",second look at the earlier fields,sector 24 camera 3
+,174907549,90.94022,40.70967,14.33,5.808374,1820.125,3.58,1.48,80.9,43.2,"open: good odds, but low cautious odds",second look at the earlier fields,sector 19 camera 1
+,411582424,329.10706,64.94176,14.56,3.791158,1740.6016,1.46,1.49,80.2,43.2,"open: good odds, but low cautious odds","new fields, years of 2.2 to 10 days",sector 17 camera 3
+,271252837,294.74314,47.21443,13.99,4.044327,1715.4544,0.97,1.39,79.6,46.0,"open: good odds, but low cautious odds","new fields, years of 2.2 to 10 days",sector 15 camera 2
+,402894675,303.13703,69.48901,14.38,5.040298,1767.9365,1.12,1.16,78.5,56.2,open: unclear,"new fields, years of 2.2 to 10 days",sector 17 camera 3
+,400336357,359.05105,64.30151,13.37,3.766934,1768.2217,0.95,1.69,77.7,28.2,open: unclear,"new fields, years of 2.2 to 10 days",sector 17 camera 3
+,233569851,282.05037,65.43003,14.88,3.673776,2392.6434,1.39,0.87,76.3,54.9,open: unclear,"new fields, years of 2.2 to 10 days",sector 16 camera 3
+,366678547,333.82572,74.52151,14.04,4.02017,1765.8357,1.36,1.44,74.6,53.8,open: unclear,"new fields, years of 2.2 to 10 days",sector 17 camera 3
+,269236258,350.14499,61.68785,14.85,2.872076,1766.82,1.6,1.55,72.2,32.6,open: unclear,"new fields, years of 2.2 to 10 days",sector 24 camera 4
+,367097657,340.24289,77.27425,14.66,2.893134,1766.5571,1.67,1.09,71.6,45.8,open: unclear,"new fields, years of 2.2 to 10 days",sector 17 camera 3
+,346304854,357.46498,58.18166,13.32,2.155268,1766.0775,0.47,1.21,70.9,35.5,open: unclear,"new fields, years of 0.45 to 2.2 days",sector 24 camera 4
+,233507158,270.34746,52.25645,14.26,5.220058,1872.887,1.48,1.38,69.7,37.6,open: unclear,"new fields, years of 2.2 to 10 days",sector 21 camera 4
+,469460976,307.85918,58.90128,14.79,7.135785,1711.9375,2.32,1.41,67.9,37.5,open: unclear,"new fields, years of 2.2 to 10 days",sector 15 camera 2
+,229399921,292.37144,62.78545,13.65,5.260157,1768.9946,0.59,0.77,66.3,43.5,open: unclear,"new fields, years of 2.2 to 10 days",sector 23 camera 4
+,456036356,340.46601,64.73953,14.9,6.796524,1765.5778,1.95,1.44,64.2,32.6,open: unclear,"new fields, years of 2.2 to 10 days",sector 17 camera 3
+,229615280,277.99236,74.27271,15.29,3.234478,1739.015,1.61,1.09,61.6,37.8,open: unclear,"new fields, years of 2.2 to 10 days",sector 16 camera 3
+,219466849,209.61733,73.75843,15.0,2.760768,1683.6853,1.98,1.25,60.6,40.1,open: unclear,"new fields, years of 2.2 to 10 days",sector 15 camera 4
+,335156745,332.26241,64.93412,15.02,2.209654,1739.4414,1.31,1.02,59.7,36.5,open: unclear,"new fields, years of 0.45 to 2.2 days",sector 17 camera 3
+,323054971,319.12379,77.89382,14.5,2.80703,1765.0849,1.33,1.14,59.4,36.6,open: unclear,"new fields, years of 2.2 to 10 days",sector 17 camera 3
+,441741808,260.06264,74.68648,15.27,3.10532,1684.256,3.39,1.03,59.3,25.4,open: unclear,"new fields, years of 2.2 to 10 days",sector 15 camera 3
+,436844687,40.41772,27.44192,14.81,3.661505,1794.0952,2.27,1.05,58.9,32.0,open: unclear,second look at the earlier fields,sector 18 camera 1
+,307776109,112.98508,46.86916,15.28,2.481696,1843.0256,1.94,0.93,56.8,41.0,open: unclear,second look at the earlier fields,sector 20 camera 1
+,256372553,298.55026,62.70918,13.64,8.980409,1850.3802,0.87,1.27,56.7,42.3,open: unclear,"new fields, years of 2.2 to 10 days",sector 20 camera 4
+,264303644,296.09279,67.66898,14.56,2.69087,1711.6968,1.86,1.2,51.8,53.2,open: unclear,"new fields, years of 2.2 to 10 days",sector 15 camera 2
+,269048363,349.3228,65.34048,14.63,2.949959,1766.6466,1.91,1.13,49.4,34.7,open: unclear,"new fields, years of 2.2 to 10 days",sector 24 camera 4
+,373057527,359.9606,72.44818,14.48,6.172893,1770.585,4.93,1.57,48.8,64.5,open: unclear,"new fields, years of 2.2 to 10 days",sector 24 camera 4
+,170928717,298.53643,36.51627,14.63,0.618816,1683.9654,1.69,1.61,46.2,17.9,open: unclear,second look at the earlier fields,sector 14 camera 1
+,297901513,55.38741,79.12069,14.73,3.158395,1986.1315,1.61,1.21,42.9,31.9,open: unclear,"new fields, years of 2.2 to 10 days",sector 25 camera 4
+,237286114,300.29415,73.22759,15.01,2.726871,1766.9199,1.93,1.04,41.6,27.3,open: unclear,"new fields, years of 2.2 to 10 days",sector 17 camera 4
+,416500078,120.00982,61.74712,14.04,6.501309,1844.0145,2.34,1.29,40.9,27.0,open: unclear,second look at the earlier fields,sector 20 camera 2
+,264076399,308.89057,82.24604,14.91,3.49997,1817.0965,2.17,1.01,36.5,52.1,open: unclear,"new fields, years of 2.2 to 10 days",sector 19 camera 3
+,235714438,254.10352,78.54993,14.4,4.513442,1816.9544,0.78,1.11,30.4,19.8,open: unclear,"new fields, years of 2.2 to 10 days",sector 19 camera 4
+,1271136343,258.41553,58.28798,14.22,4.956489,1686.6308,1.59,1.4,25.3,19.5,open: unclear,"new fields, years of 2.2 to 10 days",sector 21 camera 4
+,279204683,25.45513,69.32666,14.21,9.631482,1798.0745,2.08,1.9,20.4,6.4,open: unclear,"new fields, years of 2.2 to 10 days",sector 24 camera 4
+,377507722,341.84479,65.59153,14.72,3.528824,1767.5011,1.39,1.56,19.7,14.8,open: unclear,"new fields, years of 2.2 to 10 days",sector 17 camera 3
+,87208124,99.43146,29.22111,13.61,6.155153,1847.8313,1.83,0.86,12.3,24.2,planet odds below 20%,second look at the earlier fields,sector 20 camera 1
+,318070073,108.64892,53.65606,15.33,3.757663,1845.6218,2.5,1.77,11.7,4.8,planet odds below 20%,second look at the earlier fields,sector 20 camera 2
+,452623487,317.9659,29.41236,14.54,1.825517,1711.8628,1.56,1.8,11.7,2.6,planet odds below 20%,second look at the earlier fields,sector 15 camera 1
+,431450877,356.70435,52.21502,14.72,5.044022,1764.7481,5.59,1.8,8.9,3.2,planet odds below 20%,"new fields, years of 2.2 to 10 days",sector 24 camera 4
+,305563539,315.29877,65.29978,14.4,3.48733,1765.4372,1.2,1.66,8.7,6.2,planet odds below 20%,"new fields, years of 2.2 to 10 days",sector 17 camera 3
+,424733018,199.06185,20.22977,14.81,0.582333,1929.9022,3.03,1.42,7.0,4.8,planet odds below 20%,second look at the earlier fields,sector 23 camera 1
+,276985515,309.45837,59.48205,15.17,7.779985,1712.4625,2.63,1.83,5.0,1.8,planet odds below 20%,"new fields, years of 2.2 to 10 days",sector 15 camera 2
+,142307937,193.30838,62.20466,14.96,5.029714,1687.8872,3.96,1.33,1.6,1.6,planet odds below 20%,"new fields, years of 2.2 to 10 days",sector 14 camera 4
+,155639054,203.91938,81.90713,14.49,5.286104,1817.9952,2.74,1.69,0.9,0.4,planet odds below 20%,"new fields, years of 2.2 to 10 days",sector 19 camera 3
+,406630855,351.43693,71.20082,15.31,2.186733,1765.4865,3.09,1.96,0.5,0.1,planet odds below 20%,"new fields, years of 0.45 to 2.2 days",sector 17 camera 3
+,238769621,44.28457,47.4716,14.63,1.487836,1791.1545,1.62,1.87,0.2,0.1,planet odds below 20%,second look at the earlier fields,sector 18 camera 1
+,48022847,281.74632,52.87301,14.95,4.241557,1714.3439,2.18,1.68,0.1,1.2,planet odds below 20%,"new fields, years of 2.2 to 10 days",sector 15 camera 2
+,284066711,119.07844,53.17212,14.98,0.653207,1842.5707,1.15,0.94,0.1,0.1,planet odds below 20%,second look at the earlier fields,sector 20 camera 2
+,312484874,88.89012,34.09553,14.52,1.749196,1817.1106,1.18,1.78,0.1,0.1,planet odds below 20%,second look at the earlier fields,sector 19 camera 1
+,346561028,0.05022,54.65487,14.41,2.298685,1766.226,1.24,1.47,0.1,0.0,planet odds below 20%,"new fields, years of 2.2 to 10 days",sector 24 camera 4
+,9906693,110.69978,39.4741,15.05,1.143958,1843.068,1.55,1.28,0.0,0.0,planet odds below 20%,second look at the earlier fields,sector 20 camera 1
+,159051650,289.36449,47.31235,13.87,5.589568,1716.1791,0.74,1.37,0.0,1.4,planet odds below 20%,"new fields, years of 2.2 to 10 days",sector 15 camera 2
+,190071096,97.10251,44.99021,15.09,0.642306,1842.6906,3.23,1.5,0.0,0.0,planet odds below 20%,second look at the earlier fields,sector 20 camera 1
+,202218248,4.7058,50.17444,14.97,1.592137,1765.9724,5.87,2.11,0.0,0.0,planet odds below 20%,second look at the earlier fields,sector 17 camera 2
+,230227850,253.55829,48.21612,15.32,1.237099,1956.572,2.54,1.75,0.0,0.0,planet odds below 20%,second look at the earlier fields,sector 24 camera 2
+,233314439,300.94209,58.07803,14.88,0.725329,1683.5318,0.89,1.63,0.0,0.0,planet odds below 20%,"new fields, years of 0.45 to 2.2 days",sector 15 camera 2
+,283636177,348.40064,55.40257,14.8,4.934435,1767.3394,2.46,2.0,0.0,0.1,planet odds below 20%,"new fields, years of 2.2 to 10 days",sector 24 camera 4
+,314370238,346.18909,58.37186,14.55,0.96447,1764.783,1.3,2.06,0.0,0.0,planet odds below 20%,"new fields, years of 0.45 to 2.2 days",sector 24 camera 4
+,317267606,342.14901,56.08157,14.68,1.836601,1739.9204,3.31,1.97,0.0,0.0,planet odds below 20%,second look at the earlier fields,sector 16 camera 1
+,366042403,312.58115,53.90037,14.49,2.426473,1711.9139,1.74,1.9,0.0,0.0,planet odds below 20%,"new fields, years of 2.2 to 10 days",sector 15 camera 2
+,409861958,61.14374,43.69914,13.86,1.417931,1816.652,0.81,1.19,0.0,0.0,planet odds below 20%,second look at the earlier fields,sector 19 camera 1
+,445427254,14.89785,58.69782,14.44,0.686265,1765.3427,1.09,2.02,0.0,0.0,planet odds below 20%,"new fields, years of 0.45 to 2.2 days",sector 24 camera 4

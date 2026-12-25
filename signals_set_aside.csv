@@ -2,10 +2,10 @@ tic,period_d,status,reason
 157374301,1.93787,Open,"Passes the transit tests. The mass tests give 79 ± 45 Jupiter masses, close to the smallest stars. The star’s own spots may cause part of this."
 73247442,0.46415,Open,"An 11-hour signal. A planet this close to its star would be the most stretched one known. Alternate dips differ by 3.5σ, so a hidden pair of stars is more likely."
 16876271,1.05427,Open,"A small dip that would mean a planet of 0.5 Jupiter radii, between Neptune and Saturn in size. Only two TESS sectors cover it, and it is too shallow for ZTF."
-240154309,1.14934,Open,"Nearly grazing, so its size is uncertain by 26%."
-159849053,1.54777,Open,"Nearly grazing, so its size is uncertain by 29%."
-68898454,1.65577,Open,"Nearly grazing, so its size is uncertain by 35%."
-274928255,1.78947,Open,Nearly grazing. The companion could be anywhere from 1.2 to 3 Jupiter radii across.
+240154309,1.14934,Open,"Grazing, so its size is uncertain by 26%."
+159849053,1.54777,Open,"Grazing, so its size is uncertain by 29%."
+68898454,1.65577,Open,"Grazing, so its size is uncertain by 35%."
+274928255,1.78947,Open,Grazing. The companion could be anywhere from 1.2 to 3 Jupiter radii across.
 1400001899,1.25041,Open,Two red dwarfs 0.6 arcseconds apart. The data do not show which one dims.
 148203395,1.81697,Open,Two stars 0.4 arcseconds apart. The size of the companion depends on which one dims.
 138621360,1.48767,Open,"The dip belongs to a fainter star 10 arcseconds away, Gaia DR4 942473540238383104, which lies beyond the brightness limit of the survey."
@@ -32,4 +32,11 @@ tic,period_d,status,reason
 294499043,1.45015,Rejected,Depth changes with color.
 21536328,1.81901,Rejected,ZTF and Gaia disagree on the depth.
 395524530,4.41331,Rejected,"From Survey II. Found at 1.4711 days, but only every third dip is there. The dips are 7.6% deep, too deep for a planet."
-25034331,2.14122,Open,"From Survey III. Nearly grazing, so its size is uncertain by 55%."
+25034331,2.14122,Open,"From Survey III. Grazing, so its size is uncertain by 55%."
+453353493,5.46757,Published,"Reported by Brzozowiec (2026). Passes every test of the Ogiebo Survey IV. Like that report, we find the dip deeper in ZTF than in TESS, by 44 ± 15%. The star gives 90% of the light in its TESS pixels, so neighbors do not explain the difference."
+13389037,1.49359,Open,Its Gaia spectra are very noisy and fit two similar stars slightly better than one. The dips speak against such a pair.
+189907694,1.26482,Open,"Grazing, so its size is uncertain by 28%."
+289970536,9.05903,Open,"Grazing, so its size is uncertain by 20%."
+336389250,1.52796,Open,"Two similar stars fit slightly better than one, and the third check sees a hint of a second eclipse, at 3σ."
+367332770,3.49391,Open,"Passes the eight tests, but its cautious odds are 68%. The margin against a hidden pair is 8.7."
+155873841,0.64010,Rejected,The Gaia spectra show two equal stars that circle each other in 1.2802 days.
