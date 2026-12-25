@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite the paper that lists the find, and this repository. Where somebody else reported a find first, please cite them."
+title: "The Ogiebo Survey: giant planet candidates around faint stars in TESS data"
+abstract: "Tables, light curves and programs of a search for giant planets on close orbits in TESS data, checked with Gaia DR4 and ZTF. None of the finds is confirmed. Claude, an AI model made by Anthropic, ran the search and wrote the code and the texts."
+type: dataset
+authors:
+  - family-names: Peyton
+    given-names: Jason
+    orcid: "https://orcid.org/0009-0000-3123-2144"
+    affiliation: "Independent Researcher, Long Beach, California"
+repository-code: "https://github.com/ogienet/ogiebo-survey"
+url: "https://ogiebo.net"
+license: CC-BY-4.0
+date-released: 2026-12-24
+keywords:
+  - exoplanets
+  - transits
+  - hot Jupiters
+  - TESS
+  - Gaia
+preferred-citation:
+  type: article
+  title: "The Ogiebo Survey: 55 giant planet candidates around faint TESS stars"
+  authors:
+    - family-names: Peyton
+      given-names: Jason
+      orcid: "https://orcid.org/0009-0000-3123-2144"
+  journal: alphaXiv
+  year: 2026
+  month: 12
+  url: "https://www.alphaxiv.org/abs/2612.ogiebo-survey-55-giant-planet-candidates"
+  notes: "Preprint, not peer reviewed. The survey has more than one paper; please cite the one that lists the find."

@@ -19,6 +19,7 @@ This repository goes with the paper [The Ogiebo Survey: 55 giant planet candidat
 | Release | Date | What it holds |
 | --- | --- | --- |
 | Data Releases 1, 2 and 3 | December 24, 2026 | The Ogiebo Survey I, II and III: 43 camera fields, 20,950,821 light curves, 55 candidates |
+| Addition to Data Release 3 | December 24, 2026 | The star lists of the other seven northern fields, and the code for the planet odds |
 
 Later parts of the survey will be added here as new data releases. Published files are not changed without a note in this table.
 
@@ -65,7 +66,8 @@ Eleven northern fields from sectors 14 to 19. `fields_searched.csv` lists them.
 - `signals_52.csv`: the 52 signals that passed the automatic round, with their periods, planet odds and what became of each. The sizes and odds in it come from that round, before the final fits, so the sizes of the candidates differ a little from the paper.
 - `fields_searched.csv`: the number of light curves, flagged signals and unlisted repeating signals in each field. A star seen in two fields counts twice.
 - `transit_times.csv`, `single_dips.csv`, `second_check_by_sector.csv` and `third_check_results.csv`: the timing, the single dips, the second check and the third check. They also have TIC 25034331, which stays open.
-- `stars_checked_in_four_of_the_fields.csv` and `unlisted_signals_in_four_of_the_fields.csv`: every flagged star and what became of it, for sector 14 camera 2, sector 15 camera 1, sector 16 camera 2 and sector 18 camera 3. The other seven fields were searched on a second computer. Their lists, and the code for the planet odds, are in a separate file, `northern_fields_laptop.zip`, which the author can send.
+- `stars_checked_in_four_of_the_fields.csv` and `unlisted_signals_in_four_of_the_fields.csv`: every flagged star and what became of it, for sector 14 camera 2, sector 15 camera 1, sector 16 camera 2 and sector 18 camera 3.
+- `stars_checked_in_the_other_seven_fields.csv` and `unlisted_signals_in_the_other_seven_fields.csv`: the same for the seven fields that were searched on a second computer. The programs of that computer, and the code for the planet odds, are in `code/survey_3/second_computer/`. The paper calls these files `northern_fields_laptop.zip` and says that the author can send them. They are here now.
 
 ## Light curves
 
@@ -98,6 +100,18 @@ Eleven northern fields from sectors 14 to 19. `fields_searched.csv` lists them.
 - `minimum_mass_roche_mjup` is the lightest a planet of that size and orbit can be without losing gas to its star.
 - `axis_ratio_at_1_mjup` is a prediction for a planet of 1 Jupiter mass with Love number h2 = 1.5.
 - One Jupiter radius is 71,492 km.
+
+## The three surveys
+
+Jason Peyton's three sky surveys are published in the same places: papers on alphaXiv, data [here on GitHub](https://github.com/ogienet), and every find on a wall of [ogiebo.net](https://ogiebo.net).
+
+| Survey | What it looks for | Data | Papers |
+| --- | --- | --- | --- |
+| Ogiebo Survey | Giant planets that circle close to faint stars | [ogiebo-survey](https://github.com/ogienet/ogiebo-survey) | [I to III](https://www.alphaxiv.org/abs/2612.ogiebo-survey-55-giant-planet-candidates), [IV](https://www.alphaxiv.org/abs/2612.ogiebo-survey-iv-26-giant-planet-candidates) |
+| Marion Survey | Small, rocky planets, best of all with mild light | [marion-survey](https://github.com/ogienet/marion-survey) | [I](https://www.alphaxiv.org/abs/2612.marion-survey-rocky-planet-candidates), [II](https://www.alphaxiv.org/abs/2612.marion-survey-ii-orange-and-sun-like-stars-k2), [III](https://www.alphaxiv.org/abs/2612.marion-survey-iii-faint-planets-long-years-k2) |
+| Peyton Survey | Oddities: stars, galaxies, radio light and spacecraft pictures that fit no pattern | [peyton-survey](https://github.com/ogienet/peyton-survey) | [I](https://www.alphaxiv.org/abs/2612.peyton-survey-unseen-lens-dusty-star-oddities), [II](https://www.alphaxiv.org/abs/2612.peyton-survey-2-euclid-ring-galaxies), [III](https://www.alphaxiv.org/abs/2612.peyton-survey-3-ugc-3911-lobes-silk-nebula) |
+
+**To cite a find,** give its number and the paper that lists it. `CITATION.cff` has the details, and GitHub shows them under "Cite this repository".
 
 ## Sources
 
