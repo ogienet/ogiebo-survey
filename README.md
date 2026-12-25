@@ -2,7 +2,7 @@
 
 This repository goes with the paper [The Ogiebo Survey: 55 giant planet candidates around faint TESS stars](https://www.alphaxiv.org/abs/2612.ogiebo-survey-55-giant-planet-candidates), posted on alphaXiv on December 24, 2026. It matches version 2 of the paper.
 
-**These are candidates, not confirmed planets.** No candidate has a measured mass, and no astronomer has reviewed the work yet. By our own estimate about 7 to 15 of the 55 are not planets.
+**These are candidates, not confirmed planets.** No candidate has a measured mass, and no professional astronomer has reviewed the work yet. By our own estimate about 7 to 15 of the 55 are not planets.
 
 **48 of the 55 are new.** Others reported the other seven first, and we found them on our own: Ogiebo-11, 15, 25, 45 and 51 by dhillonv10 on [SkyDex](https://skydex.org) (December 18 to 24, 2026), and Ogiebo-22 and 47 by jonathanbreitg in a [LessWrong post](https://www.lesswrong.com/posts/kdybMpcFJ5iwCDJsd/how-i-discovered-an-exoplanet-and-the-science-apocalypse) (October 20, 2026). The `new` and `first_reported_by` columns in `candidates.csv` show them.
 
