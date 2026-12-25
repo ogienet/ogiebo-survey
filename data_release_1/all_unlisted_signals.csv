@@ -1,0 +1,797 @@
+tic,ra_deg,dec_deg,tess_mag,period_d,epoch_btjd,depth_ppm,part,first_failed_test_or_result
+3697354,127.66681,28.41417,14.68,1.461333,1872.1959,6180.0,sectors 42 and 46,"Known binary, blended or poorly fitted star"
+4132879,114.29575,32.84057,14.32,0.516158,1842.7124,7230.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+4194005,114.76591,32.32557,13.39,0.901291,1843.3297,51270.0,sectors 42 and 46,"Known binary, blended or poorly fitted star"
+4248380,115.41517,32.53091,13.59,1.420551,1842.8377,29880.0,sectors 20-23,"Known binary, blended or poorly fitted star"
+4608252,118.09642,33.79275,14.85,1.965005,1843.9733,29060.0,sectors 20-23,"Known binary, blended or poorly fitted star"
+4699958,181.75916,25.5049,14.0,1.391811,1903.4967,38920.0,sectors 20-23,Dip shape does not fit a planet
+5359503,269.90467,15.49499,14.43,1.467311,2011.1186,19990.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+5672515,32.83077,27.92481,14.52,1.377036,1791.5322,14800.0,neighboring fields,"Passed every test, and new"
+6996821,126.38284,13.59572,14.53,0.575221,2500.9147,6320.0,sectors 42 and 46,Dip not proven to be on this star
+7778636,274.37023,46.37393,14.27,1.571901,1683.9568,16200.0,neighboring fields,Dip shape does not fit a planet
+8671962,248.5327,34.70486,14.37,1.568599,1957.1236,13830.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+9058809,222.07506,35.48473,15.13,1.577788,1931.7585,26070.0,sectors 20-23,Dip not proven to be on this star
+9067086,222.69393,32.19254,14.19,0.529727,1930.3333,2560.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+9232960,117.41378,38.53932,14.71,0.819759,1842.5837,23630.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+9527423,258.6323,31.57448,13.87,0.605695,1983.8476,5720.0,neighboring fields,Depth changes with color
+9884089,110.53009,38.69074,14.84,1.115714,1843.4648,17970.0,sectors 20-23,"Known binary, blended or poorly fitted star"
+9906693,110.69978,39.4741,15.05,1.143945,1843.0687,15120.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+10021488,123.51974,37.0662,13.31,1.185071,1843.419,10830.0,sectors 20-23,"Known binary, blended or poorly fitted star"
+10024502,123.5591,36.52262,15.12,0.552519,1842.7211,29520.0,sectors 20-23,Depth changes with color
+10059391,133.64038,49.14279,14.56,1.690422,1873.4174,19380.0,sectors 20-23,"Passed every test, and new"
+10271289,267.17115,31.27458,14.29,1.529788,1984.362,20850.0,neighboring fields,"Known binary, blended or poorly fitted star"
+12820761,337.75829,-12.53882,14.82,0.752992,2448.0308,21460.0,sectors 42 and 46,"No dip on this star in Gaia, or data unclear"
+14281746,104.70159,54.26031,15.18,1.379771,1843.5865,31940.0,sectors 20-23,Dip not proven to be on this star
+14442166,110.66437,14.77703,14.92,1.274894,1491.8841,5450.0,sectors 42 and 46,"Known binary, blended or poorly fitted star"
+14494750,110.96508,12.82291,13.5,2.078158,1492.0694,2280.0,sectors 42 and 46,Dip not proven to be on this star
+14565713,111.34563,14.4463,14.06,0.964731,1492.4441,25720.0,sectors 42 and 46,"Known binary, blended or poorly fitted star"
+14614079,111.6049,12.93023,13.34,1.333514,1492.8746,12930.0,sectors 42 and 46,"Known binary, blended or poorly fitted star"
+14826370,179.45674,12.16891,15.19,0.989866,1900.5482,23280.0,sectors 20-23,"Passed every test, and new"
+15574832,15.97952,28.50182,14.03,1.217082,1765.6564,12940.0,neighboring fields,"Known binary, blended or poorly fitted star"
+16278393,115.71083,17.87596,14.88,2.07802,2501.9416,16220.0,sectors 42 and 46,Dip shape does not fit a planet
+16322358,115.64091,12.42316,14.22,1.113659,1492.3795,2630.0,sectors 42 and 46,"Known binary, blended or poorly fitted star"
+16645476,106.26399,38.13758,13.35,1.750118,1843.7166,3440.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+16651349,106.46238,36.16379,14.88,1.735048,1843.4221,20080.0,sectors 20-23,Depth changes with color
+16876271,158.88972,39.78594,13.34,1.054284,1871.5191,2250.0,sectors 20-23,Dip not proven to be on this star
+17141989,144.47472,38.71508,15.17,1.076957,1871.9937,22240.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+17141990,144.46925,38.71554,13.96,1.076954,1871.9894,9340.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+17569715,244.3381,32.11926,15.19,0.816344,1955.949,6820.0,neighboring fields,"Alternate dips differ, or a second eclipse"
+17666398,193.65435,36.54495,13.62,0.596578,1903.5173,4040.0,sectors 20-23,"Known binary, blended or poorly fitted star"
+18846251,176.97876,39.77586,15.2,1.942153,1903.7937,26940.0,sectors 20-23,Dip shape does not fit a planet
+20299973,228.4846,39.03835,15.2,1.907876,1931.9485,25940.0,sectors 20-23,Too deep or too large for a planet
+20931688,27.04477,33.27676,14.15,0.934195,1765.2808,4230.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+21536328,164.94887,36.83753,14.54,1.819026,1902.6516,18640.0,sectors 20-23,Depth changes with color
+22201684,269.7639,31.79448,15.14,1.219412,2010.8814,13590.0,neighboring fields,Dip shape does not fit a planet
+22201687,269.76443,31.79344,14.47,1.219421,2010.875,13080.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+23793608,209.48314,38.45173,14.07,2.088972,1931.1338,7320.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+24056584,276.34617,30.9955,13.83,1.343679,2011.0012,19780.0,neighboring fields,Too deep or too large for a planet
+25897383,50.93055,21.80991,15.17,0.486879,2447.8077,6670.0,sectors 42 and 46,"No dip on this star in Gaia, or data unclear"
+26774616,111.25388,29.82051,14.66,1.318048,1842.9608,12730.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+26830844,112.1552,28.87294,15.3,1.755136,1843.1353,4820.0,sectors 42 and 46,"No dip on this star in Gaia, or data unclear"
+26831618,112.17138,27.34282,14.73,1.658552,2501.0122,12870.0,sectors 42 and 46,Dip shape does not fit a planet
+26925342,149.40975,21.22434,13.76,1.580703,1871.7904,21850.0,sectors 20-23,"Known binary, blended or poorly fitted star"
+27001309,151.02265,20.02902,15.34,0.594536,1871.0363,12730.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+27549237,122.94675,15.51031,15.15,0.97761,2500.5311,2680.0,sectors 42 and 46,Dip not proven to be on this star
+27551444,123.10011,14.87003,14.25,0.8078,2500.2585,32540.0,sectors 42 and 46,"No dip on this star in Gaia, or data unclear"
+27649683,123.32885,12.61501,13.68,1.096544,1492.4439,2210.0,sectors 42 and 46,Dip not proven to be on this star
+27901845,279.09269,33.94202,14.04,1.67006,2011.1544,12010.0,neighboring fields,"Known binary, blended or poorly fitted star"
+28188036,210.70591,24.47598,13.57,1.848454,1931.3663,9230.0,sectors 20-23,"Known binary, blended or poorly fitted star"
+28237917,222.1214,38.93814,13.79,0.691408,1928.9031,4680.0,neighboring fields,"Known binary, blended or poorly fitted star"
+28638278,282.65521,33.85951,14.21,1.821836,1684.3698,11860.0,neighboring fields,"Passed, but already published"
+28690819,26.58687,40.20661,14.04,1.414836,1791.8929,9350.0,neighboring fields,"Known binary, blended or poorly fitted star"
+28759864,27.0215,40.5095,14.16,0.94365,1791.4946,14020.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+29289821,237.82671,41.71328,15.06,1.600977,1956.9732,13140.0,neighboring fields,"Passed every test, and new"
+34687338,45.37998,24.21259,14.82,0.506124,1791.1359,6560.0,sectors 42 and 46,Too deep or too large for a planet
+34857049,47.07707,26.59934,15.28,1.803223,2448.3527,18530.0,sectors 42 and 46,"Known binary, blended or poorly fitted star"
+34860121,47.2221,29.56313,14.27,1.820546,1790.8319,24900.0,sectors 42 and 46,Too deep or too large for a planet
+36646304,342.96243,-6.10549,13.77,1.493266,2448.6368,8450.0,sectors 42 and 46,Dip shape does not fit a planet
+38214078,107.96634,38.74342,14.84,0.995618,1843.1061,33540.0,sectors 20-23,"Known binary, blended or poorly fitted star"
+41714474,232.46122,37.16996,14.09,0.662535,1956.456,5280.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+44313400,267.01021,15.93769,14.02,0.662133,2010.6782,10180.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+44528709,267.56338,16.50293,15.0,0.815335,2010.7572,11120.0,neighboring fields,Depth changes with color
+47521439,278.11694,48.58364,14.53,0.969045,1983.7342,21680.0,neighboring fields,"Alternate dips differ, or a second eclipse"
+47523870,278.35526,50.98244,15.08,1.059934,1684.1435,9910.0,neighboring fields,Dip shape does not fit a planet
+51264347,110.91432,54.35192,14.86,1.011736,1843.3641,21290.0,sectors 20-23,Dip shape does not fit a planet
+51760504,190.99409,-5.04386,13.7,1.883371,2552.3906,14360.0,sectors 42 and 46,Dip shape does not fit a planet
+53428899,119.11933,58.35036,13.35,1.077021,1843.4162,47920.0,sectors 20-23,Too deep or too large for a planet
+53847980,14.3449,35.50988,14.55,1.081832,1765.6143,5110.0,neighboring fields,Dip shape does not fit a planet
+55753613,181.61985,58.4248,14.38,0.758154,1711.8087,7730.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+57984644,5.16837,32.67543,15.26,1.455453,1765.5823,10820.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+58100458,6.04798,30.36902,15.16,1.339433,1765.4654,9240.0,neighboring fields,Dip not proven to be on this star
+58756812,5.82384,12.22862,13.72,1.032344,2447.802,19800.0,sectors 42 and 46,Too deep or too large for a planet
+58856973,19.85056,15.4507,13.38,1.508837,1765.5627,25800.0,sectors 42 and 46,Dip shape does not fit a planet
+59457012,108.69777,19.14122,13.59,1.366706,2500.7906,4240.0,sectors 42 and 46,Dip shape does not fit a planet
+60183042,121.39956,13.33416,13.8,1.0961,1492.6933,5740.0,sectors 42 and 46,Dip shape does not fit a planet
+60719903,111.37406,21.54111,15.29,0.893158,2500.9003,4040.0,sectors 42 and 46,Dip not proven to be on this star
+60721285,111.35719,23.33318,14.59,0.703294,2500.9158,4640.0,sectors 42 and 46,Dip not proven to be on this star
+60777156,111.67457,21.07964,14.7,1.161279,2500.8869,6060.0,sectors 42 and 46,Depth changes with color
+61034489,112.82879,22.601,14.39,2.10818,2553.1973,18240.0,sectors 42 and 46,"Known binary, blended or poorly fitted star"
+61155506,20.45775,30.74411,13.77,0.5111,1764.8232,2820.0,neighboring fields,Dip not proven to be on this star
+61288460,23.26574,31.90254,13.74,1.919038,1765.4608,9190.0,neighboring fields,"Known binary, blended or poorly fitted star"
+61508506,25.08743,35.42317,13.75,1.413897,1765.0551,12710.0,neighboring fields,Dip not proven to be on this star
+62707194,115.79369,19.18672,13.82,0.465409,2500.521,9370.0,sectors 42 and 46,Dip shape does not fit a planet
+62737180,115.93682,23.04708,15.05,1.325945,2527.019,3860.0,sectors 42 and 46,"No dip on this star in Gaia, or data unclear"
+62741792,116.19473,18.04101,13.67,1.519417,2500.4361,2150.0,sectors 42 and 46,Dip shape does not fit a planet
+63560658,32.21151,35.86405,13.3,1.278398,1791.9849,45460.0,neighboring fields,Too deep or too large for a planet
+63719314,33.95114,35.03197,13.44,1.638295,1791.6774,4060.0,neighboring fields,Dip shape does not fit a planet
+65164605,53.06231,46.4284,14.72,0.470505,1790.8731,7740.0,neighboring fields,Too deep or too large for a planet
+65167999,53.09807,43.87552,14.92,2.101624,1791.7531,7420.0,neighboring fields,Dip shape does not fit a planet
+65199343,53.26585,43.19144,14.88,1.044607,1791.6805,3650.0,neighboring fields,"Known binary, blended or poorly fitted star"
+65206281,53.42379,47.66185,14.47,1.096987,1791.4778,7820.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+65443237,54.21014,46.50636,14.95,1.325464,1791.2126,12930.0,neighboring fields,Dip shape does not fit a planet
+65445721,54.4964,47.72091,14.42,0.840623,1791.1759,26560.0,neighboring fields,Too deep or too large for a planet
+65445811,54.49976,47.65999,15.19,0.504731,1790.9861,6720.0,neighboring fields,"Known binary, blended or poorly fitted star"
+65490941,54.37594,42.12782,14.36,0.578848,1790.9977,4550.0,neighboring fields,Dip not proven to be on this star
+65490944,54.37409,42.12719,14.01,0.57885,1790.999,4060.0,neighboring fields,Dip not proven to be on this star
+65569928,54.80107,47.82293,14.99,1.784339,1792.0482,22810.0,neighboring fields,"Known binary, blended or poorly fitted star"
+65569934,54.79494,47.82071,14.9,1.784324,1792.0595,14600.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+65570185,54.79459,47.68184,14.73,1.296343,1791.6473,2640.0,neighboring fields,"Alternate dips differ, or a second eclipse"
+65641433,54.8722,42.95296,14.72,0.566454,1790.9206,2200.0,neighboring fields,"Known binary, blended or poorly fitted star"
+66695164,199.20432,-5.56563,13.64,0.720726,2552.0918,4950.0,sectors 42 and 46,"Known binary, blended or poorly fitted star"
+67401671,171.06618,16.12003,13.76,1.874404,1902.1471,11990.0,sectors 20-23,Too deep or too large for a planet
+68152308,44.41605,40.22108,14.64,0.831955,1791.0984,15280.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+68218754,102.19668,30.93968,15.04,1.378347,1843.7136,45840.0,sectors 20-23,Dip shape does not fit a planet
+68241061,102.14996,30.68242,14.85,1.848652,1844.318,15620.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+68386694,102.92438,31.96737,15.36,0.704511,1842.7183,32480.0,sectors 20-23,Too deep or too large for a planet
+68655663,103.88086,31.71961,14.8,0.546686,1842.7028,10610.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+68689963,106.27838,33.91762,14.43,0.602553,1842.7654,13310.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+68691108,106.32354,35.6144,15.2,0.88343,1843.2081,29590.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+68844867,106.99583,34.01554,14.5,0.612186,1842.9082,20760.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+68898454,249.63555,41.70766,14.8,1.655773,1956.0582,15110.0,neighboring fields,Size not pinned down
+69029123,108.1537,31.37952,14.88,1.215517,1843.338,39850.0,sectors 20-23,Too deep or too large for a planet
+70463928,114.77282,19.8845,13.6,0.911643,2500.5035,5350.0,sectors 42 and 46,Too deep or too large for a planet
+70629067,115.57378,20.39295,14.95,1.511095,2501.4108,2330.0,sectors 42 and 46,Dip shape does not fit a planet
+70926865,90.59288,62.43913,14.5,0.468208,1816.166,7010.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+71147559,127.22794,49.32932,15.25,1.083111,1842.8869,36370.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+71147561,127.227,49.33136,14.8,1.083133,1842.8779,23630.0,sectors 20-23,Too deep or too large for a planet
+71268361,113.3899,71.48424,14.96,1.490559,1843.6882,35540.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+71294188,114.20785,70.59977,13.58,0.721828,1843.2893,2080.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+71348366,115.45666,69.16164,13.79,0.504563,1842.7047,7220.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+73162195,281.02321,14.41707,14.06,1.81993,2010.7071,4910.0,neighboring fields,Too deep or too large for a planet
+73162207,281.02385,14.4199,13.68,1.819943,2010.7079,13030.0,neighboring fields,"Known binary, blended or poorly fitted star"
+73247442,123.05261,60.8103,14.79,0.464154,1842.7349,8630.0,sectors 20-23,Dip not proven to be on this star
+73277501,123.76195,60.73903,14.57,1.330074,1842.7654,8200.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+73383747,126.73668,60.82466,15.29,2.16369,1843.5277,34450.0,sectors 20-23,Too deep or too large for a planet
+73487492,38.44879,34.75996,15.21,1.626339,1791.6766,37940.0,neighboring fields,"Passed every test, and new"
+76039948,272.59006,37.68027,13.9,1.338332,2010.5292,16330.0,neighboring fields,"Passed every test, and new"
+77070132,166.66714,16.18851,15.17,1.682088,1902.3024,14240.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+81193163,126.16738,58.95974,15.01,0.905079,1842.8128,8410.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+82156342,197.81966,-1.48507,13.89,1.512826,2551.7208,6660.0,sectors 42 and 46,Dip not proven to be on this star
+82223979,150.8831,27.324,13.83,1.221922,1872.4122,2720.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+82292816,123.69158,18.32408,14.47,1.895901,2501.0823,6050.0,sectors 42 and 46,Dip shape does not fit a planet
+82349907,123.95825,22.9348,13.6,1.777652,2501.7811,4270.0,sectors 42 and 46,"No dip on this star in Gaia, or data unclear"
+84478184,101.44816,29.77962,14.12,1.899205,1843.7044,11010.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+85057316,275.37473,27.31965,14.39,1.668564,2010.9331,4680.0,neighboring fields,Dip shape does not fit a planet
+85375807,257.03717,38.40799,15.01,0.44931,1983.9758,7960.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+85461306,257.77222,40.37722,14.7,1.833195,1984.6921,13480.0,neighboring fields,"Passed every test, and new"
+85520453,258.57651,37.90146,13.71,1.469495,1984.0213,16990.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+86150607,180.27559,15.93982,13.69,0.474683,1901.4386,48870.0,sectors 20-23,Too deep or too large for a planet
+86281548,182.49003,12.42671,13.49,0.761703,2552.2967,15160.0,sectors 42 and 46,"No dip on this star in Gaia, or data unclear"
+87644473,106.57913,29.34104,13.42,1.933395,1844.2709,39280.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+88384414,104.45978,62.08747,14.69,0.630092,1842.7726,7700.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+88527623,106.61907,60.37458,15.3,0.513776,1842.558,25230.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+88638312,108.37254,62.1897,14.53,1.481386,1843.514,14850.0,sectors 20-23,Too deep or too large for a planet
+88750377,25.99178,15.14587,13.6,1.188691,2448.3735,7640.0,sectors 42 and 46,Dip shape does not fit a planet
+88776521,26.71194,17.47467,14.13,2.155576,1766.7876,11430.0,sectors 42 and 46,"Passed every test, and new"
+90645282,52.90058,34.55724,14.7,1.372237,1791.4592,5960.0,neighboring fields,Too deep or too large for a planet
+90649566,53.03618,30.34366,14.41,1.048927,1791.5597,4980.0,sectors 42 and 46,Dip shape does not fit a planet
+91135346,102.30143,29.24999,14.62,0.980292,1842.6924,6660.0,sectors 20-23,Dip shape does not fit a planet
+91482074,44.81566,20.91177,15.34,1.441781,2448.1729,13340.0,sectors 42 and 46,Dip not proven to be on this star
+91799904,106.15083,29.58015,14.38,0.979733,1842.9417,15030.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+94550025,59.51829,34.36626,13.86,1.894661,1790.8045,33700.0,neighboring fields,"Known binary, blended or poorly fitted star"
+94747081,112.88822,26.01996,14.21,0.689117,2500.4066,5910.0,sectors 42 and 46,"No dip on this star in Gaia, or data unclear"
+95079618,114.69244,27.0658,14.15,2.078231,2501.274,32710.0,sectors 42 and 46,"Known binary, blended or poorly fitted star"
+95291587,115.93898,26.96501,13.78,1.456629,2500.4979,2870.0,sectors 42 and 46,"Known binary, blended or poorly fitted star"
+95693323,122.05856,25.12529,14.04,0.795632,2501.0086,19760.0,sectors 42 and 46,Dip shape does not fit a planet
+98414728,147.39904,27.36812,13.81,1.079111,1871.2896,8230.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+98836859,105.38584,36.47873,14.6,1.764939,1843.4601,30880.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+98892996,105.64981,39.27584,15.18,1.737067,1843.8247,20020.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+99382649,190.70756,57.77057,15.37,0.645932,1872.4384,13260.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+99430574,88.99615,67.378,13.86,1.587121,1816.7186,5980.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+99431298,89.01903,68.52591,13.78,1.798266,1816.7129,4680.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+99502713,90.2854,70.47608,14.72,0.474003,1816.281,7810.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+99506790,90.49667,66.08673,13.46,1.963193,1817.9873,6450.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+99506791,90.50463,66.0854,14.92,1.963266,1817.9874,16400.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+101301125,48.94754,32.19847,14.61,1.027206,1791.7495,10320.0,neighboring fields,Too deep or too large for a planet
+101306786,49.22379,34.18432,13.57,0.732633,1790.7805,7080.0,neighboring fields,"Known binary, blended or poorly fitted star"
+103570938,149.59452,69.11852,13.98,0.877267,1683.4142,5220.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+103654754,152.11193,71.88025,14.69,1.497254,1684.5773,18560.0,sectors 20-23,"Passed every test, and new"
+104195368,44.14053,47.9736,13.88,0.972107,1790.8883,6320.0,neighboring fields,Too deep or too large for a planet
+113955503,54.51911,22.50545,13.58,1.675597,2449.1218,10860.0,sectors 42 and 46,"Passed every test, and new"
+115410898,251.8459,47.62343,15.39,0.558233,1956.2626,37880.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+115967979,265.91048,37.2233,14.0,1.597329,1984.7957,6610.0,neighboring fields,"Passed every test, and new"
+116161606,267.46742,36.6965,15.09,1.17442,1984.4265,22400.0,neighboring fields,"Known binary, blended or poorly fitted star"
+116244773,267.8714,37.99864,14.85,0.529838,1983.7063,15120.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+116244780,267.87768,38.00196,15.13,0.529836,1983.7068,10480.0,neighboring fields,Too deep or too large for a planet
+116246863,267.79708,41.22911,14.94,1.574329,1984.3532,3300.0,neighboring fields,"Passed every test, and new"
+116307884,222.20742,42.39753,14.49,1.356301,1739.6418,11330.0,sectors 20-23,Dip not proven to be on this star
+116373021,45.42897,48.00994,14.87,1.298496,1791.9809,10730.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+116991059,47.30663,48.07092,14.09,1.946925,1791.0923,13710.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+117416983,132.91611,24.30986,14.54,1.077901,1871.0801,27390.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+117507997,138.24974,29.34565,14.59,2.00136,1873.3335,19500.0,sectors 20-23,Dip not proven to be on this star
+117507999,138.24854,29.33938,15.33,2.001386,1873.3293,30600.0,sectors 20-23,Dip not proven to be on this star
+120178172,284.30625,35.99006,13.69,0.564394,1683.5582,7930.0,neighboring fields,Dip shape does not fit a planet
+123095726,279.37472,42.531,14.65,1.261235,1683.4462,9690.0,neighboring fields,Dip shape does not fit a planet
+123232382,281.07083,42.01792,14.54,1.793781,1685.113,6050.0,neighboring fields,Dip shape does not fit a planet
+123498269,282.75242,44.04872,14.68,0.835314,1683.7788,4160.0,neighboring fields,"Known binary, blended or poorly fitted star"
+125552899,145.38507,26.82902,14.03,0.858999,1871.4346,46590.0,sectors 20-23,Dip shape does not fit a planet
+125735439,56.68558,27.5282,14.3,1.744441,1791.6641,17840.0,sectors 42 and 46,"Known binary, blended or poorly fitted star"
+126238825,133.62159,28.5725,13.95,1.554764,1871.516,5560.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+129763396,35.08895,39.63317,14.07,0.473326,1791.0647,4660.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+129864050,35.73513,39.29099,14.31,1.793882,1791.7632,6130.0,neighboring fields,"Passed, but already published"
+129903533,36.04943,41.74535,14.76,1.707232,1791.6362,7270.0,neighboring fields,"Known binary, blended or poorly fitted star"
+129980440,36.63943,39.02549,13.96,2.070285,1792.54,22550.0,neighboring fields,Dip shape does not fit a planet
+129980582,36.67767,39.26288,15.01,1.281792,1791.4084,2320.0,neighboring fields,"Known binary, blended or poorly fitted star"
+129982273,36.70734,41.57718,15.23,2.111705,1790.7227,10290.0,neighboring fields,Dip not proven to be on this star
+129993478,37.04694,37.01074,15.2,0.794337,1790.7786,42190.0,neighboring fields,Too deep or too large for a planet
+130065219,37.36427,36.71704,14.63,0.920532,1790.8243,33650.0,neighboring fields,"Two similar stars, or too heavy"
+134878184,196.54266,-10.12569,14.7,0.552149,2552.1669,12480.0,sectors 42 and 46,"No dip on this star in Gaia, or data unclear"
+135084298,184.53133,21.15067,13.89,0.851448,1902.3334,5120.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+135170292,213.97613,20.46631,14.59,0.667477,1930.8115,7650.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+136949358,173.66376,50.57522,14.26,0.49802,1871.6099,5640.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+137479581,130.28653,82.72362,13.54,1.919826,1816.5154,13530.0,sectors 20-23,"Passed, but already published"
+137500688,132.3701,82.46246,13.48,2.036794,1817.6452,9870.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+138114244,51.3043,31.736,13.71,0.52165,1790.8983,11690.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+138117469,51.51139,34.4184,13.96,0.63951,1791.0597,5890.0,neighboring fields,Dip not proven to be on this star
+138121944,92.74525,74.29082,15.31,1.784539,1817.7097,30330.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+138122997,51.61387,35.07827,14.27,0.562978,1790.7435,8510.0,neighboring fields,Dip not proven to be on this star
+138174644,94.90657,30.47227,15.07,1.115077,1843.3667,28950.0,sectors 20-23,Too deep or too large for a planet
+138179883,94.90526,34.41139,14.14,1.931826,1844.4981,32840.0,sectors 20-23,Dip shape does not fit a planet
+138287142,95.30362,30.25848,14.81,1.793201,1843.1046,27270.0,sectors 20-23,Dip not proven to be on this star
+138397681,87.29715,83.5158,14.52,1.051337,1817.0614,16960.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+138405556,95.80003,32.28139,15.24,0.905215,1842.6277,14790.0,sectors 20-23,Too deep or too large for a planet
+138447554,96.16281,34.45728,13.86,0.458655,1842.9142,2750.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+138451324,96.10072,31.71768,14.82,1.478999,1843.5514,27250.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+138550806,96.44521,30.75302,13.4,0.543351,1842.5876,5520.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+138621360,96.56377,35.04563,14.71,1.487669,1842.7918,10180.0,sectors 20-23,Dip not proven to be on this star
+138625413,96.72019,33.47243,15.37,0.982739,1842.6258,27510.0,sectors 20-23,"Known binary, blended or poorly fitted star"
+138630054,96.69296,30.14772,13.5,2.201681,1843.1588,36300.0,sectors 20-23,Dip shape does not fit a planet
+138895770,178.91927,25.51931,15.09,2.117839,1902.5511,25190.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+139061651,183.76045,33.66729,15.2,0.841191,1902.4491,23760.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+139115888,185.95583,33.55061,14.03,1.745068,1904.3732,13460.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+139403474,38.4528,38.09399,14.46,1.60716,1792.1311,10710.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+139559420,40.10747,36.48017,14.31,1.488773,1791.5239,2770.0,neighboring fields,"Known binary, blended or poorly fitted star"
+140963950,79.13871,77.43962,13.56,1.771283,1816.4452,15520.0,sectors 20-23,Dip not proven to be on this star
+141248036,187.40368,49.59908,14.98,1.011063,1712.092,20110.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+141524802,102.46846,78.66648,14.48,0.490186,1816.3358,12790.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+142382189,196.5493,64.07855,13.3,1.999427,1684.7752,38940.0,sectors 20-23,Too deep or too large for a planet
+142397545,199.03568,63.46018,14.94,1.712999,1683.5042,18000.0,sectors 20-23,Dip shape does not fit a planet
+142442155,146.17987,70.09627,14.46,0.511849,1683.8374,43630.0,sectors 20-23,"Known binary, blended or poorly fitted star"
+142443083,146.41135,68.80538,14.25,0.766958,1683.6713,9400.0,sectors 20-23,Dip shape does not fit a planet
+142458315,158.12744,72.52856,13.39,0.847595,1684.2122,46450.0,sectors 20-23,Too deep or too large for a planet
+142784242,154.14607,74.07955,15.02,0.492409,1683.8038,10470.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+144306994,179.25651,-10.69712,14.75,1.598945,1545.3994,27570.0,sectors 42 and 46,"Known binary, blended or poorly fitted star"
+145752521,341.36988,-15.16551,14.21,1.735686,1355.1772,14540.0,sectors 42 and 46,"Passed every test, and new"
+147642362,184.82842,62.62756,13.68,1.509872,1684.1269,11590.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+147921300,164.96464,69.97141,13.99,1.75626,1683.8839,20510.0,sectors 20-23,Dip not proven to be on this star
+147949732,167.25546,66.70341,13.62,2.120085,1685.0446,36860.0,sectors 20-23,"Known binary, blended or poorly fitted star"
+148203395,249.10756,16.01181,13.5,1.816961,1984.4583,4160.0,neighboring fields,Dip not proven to be on this star
+148960835,189.59895,69.54296,14.61,1.266766,1684.4965,8510.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+149395591,139.32877,24.31602,15.2,2.113457,1872.1212,11740.0,sectors 42 and 46,"Passed every test, and new"
+149997395,109.52441,52.35594,14.09,1.669383,1842.7125,11980.0,sectors 20-23,Too deep or too large for a planet
+149997942,109.5908,50.9606,15.01,0.475755,1842.5946,21410.0,sectors 20-23,Dip not proven to be on this star
+152740435,180.28338,-8.5012,14.41,0.66739,1544.6508,6870.0,sectors 42 and 46,"Known binary, blended or poorly fitted star"
+152740748,180.32653,-10.00156,15.36,2.018415,2282.7185,6910.0,sectors 42 and 46,"Known binary, blended or poorly fitted star"
+152740749,180.32455,-10.00297,14.21,2.018429,2282.7136,6480.0,sectors 42 and 46,"Known binary, blended or poorly fitted star"
+154090649,209.32448,71.82416,15.02,0.744962,1683.7281,5690.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+154339345,98.87646,73.13524,14.9,1.641831,1817.7094,28970.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+155011790,143.90794,17.84808,13.81,2.146054,2527.7415,8460.0,sectors 42 and 46,"Passed every test, and new"
+155639054,203.91938,81.90713,14.49,1.761996,1684.0893,8370.0,sectors 20-23,Dip shape does not fit a planet
+155656686,206.18317,81.38618,14.8,2.000511,1684.8805,12990.0,sectors 20-23,"Passed every test, and new"
+156066662,236.80958,42.61786,14.35,0.983307,1930.2969,23040.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+156152734,170.9003,79.94776,14.15,0.959072,1683.4592,38400.0,sectors 20-23,"Known binary, blended or poorly fitted star"
+156586271,214.14743,26.37798,13.51,0.949371,1930.953,41110.0,sectors 20-23,Too deep or too large for a planet
+156784318,106.87355,36.4515,14.54,1.314606,1843.7303,21220.0,sectors 20-23,"Passed every test, and new"
+156786242,107.04589,38.60455,14.44,0.642975,1843.1277,7570.0,sectors 20-23,Dip not proven to be on this star
+156806159,140.24084,40.03652,15.24,0.735327,1871.6119,12400.0,sectors 20-23,Dip not proven to be on this star
+156839331,147.85535,16.7216,13.69,1.971501,2526.4598,5060.0,sectors 42 and 46,"No dip on this star in Gaia, or data unclear"
+157020461,275.74797,13.65716,13.97,0.651191,2010.5237,7710.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+157030125,275.91488,13.88963,15.05,1.032663,2010.9437,32200.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+157365014,238.07032,46.26716,14.92,1.917594,1929.543,22980.0,sectors 20-23,"Passed every test, and new"
+157374301,238.39567,44.70283,15.2,1.937854,1930.7955,22210.0,sectors 20-23,"Two similar stars, or too heavy"
+157767330,280.0812,39.74795,14.18,1.606188,1684.3516,19640.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+157977299,206.42902,60.58669,14.73,1.16095,1712.2424,15220.0,sectors 20-23,Dip not proven to be on this star
+157977300,206.42886,60.58502,14.68,1.160944,1712.2441,16510.0,sectors 20-23,"Known binary, blended or poorly fitted star"
+158119133,273.97803,20.53772,14.41,0.730061,2010.4,2580.0,neighboring fields,Dip not proven to be on this star
+158172624,286.12522,45.27688,13.81,1.827663,1685.1066,32070.0,neighboring fields,"Known binary, blended or poorly fitted star"
+158269229,286.36183,45.55511,14.94,1.137511,1684.2506,3670.0,neighboring fields,Too deep or too large for a planet
+158492205,287.63976,45.67864,15.31,1.370825,1683.487,3110.0,neighboring fields,"Known binary, blended or poorly fitted star"
+158662512,288.06772,47.83829,15.15,0.590938,1683.4499,8020.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+159229270,246.09715,28.57354,13.99,1.936605,1957.7377,12460.0,neighboring fields,"Known binary, blended or poorly fitted star"
+159342344,234.45511,80.45667,14.22,1.556979,1684.8067,5930.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+159454380,243.57331,79.71376,15.13,1.713402,1684.4145,47820.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+159525180,168.68616,23.59866,13.8,1.302462,1902.4524,18030.0,sectors 20-23,Dip not proven to be on this star
+159810211,235.371,49.00356,14.16,1.732854,1739.6592,7550.0,neighboring fields,Depth changes with color
+159849053,269.02118,40.22191,15.34,1.547778,1984.576,21140.0,neighboring fields,"Two similar stars, or too heavy"
+160162725,241.39415,88.33337,15.06,1.623059,1817.431,21110.0,sectors 20-23,"Known binary, blended or poorly fitted star"
+160423271,235.53438,77.072,14.35,0.639544,1683.6142,10360.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+161028177,223.02133,50.69931,13.73,1.695098,1739.3652,31180.0,sectors 20-23,"Known binary, blended or poorly fitted star"
+161820300,239.00017,58.25558,14.99,0.600615,1711.7972,22410.0,sectors 20-23,Dip shape does not fit a planet
+164369967,265.59084,42.44492,14.78,1.165075,1984.0024,2920.0,neighboring fields,Dip shape does not fit a planet
+164411526,282.77939,42.62165,13.75,0.465852,1683.7401,5610.0,neighboring fields,"Known binary, blended or poorly fitted star"
+164879325,104.02865,32.49606,14.87,1.237599,1842.7177,16090.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+165059251,105.17133,33.50919,13.67,1.313141,1843.0779,4040.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+165157353,105.55626,32.07481,15.26,1.026661,1843.3284,31580.0,sectors 20-23,"Passed every test, and new"
+165223755,156.02618,27.95434,15.37,0.626671,1870.9876,31450.0,sectors 20-23,Too deep or too large for a planet
+165640491,228.78059,54.61092,14.38,0.470212,1739.1337,6090.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+165734266,192.23624,33.55525,13.78,1.136831,1903.9549,13640.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+166010941,197.54147,33.16575,14.94,0.464241,1929.7565,35310.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+166064881,213.3097,63.56088,14.86,1.253301,1712.6003,11480.0,sectors 20-23,Dip not proven to be on this star
+166152349,216.41224,62.96851,14.23,1.583628,1711.6224,9020.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+166647344,165.9363,31.58524,13.97,1.778849,1902.2952,9950.0,sectors 20-23,Dip not proven to be on this star
+171369523,118.65728,28.16918,13.88,0.866633,1843.0133,7220.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+171426934,119.12015,25.45633,14.7,1.808852,2500.6436,26280.0,sectors 42 and 46,"Passed every test, and new"
+171450319,119.75561,24.06239,14.34,0.511591,2500.4882,15340.0,sectors 42 and 46,"Known binary, blended or poorly fitted star"
+171853490,97.03838,30.69507,14.83,1.319911,1843.3126,12670.0,sectors 20-23,Dip not proven to be on this star
+171919075,97.14587,32.55671,15.04,1.435064,1842.925,18340.0,sectors 20-23,Too deep or too large for a planet
+171925301,97.2227,33.79655,15.03,1.882906,1843.9754,18500.0,sectors 20-23,Too deep or too large for a planet
+171925940,97.26188,33.24965,15.17,0.709477,1842.5849,9860.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+171992592,97.37292,35.62726,14.43,1.166637,1842.8178,35850.0,sectors 20-23,"Known binary, blended or poorly fitted star"
+172033312,97.63042,31.98951,14.85,1.381198,1843.9,46360.0,sectors 20-23,Dip not proven to be on this star
+172297384,98.54524,30.25297,14.4,1.806468,1843.195,24270.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+172357188,98.63057,30.21393,14.74,0.904149,1842.9641,7120.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+172491946,98.93243,29.94794,15.21,0.500678,1842.8877,8650.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+172494152,99.08738,31.43444,15.38,1.257952,1842.9827,21170.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+172494164,99.08792,31.44172,14.6,1.257939,1842.9932,16100.0,sectors 20-23,Dip shape does not fit a planet
+172775084,125.62253,30.15935,13.67,1.349259,2500.6141,3180.0,sectors 42 and 46,"Known binary, blended or poorly fitted star"
+176129147,338.05126,-1.1282,14.52,0.492488,2447.9125,31500.0,sectors 42 and 46,Depth changes with color
+177764008,47.45105,38.97677,13.56,0.476583,1791.104,11810.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+177764093,47.45587,39.07903,14.97,2.08446,1791.2078,19690.0,neighboring fields,Too deep or too large for a planet
+177968790,48.69658,40.0921,13.65,1.524624,1790.9762,14520.0,neighboring fields,Too deep or too large for a planet
+178075546,49.40202,37.685,14.35,0.924169,1790.8805,6750.0,neighboring fields,Too deep or too large for a planet
+178172980,50.34394,41.49784,14.83,0.808865,1791.0437,4260.0,neighboring fields,Too deep or too large for a planet
+178174830,50.24207,39.3401,13.61,2.108983,1792.1091,11230.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+178175293,50.3682,38.71271,14.99,0.741881,1790.884,4030.0,neighboring fields,Dip shape does not fit a planet
+179010180,201.41855,-10.25188,14.2,1.344618,2552.2269,7420.0,sectors 42 and 46,Too deep or too large for a planet
+181856472,189.7549,-14.25129,13.96,0.606723,1570.0656,3290.0,sectors 42 and 46,Dip not proven to be on this star
+181877413,190.63084,-16.7498,14.51,1.155714,1570.2453,20450.0,sectors 42 and 46,Dip shape does not fit a planet
+183654082,195.7935,-7.72854,14.52,0.714443,2552.3207,4110.0,sectors 42 and 46,"No dip on this star in Gaia, or data unclear"
+184586389,31.31722,37.70267,14.62,0.664588,1790.9997,9940.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+184586393,31.31988,37.69782,14.83,0.664588,1791.002,8720.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+184679038,32.23421,38.73558,15.04,0.46871,1791.1441,4340.0,neighboring fields,"Known binary, blended or poorly fitted star"
+184742665,33.51863,41.15626,15.23,1.227435,1791.949,7810.0,neighboring fields,Dip shape does not fit a planet
+184870762,110.27378,21.45655,14.45,0.577228,2500.414,5830.0,sectors 42 and 46,"No dip on this star in Gaia, or data unclear"
+184870768,110.27154,21.46177,14.76,0.577329,2500.405,5810.0,sectors 42 and 46,Dip shape does not fit a planet
+184892123,130.65913,19.41566,15.16,1.982798,2500.6681,24910.0,sectors 42 and 46,Dip shape does not fit a planet
+184892125,130.67012,19.4134,15.07,1.98279,2500.6707,16360.0,sectors 42 and 46,Dip shape does not fit a planet
+186361354,18.15694,37.58704,13.71,0.809257,1765.1079,9970.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+186384634,18.71497,39.8947,14.61,1.440781,1766.0346,8620.0,neighboring fields,"Passed every test, and new"
+186482148,20.04456,39.78123,13.77,1.234446,1765.6566,16240.0,neighboring fields,"Known binary, blended or poorly fitted star"
+186662179,45.69663,38.77261,14.83,1.166279,1790.7975,42720.0,neighboring fields,"Known binary, blended or poorly fitted star"
+186667419,45.73768,39.11328,13.44,1.093725,1790.7485,15300.0,neighboring fields,"Known binary, blended or poorly fitted star"
+186747804,46.35287,41.16561,15.24,0.712807,1790.9173,21220.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+186768601,46.57528,41.12646,14.09,0.815169,1791.4112,2120.0,neighboring fields,Dip shape does not fit a planet
+188504592,134.05646,39.9628,15.21,0.693784,1872.3842,36270.0,sectors 20-23,Depth changes with color
+188815566,262.11511,53.68865,14.84,1.066083,1683.6221,16840.0,neighboring fields,"Known binary, blended or poorly fitted star"
+188820460,262.74335,53.22467,15.08,0.903851,1683.9865,5630.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+188829326,263.25909,53.51088,14.7,1.180567,1683.7295,15530.0,neighboring fields,Dip shape does not fit a planet
+189398188,22.33132,38.36481,15.24,1.12538,1765.415,11830.0,neighboring fields,Depth changes with color
+189628896,25.11772,37.59668,13.34,0.991866,1764.8091,49950.0,neighboring fields,"Known binary, blended or poorly fitted star"
+189629323,25.12659,38.41958,14.94,1.377609,1765.122,12470.0,neighboring fields,Too deep or too large for a planet
+189672119,25.75899,39.42288,13.5,0.659342,1764.8269,48370.0,neighboring fields,Too deep or too large for a planet
+191993696,103.63894,43.06322,13.64,1.391139,1843.3434,24510.0,sectors 20-23,Dip not proven to be on this star
+192015930,103.86826,44.19324,15.19,1.501374,1843.0672,25580.0,sectors 20-23,Too deep or too large for a planet
+192247550,44.93788,47.41468,15.38,0.978635,1790.8222,20440.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+192252340,45.03688,42.99712,14.6,0.896565,1791.046,4320.0,neighboring fields,"Known binary, blended or poorly fitted star"
+192294333,45.22804,46.88023,13.49,1.342787,1791.4245,12870.0,neighboring fields,"Known binary, blended or poorly fitted star"
+192422992,46.24979,46.36121,14.38,0.587166,1791.2741,3560.0,neighboring fields,"Known binary, blended or poorly fitted star"
+192553736,47.32955,45.7415,14.34,2.047952,1792.4715,17960.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+192591277,47.4291,46.41129,13.75,1.500506,1791.5767,3650.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+192685296,47.8389,47.07436,14.66,0.749853,1790.8387,5350.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+192740702,48.22771,43.31397,13.89,1.243967,1791.0605,7050.0,neighboring fields,Too deep or too large for a planet
+192797161,48.57478,42.50336,14.08,0.871087,1790.8988,3910.0,neighboring fields,Too deep or too large for a planet
+192938726,122.41826,43.1349,13.31,0.631902,1842.8051,43010.0,sectors 20-23,Too deep or too large for a planet
+193633382,266.91918,44.66896,13.33,1.53675,1985.0673,23460.0,neighboring fields,Dip shape does not fit a planet
+193875871,270.07525,43.29021,15.28,1.43777,1984.681,32320.0,neighboring fields,Too deep or too large for a planet
+193883371,270.46009,43.66032,13.78,1.466554,1984.9699,49980.0,neighboring fields,Too deep or too large for a planet
+194557250,50.44988,41.73074,14.45,0.532971,1791.0957,2400.0,neighboring fields,Dip not proven to be on this star
+194606247,50.58044,40.91999,14.86,0.924046,1791.4869,7610.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+194607601,50.68203,41.79313,13.86,0.967699,1790.7308,5100.0,neighboring fields,"Known binary, blended or poorly fitted star"
+194607605,50.68716,41.79113,15.23,0.967228,1791.2701,3170.0,neighboring fields,"Alternate dips differ, or a second eclipse"
+194619012,50.89217,41.59636,14.34,0.84561,1791.5281,5550.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+194666569,51.19334,39.49107,15.34,0.75449,1791.3795,4750.0,neighboring fields,Too deep or too large for a planet
+197214503,133.08486,23.70528,15.18,1.089289,2500.3418,7650.0,sectors 42 and 46,Dip not proven to be on this star
+197214567,133.07687,23.40893,13.54,1.333043,2501.4291,3340.0,sectors 42 and 46,Dip shape does not fit a planet
+197249159,134.29427,23.62919,14.44,1.547386,1872.0695,22520.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+198214203,248.54848,65.41718,13.66,1.257194,1683.611,47310.0,neighboring fields,Too deep or too large for a planet
+198639662,271.68117,43.54954,13.94,0.87854,1984.1933,4900.0,neighboring fields,Dip not proven to be on this star
+199573553,248.64478,54.76269,14.71,1.07034,1739.4914,6370.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+199682620,252.5019,59.62908,13.98,0.934892,1684.2722,11470.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+200738810,53.46076,40.04497,15.27,2.058273,1790.8962,2250.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+200942218,54.83545,36.81896,14.4,1.732607,1792.3373,18550.0,neighboring fields,Too deep or too large for a planet
+201041230,55.60619,37.35361,14.28,1.498796,1791.0137,13230.0,neighboring fields,"Passed every test, and new"
+201242548,56.73394,41.79516,15.12,2.128337,1791.3967,7600.0,neighboring fields,Dip not proven to be on this star
+201304374,57.22074,41.43129,13.44,0.818019,1790.8051,3220.0,neighboring fields,Too deep or too large for a planet
+202297882,197.98282,44.43259,14.09,1.020342,1739.6662,10310.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+202385191,210.54669,60.89144,14.63,1.998722,1711.6684,18720.0,sectors 20-23,Dip not proven to be on this star
+202428312,227.05006,62.6287,14.31,1.918515,1713.0282,11300.0,sectors 20-23,Dip not proven to be on this star
+202467376,228.52341,62.80669,14.11,0.520321,1711.7133,17870.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+202504345,230.34105,64.17075,14.16,0.650292,1683.454,8520.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+203155703,106.8063,47.60464,14.25,1.697536,1842.8462,17290.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+206587695,334.2168,-21.95219,14.23,1.629379,2063.4013,18990.0,sectors 42 and 46,Dip shape does not fit a planet
+219010928,221.87989,68.88706,13.38,1.834262,1684.6589,5800.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+219028318,197.33462,25.48444,14.9,1.947761,1931.5642,49720.0,sectors 20-23,Too deep or too large for a planet
+219695724,135.03823,68.68975,13.81,0.965903,1683.8154,29630.0,sectors 20-23,"Known binary, blended or poorly fitted star"
+219759298,261.95694,60.72899,13.31,1.042614,1683.8791,7330.0,neighboring fields,"Known binary, blended or poorly fitted star"
+219775604,263.64028,63.15726,13.57,2.119158,1684.3363,10980.0,neighboring fields,"Passed, but already published"
+219812584,267.10342,62.07323,14.77,1.915969,1683.7236,10370.0,neighboring fields,Too deep or too large for a planet
+219825391,220.9748,24.63696,13.96,1.662195,1955.9606,6900.0,neighboring fields,"Known binary, blended or poorly fitted star"
+219872720,259.76398,66.55101,14.58,1.044242,1684.051,15610.0,neighboring fields,Dip shape does not fit a planet
+220593686,117.69113,9.60788,14.17,1.27558,1492.4665,28610.0,sectors 42 and 46,"No dip on this star in Gaia, or data unclear"
+224215730,343.30309,-2.87669,13.54,0.504234,2447.9832,5940.0,sectors 42 and 46,Dip shape does not fit a planet
+229496066,296.57549,60.97559,14.36,1.377495,1684.526,2740.0,neighboring fields,"Known binary, blended or poorly fitted star"
+229577239,240.80469,20.76288,13.81,1.90244,1956.6343,2050.0,neighboring fields,Dip shape does not fit a planet
+229676401,253.09592,77.56059,14.3,0.603764,1683.7624,21470.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+229780122,283.02942,70.65323,13.71,1.747799,1684.5985,15330.0,neighboring fields,Dip shape does not fit a planet
+229872309,224.22999,28.60724,14.24,0.47689,1956.2057,27340.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+229913658,287.63068,64.61341,14.61,0.53637,1683.6167,6410.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+229913660,287.62332,64.61354,15.1,0.53637,1683.6118,7140.0,neighboring fields,"Known binary, blended or poorly fitted star"
+229976798,290.20307,61.30542,14.66,0.717976,1683.8386,9590.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+230011486,291.14211,61.96327,14.6,1.396729,1684.6766,3900.0,neighboring fields,"Known binary, blended or poorly fitted star"
+230086422,246.80856,67.56854,14.2,1.07755,1684.3159,17790.0,neighboring fields,"Known binary, blended or poorly fitted star"
+230134890,252.80687,69.68302,14.14,1.519209,1739.8054,9310.0,neighboring fields,"Known binary, blended or poorly fitted star"
+230324936,280.64208,16.12854,13.76,1.854561,2010.4468,21790.0,neighboring fields,Too deep or too large for a planet
+230384010,285.8,60.01072,14.89,1.260591,1684.3816,2640.0,neighboring fields,Dip shape does not fit a planet
+233011063,248.60748,74.76472,14.9,1.472994,1683.9907,9480.0,neighboring fields,"Known binary, blended or poorly fitted star"
+233099559,273.54714,60.91222,14.38,1.863733,1685.2144,7700.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+233099817,273.48942,61.38068,14.75,1.616299,1684.739,19900.0,neighboring fields,"Passed, but already published"
+233129833,274.18046,62.56256,14.62,0.850716,1683.7085,15170.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+233161032,275.12209,61.70034,13.64,1.3011,1683.4142,11250.0,neighboring fields,"Known binary, blended or poorly fitted star"
+233172302,216.10325,69.62456,13.79,1.133328,1684.0044,41430.0,sectors 20-23,Too deep or too large for a planet
+233199195,264.94345,68.79203,14.68,0.807757,1711.9739,17540.0,neighboring fields,"Known binary, blended or poorly fitted star"
+233466575,231.14212,39.73263,13.43,0.797788,1930.4286,27520.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+233500698,250.38726,77.50336,14.24,1.717552,1685.064,12450.0,sectors 20-23,"Passed, but already published"
+233513857,270.93936,53.00803,15.28,0.811713,1684.0511,10390.0,neighboring fields,Dip shape does not fit a planet
+233530543,280.14117,64.92445,14.03,0.810769,1683.899,34800.0,neighboring fields,"Known binary, blended or poorly fitted star"
+233543738,281.57013,65.26405,15.32,0.831212,1683.9398,4250.0,neighboring fields,"Known binary, blended or poorly fitted star"
+233606978,282.93652,59.89428,13.57,1.76775,1683.7748,2630.0,neighboring fields,Dip shape does not fit a planet
+235595655,270.37153,39.74459,15.16,1.581664,1983.9531,3130.0,neighboring fields,"Known binary, blended or poorly fitted star"
+235605172,272.64843,22.60698,13.43,0.672805,2010.4033,9630.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+235650820,277.59152,22.13446,15.13,0.810473,2010.3319,18100.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+236012409,251.55496,28.25516,14.99,0.835039,1984.3376,11830.0,neighboring fields,"Alternate dips differ, or a second eclipse"
+236880703,302.99448,60.58556,13.3,0.539184,1683.676,44290.0,neighboring fields,Too deep or too large for a planet
+236960962,304.60226,61.08397,15.36,1.745165,1683.4597,29900.0,neighboring fields,"Passed every test, and new"
+236962338,304.54184,60.12232,15.15,1.030786,1684.1677,49580.0,neighboring fields,Too deep or too large for a planet
+236971893,304.91698,63.92526,14.66,1.08265,1711.4991,5100.0,neighboring fields,Dip not proven to be on this star
+238769621,44.28457,47.4716,14.63,1.487836,1791.159,15810.0,neighboring fields,Dip not proven to be on this star
+238776630,44.55755,42.57977,14.42,1.697787,1792.2602,5140.0,neighboring fields,Dip shape does not fit a planet
+238779216,44.45799,44.96074,15.32,1.215783,1791.2997,42800.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+238802460,44.56213,42.58168,15.26,1.697795,1792.2556,10310.0,neighboring fields,"Known binary, blended or poorly fitted star"
+238819468,44.8293,42.95137,14.34,2.000981,1791.7292,15680.0,neighboring fields,"Known binary, blended or poorly fitted star"
+239126294,111.18508,33.7357,14.73,1.93545,1843.1305,22440.0,sectors 20-23,Dip not proven to be on this star
+239130782,111.9225,33.9355,13.45,1.8084,1844.3001,7520.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+239149592,112.83374,32.05624,13.59,1.473161,1843.5701,13320.0,sectors 20-23,Dip shape does not fit a planet
+239188066,113.71512,31.20295,13.66,1.826032,1844.1356,4700.0,sectors 42 and 46,Dip shape does not fit a planet
+240006064,95.08669,35.52343,15.34,2.144428,1843.7881,28070.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+240056582,99.65393,32.44892,14.52,0.52154,1842.8572,24930.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+240086893,100.36668,33.16523,14.25,2.214231,1842.6936,34180.0,sectors 20-23,"Known binary, blended or poorly fitted star"
+240117350,101.09833,31.56361,14.88,1.27041,1842.9392,31620.0,sectors 20-23,"Known binary, blended or poorly fitted star"
+240119082,101.22547,29.92998,14.98,1.629278,1843.0884,15370.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+240154309,101.50696,33.94058,14.82,1.149344,1843.6195,41580.0,sectors 20-23,Size not pinned down
+240154312,101.51233,33.94462,14.94,1.149351,1843.6171,35880.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+240161562,101.7036,30.26878,13.61,0.883651,1842.9993,44070.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+241257241,157.97761,35.0001,14.37,0.474537,1871.3107,8620.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+241263652,158.47484,35.55236,14.32,0.454995,1871.2468,12350.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+241579016,25.61724,-1.17043,14.9,1.116817,2115.9579,20780.0,sectors 42 and 46,"Known binary, blended or poorly fitted star"
+242942527,58.43737,17.90032,14.01,1.396456,2448.5292,2890.0,sectors 42 and 46,"Known binary, blended or poorly fitted star"
+242982259,59.49366,14.7535,15.13,2.04903,2449.3402,2570.0,sectors 42 and 46,Dip shape does not fit a planet
+243011512,60.65927,12.42802,14.39,0.791125,1438.7552,9760.0,sectors 42 and 46,Dip shape does not fit a planet
+244202884,7.77079,-1.2526,14.27,0.556948,2447.7439,23110.0,sectors 42 and 46,"No dip on this star in Gaia, or data unclear"
+247122607,112.87341,13.35833,15.01,2.178532,1492.4971,3050.0,sectors 42 and 46,Dip shape does not fit a planet
+248942119,19.91566,-3.55107,14.83,1.844188,1382.2295,21420.0,sectors 42 and 46,Dip not proven to be on this star
+250106880,355.41546,-5.8646,14.58,1.188566,2448.204,27320.0,sectors 42 and 46,"Known binary, blended or poorly fitted star"
+252476206,155.02048,50.5115,15.18,0.772731,1871.7769,10590.0,sectors 20-23,Too deep or too large for a planet
+252479656,155.57005,52.07841,14.14,2.10825,1872.9004,11190.0,sectors 20-23,"Known binary, blended or poorly fitted star"
+252791525,164.5281,47.04954,15.18,0.76366,1871.929,15180.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+252826168,50.87201,49.00523,14.33,1.979684,1791.5364,24970.0,neighboring fields,"Known binary, blended or poorly fitted star"
+252905401,104.22786,48.49745,14.09,2.198082,1843.7744,6270.0,sectors 20-23,Dip not proven to be on this star
+252905402,104.22904,48.49502,14.11,2.198051,1843.777,12050.0,sectors 20-23,"Passed every test, and new"
+252917702,104.97959,48.99122,13.78,1.471945,1843.9277,6350.0,sectors 20-23,Dip not proven to be on this star
+252953399,107.30742,48.63102,13.5,1.63748,1843.0635,13840.0,sectors 20-23,"Passed every test, and new"
+255807400,219.61549,52.16574,13.84,2.051433,1739.4189,26320.0,sectors 20-23,"Passed, but already published"
+255828577,219.89439,53.62273,13.55,0.695799,1739.058,3740.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+255865498,307.1003,68.63883,13.57,1.349631,1711.8187,3850.0,neighboring fields,Too deep or too large for a planet
+255908810,247.19102,39.39646,14.25,0.511013,1955.9228,5500.0,neighboring fields,"Known binary, blended or poorly fitted star"
+256453450,298.86855,60.08511,14.22,0.659746,1683.4195,10470.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+256624211,300.36913,62.41675,14.12,1.355558,1683.4162,2750.0,neighboring fields,Dip shape does not fit a planet
+257063503,228.03762,72.94005,14.7,1.60937,1683.7894,18280.0,sectors 20-23,"Passed every test, and new"
+257245358,6.71205,0.41482,13.76,1.40979,2448.3084,12760.0,sectors 42 and 46,Dip shape does not fit a planet
+257886709,43.30314,13.90787,13.94,1.613421,2448.2265,7400.0,sectors 42 and 46,Dip not proven to be on this star
+258109360,238.98076,26.48373,15.16,0.603347,1956.421,27220.0,neighboring fields,"Known binary, blended or poorly fitted star"
+259263895,43.02928,45.56559,14.31,0.833084,1791.2418,3730.0,neighboring fields,Too deep or too large for a planet
+259293293,43.01081,44.68227,15.01,0.572685,1791.225,10930.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+259294846,42.96615,43.14417,13.63,1.530244,1791.2629,15790.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+259300882,43.11689,46.73185,13.32,0.82413,1790.8916,39640.0,neighboring fields,Too deep or too large for a planet
+259463386,43.46916,47.95426,14.97,0.918501,1790.7781,2780.0,neighboring fields,Too deep or too large for a planet
+259965848,319.08174,65.87138,14.18,1.52825,1739.2643,4220.0,neighboring fields,Too deep or too large for a planet
+262753844,108.07108,11.37621,13.61,0.729394,1492.1858,7500.0,sectors 42 and 46,"Known binary, blended or poorly fitted star"
+264104927,315.71116,80.42405,14.4,1.726787,1766.2816,6710.0,neighboring fields,Dip shape does not fit a planet
+264192113,318.18636,82.10633,14.0,1.703958,1791.302,8150.0,neighboring fields,Dip shape does not fit a planet
+264225459,319.02889,83.14482,13.42,0.456841,1790.9629,5500.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+264402092,323.46539,78.32951,13.38,1.366142,1765.5505,46010.0,neighboring fields,"Known binary, blended or poorly fitted star"
+264411502,108.9904,12.09248,14.82,1.042631,1492.0585,5740.0,sectors 42 and 46,"Known binary, blended or poorly fitted star"
+264597989,109.35297,11.35153,14.68,1.742392,1491.9079,10070.0,sectors 42 and 46,"Passed, but already published"
+264698169,326.84306,85.01015,13.82,0.989098,1791.5785,8110.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+265340766,133.51,6.05242,14.22,2.05239,1519.0632,13770.0,sectors 42 and 46,"Known binary, blended or poorly fitted star"
+265692457,334.48816,2.54076,15.01,0.607807,2447.937,17960.0,sectors 42 and 46,"No dip on this star in Gaia, or data unclear"
+267777004,10.45334,34.60745,13.79,0.491175,1765.0753,2920.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+268394128,277.10883,85.17161,13.31,0.973962,1791.5334,6090.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+270255373,262.38869,42.05395,14.33,0.900731,1984.4633,5740.0,neighboring fields,Depth changes with color
+274928255,233.25764,28.72621,14.21,1.789473,1956.3886,12120.0,neighboring fields,Size not pinned down
+275423517,319.93168,64.72875,15.21,1.537077,1739.308,4350.0,neighboring fields,Dip shape does not fit a planet
+277673056,153.17546,0.05224,14.34,1.548349,1518.5892,12450.0,sectors 42 and 46,"Passed, but already published"
+277673742,153.17746,3.40818,14.41,1.640186,1518.7697,14180.0,sectors 42 and 46,"Known binary, blended or poorly fitted star"
+278278978,281.2673,21.49054,15.21,0.490005,2010.4946,5480.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+279825309,138.19513,50.28052,14.96,1.147865,1871.7044,10480.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+283544585,13.33028,36.6672,15.13,0.551875,1765.1588,19360.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+283770454,134.53129,7.52758,14.54,1.191651,1518.134,4750.0,sectors 42 and 46,Dip shape does not fit a planet
+284062488,175.17168,25.77182,14.81,0.567859,1901.5267,18660.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+284063345,186.11925,28.29876,14.19,1.745553,1903.9126,13690.0,sectors 20-23,Dip not proven to be on this star
+284066711,119.07844,53.17212,14.98,0.652632,1842.5838,11170.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+284202576,208.3821,64.74325,13.68,0.451484,1683.3983,9040.0,sectors 20-23,"Known binary, blended or poorly fitted star"
+284575483,100.55311,29.14221,15.28,0.650999,1842.6023,34580.0,sectors 20-23,"Known binary, blended or poorly fitted star"
+285094190,186.49968,46.59555,13.69,1.751703,1903.6804,19230.0,sectors 20-23,Dip shape does not fit a planet
+285278439,35.83211,30.07958,13.91,0.793843,1791.1853,7200.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+286213660,248.77978,50.6037,14.98,1.393629,1929.9909,30630.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+286727585,143.01071,21.14247,14.02,1.725158,1871.166,35870.0,sectors 20-23,"Known binary, blended or poorly fitted star"
+287140295,138.061,55.83658,14.21,1.692273,1871.9236,7300.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+287151358,253.75879,64.2561,13.66,1.454235,1683.553,20690.0,neighboring fields,"Passed, but already published"
+287151920,253.83704,62.44994,13.77,1.787962,1685.0753,42310.0,neighboring fields,Too deep or too large for a planet
+287268983,154.98847,64.48161,13.89,1.969685,1685.2199,13990.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+288316347,263.39199,79.37212,14.39,2.083946,1684.9765,5380.0,neighboring fields,Dip shape does not fit a planet
+288535621,38.9364,42.62409,13.69,1.5681,1791.7782,5490.0,neighboring fields,"Known binary, blended or poorly fitted star"
+288538330,38.85267,45.38252,13.63,0.505888,1791.1409,9040.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+288624250,43.61598,46.53798,15.2,1.422547,1791.8827,15360.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+289017984,276.93562,38.75781,15.33,0.790418,2010.9447,6170.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+289371879,278.23625,40.87295,14.36,0.577513,1683.8124,8590.0,neighboring fields,"Known binary, blended or poorly fitted star"
+289808646,269.11446,17.18105,13.67,0.791117,2010.6698,8410.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+289920797,97.56096,79.7655,14.7,1.217397,1816.7604,18840.0,sectors 20-23,"Passed every test, and new"
+289970536,118.34115,81.82079,13.7,1.811823,1816.2338,3040.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+291039187,170.30951,12.00751,15.15,0.752302,1901.479,26960.0,sectors 20-23,"Known binary, blended or poorly fitted star"
+292401676,31.9981,42.39664,15.2,0.56323,1790.9974,5950.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+293061990,35.24567,43.92334,14.36,1.579269,1791.1054,9700.0,neighboring fields,Dip not proven to be on this star
+293308422,356.27379,0.12675,13.51,0.701642,2448.201,4230.0,sectors 42 and 46,"No dip on this star in Gaia, or data unclear"
+293340184,356.30865,5.49699,13.4,1.46899,2448.2466,21360.0,sectors 42 and 46,"Known binary, blended or poorly fitted star"
+293362042,119.39726,21.68389,14.71,0.620059,2500.8786,2250.0,sectors 42 and 46,"No dip on this star in Gaia, or data unclear"
+293566943,145.37774,86.26953,15.34,1.513196,1816.242,12330.0,sectors 20-23,Dip not proven to be on this star
+294499043,110.40259,13.80728,14.82,1.450149,1491.7192,3290.0,sectors 42 and 46,Depth changes with color
+301499065,166.15232,5.93706,15.15,0.973905,2525.5843,28180.0,sectors 42 and 46,Too deep or too large for a planet
+302427507,101.73167,77.91058,13.98,1.164796,1816.596,18280.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+302908069,110.25013,34.85635,15.24,0.510065,1842.8123,29150.0,sectors 20-23,Dip not proven to be on this star
+305859198,318.05238,65.30677,14.36,0.91622,1739.478,3210.0,neighboring fields,Dip not proven to be on this star
+306349435,31.78076,23.2166,15.03,0.549281,1765.1568,2820.0,sectors 42 and 46,Dip shape does not fit a planet
+306402647,32.48146,22.05446,14.27,2.212248,1766.6138,15510.0,sectors 42 and 46,Too deep or too large for a planet
+308025598,260.62462,44.42229,14.42,1.154688,1984.3674,17750.0,neighboring fields,"Passed, but already published"
+309850349,155.99186,59.50132,14.26,1.935475,1873.6888,18810.0,sectors 20-23,"Known binary, blended or poorly fitted star"
+309964948,138.33235,74.06981,14.73,1.138781,1684.1963,7800.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+310001176,211.62171,82.79363,14.32,0.851334,1683.9712,21510.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+310758509,344.41441,4.80631,15.26,0.73946,2447.7497,6450.0,sectors 42 and 46,"Known binary, blended or poorly fitted star"
+310976953,346.8234,5.76943,14.91,1.592994,2448.3279,18040.0,sectors 42 and 46,"Known binary, blended or poorly fitted star"
+310980000,190.51978,64.69817,13.35,1.27387,1684.1453,43660.0,sectors 20-23,Dip shape does not fit a planet
+311148619,59.96602,10.7628,14.56,1.684587,1438.3827,18470.0,sectors 42 and 46,"No dip on this star in Gaia, or data unclear"
+312066509,139.74904,6.93857,15.24,0.534252,1517.4907,11190.0,sectors 42 and 46,"No dip on this star in Gaia, or data unclear"
+312187146,141.10635,12.03761,13.66,0.612183,2551.9355,2460.0,sectors 42 and 46,Dip shape does not fit a planet
+312812788,91.80089,73.37668,14.27,1.043736,1816.8849,34100.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+313056352,144.38799,77.63922,13.51,0.714548,1683.6394,46340.0,sectors 20-23,Too deep or too large for a planet
+316826827,275.36935,40.03745,14.86,0.790426,2010.867,15420.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+317959546,330.79485,-4.56601,14.43,0.562935,2448.0236,24170.0,sectors 42 and 46,"No dip on this star in Gaia, or data unclear"
+318026339,108.24456,51.59349,14.66,1.175152,1842.6617,11780.0,sectors 20-23,"Known binary, blended or poorly fitted star"
+318069281,108.50824,52.43472,15.24,0.47494,1842.7366,17970.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+318118156,109.06619,49.43588,14.29,0.717444,1843.116,7370.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+318358325,166.08155,51.55862,14.62,0.673485,1872.105,11380.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+321439071,203.53189,32.54125,15.32,1.34991,1930.1559,32930.0,sectors 20-23,"Known binary, blended or poorly fitted star"
+321550620,320.65902,68.55015,13.4,0.970101,1764.9309,32540.0,neighboring fields,"Known binary, blended or poorly fitted star"
+321667837,264.17934,51.6909,14.41,1.993966,1684.0192,9850.0,neighboring fields,Dip shape does not fit a planet
+321730444,321.96984,69.31695,14.16,0.514065,1738.8589,5400.0,neighboring fields,"Known binary, blended or poorly fitted star"
+322582249,93.52982,56.63569,13.43,1.06773,1817.0636,48670.0,sectors 20-23,"Known binary, blended or poorly fitted star"
+322733019,171.74027,-8.18811,14.91,0.506637,1544.1506,15680.0,sectors 42 and 46,Dip shape does not fit a planet
+323142439,321.86124,77.76146,13.85,0.987137,1765.5883,20570.0,neighboring fields,"Known binary, blended or poorly fitted star"
+328328532,112.71899,48.49853,14.44,0.525373,1842.9793,21180.0,sectors 20-23,"Known binary, blended or poorly fitted star"
+328860745,184.83104,26.92115,14.46,0.972134,1903.3602,26090.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+328861836,184.9674,27.91493,14.42,1.09095,1903.4654,15150.0,sectors 20-23,Dip not proven to be on this star
+329448442,273.25758,21.00686,15.21,1.259839,2010.9855,9950.0,neighboring fields,"Two similar stars, or too heavy"
+332062769,100.99974,29.40472,14.23,1.404009,1842.583,8520.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+332209192,120.36259,36.74912,14.54,0.592963,1842.7212,6540.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+332506555,269.87774,39.32548,13.95,1.95788,1984.2374,4040.0,neighboring fields,Depth changes with color
+333792694,120.20056,36.12269,13.41,0.61389,1842.8515,49400.0,sectors 20-23,Too deep or too large for a planet
+336559459,281.42449,26.24796,14.42,0.705043,2010.7008,8480.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+336892297,18.04607,3.96974,13.94,0.678358,2448.0447,3220.0,sectors 42 and 46,Dip not proven to be on this star
+337045402,32.67192,10.76403,15.27,0.535324,2447.8853,17140.0,sectors 42 and 46,Dip shape does not fit a planet
+339427525,92.32132,61.12776,14.12,1.310546,1816.1772,17260.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+339504777,92.63648,62.93953,15.34,1.407623,1817.3654,38700.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+339505339,92.8349,61.9928,14.35,2.007767,1816.7091,35240.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+341544294,196.70708,56.75184,13.96,0.497919,1711.7993,3370.0,sectors 20-23,Too deep or too large for a planet
+341844298,263.73949,21.3252,13.38,0.494841,1983.9686,2780.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+342056782,270.064,18.46186,14.99,0.798379,2010.9944,9350.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+342326914,275.97506,17.96868,14.24,0.656087,2010.7594,4020.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+342648665,276.89702,18.1642,14.04,1.872957,2011.5186,11320.0,neighboring fields,Too deep or too large for a planet
+343327905,309.95613,63.24715,13.37,1.17776,1712.2195,31530.0,neighboring fields,Too deep or too large for a planet
+345078723,164.8007,3.71134,13.74,1.287082,2526.5016,12140.0,sectors 42 and 46,Too deep or too large for a planet
+345291313,235.60852,23.36556,14.68,0.783952,1956.4465,8370.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+346262775,280.39909,19.06988,14.34,0.591484,2010.6839,20030.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+346543080,55.12362,25.82619,14.26,1.513892,1792.1229,7410.0,neighboring fields,Too deep or too large for a planet
+346891286,58.14778,41.46288,13.77,2.189047,1791.7332,7760.0,neighboring fields,Too deep or too large for a planet
+346891287,58.14961,41.46201,14.43,2.189053,1791.7332,10280.0,neighboring fields,"Known binary, blended or poorly fitted star"
+346968244,282.82999,20.58165,13.32,0.751186,2010.6938,21200.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+347054160,282.95299,18.49777,14.42,1.052108,2010.7042,9120.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+347059302,282.95765,18.49848,13.78,1.052108,2010.6968,6010.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+347161739,283.01136,21.85838,13.59,0.714158,2010.7855,11060.0,neighboring fields,"Known binary, blended or poorly fitted star"
+347332311,189.8699,20.39275,15.2,0.533792,1930.9503,26640.0,sectors 20-23,"Known binary, blended or poorly fitted star"
+347470280,28.68511,6.87074,13.45,0.499488,2447.9132,41350.0,sectors 42 and 46,"No dip on this star in Gaia, or data unclear"
+348145208,281.57938,18.22951,13.38,0.615109,2010.507,15520.0,neighboring fields,"Known binary, blended or poorly fitted star"
+348213376,281.74727,22.95841,13.92,0.529775,2010.4102,13020.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+348328781,281.88038,17.97023,13.36,1.060244,2011.1928,6800.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+348988580,184.04765,-13.79739,14.02,1.128768,1569.6086,9750.0,sectors 42 and 46,"No dip on this star in Gaia, or data unclear"
+349125200,185.69623,-13.315,14.4,1.89006,1571.2822,10710.0,sectors 42 and 46,"No dip on this star in Gaia, or data unclear"
+349853519,156.89058,31.75616,13.91,1.599637,1871.3252,43130.0,sectors 20-23,Dip not proven to be on this star
+350020979,154.60671,9.38191,14.81,0.628811,2525.7336,11090.0,sectors 42 and 46,Dip not proven to be on this star
+351652489,256.39845,21.58978,14.74,0.495785,1984.0346,11630.0,neighboring fields,"Known binary, blended or poorly fitted star"
+352808993,53.07126,38.20372,14.54,1.136268,1791.1085,10260.0,neighboring fields,Too deep or too large for a planet
+352826602,313.4203,60.89407,13.95,1.530781,1739.1219,32980.0,neighboring fields,"Known binary, blended or poorly fitted star"
+353928439,55.06268,26.62469,13.81,1.162195,1791.781,2820.0,sectors 42 and 46,Dip shape does not fit a planet
+353929079,55.05732,27.88172,14.76,0.549302,1791.1955,14930.0,sectors 42 and 46,"Known binary, blended or poorly fitted star"
+354796735,53.82156,49.50333,14.88,0.742623,1790.897,4440.0,neighboring fields,Too deep or too large for a planet
+355784836,118.84597,53.73769,14.94,1.379679,1843.0327,36270.0,sectors 20-23,Dip not proven to be on this star
+355786219,128.26619,49.14496,15.16,1.792609,1843.7106,44650.0,sectors 20-23,Size not pinned down
+355998993,190.39196,82.65824,14.68,0.554799,1683.6553,25600.0,sectors 20-23,Dip shape does not fit a planet
+356377500,170.26623,14.47588,14.74,0.703378,1901.6559,16600.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+356660164,137.12745,73.84832,13.9,1.293994,1684.4671,13480.0,sectors 20-23,Dip shape does not fit a planet
+356699336,175.51147,73.45219,13.71,1.068862,1684.0751,46970.0,sectors 20-23,Too deep or too large for a planet
+357625282,264.69375,29.84995,14.31,0.932531,1983.7364,29100.0,neighboring fields,Too deep or too large for a planet
+357720777,276.95069,46.8859,13.87,0.548968,1683.8553,3430.0,neighboring fields,Dip shape does not fit a planet
+359048085,182.84048,32.49215,15.03,0.631261,1902.3736,23020.0,sectors 20-23,"Known binary, blended or poorly fitted star"
+359411673,265.21367,27.55315,13.43,1.379446,1984.2824,13280.0,neighboring fields,Too deep or too large for a planet
+361950949,126.53645,31.03262,14.75,1.562216,2501.3183,36610.0,sectors 42 and 46,Dip shape does not fit a planet
+362106615,260.22133,22.43776,15.1,1.309001,1984.4768,8600.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+362217042,275.26989,53.01806,14.23,0.534842,1683.6542,19570.0,neighboring fields,"Known binary, blended or poorly fitted star"
+363549911,171.68463,2.09165,13.89,1.195641,2526.4422,7450.0,sectors 42 and 46,"No dip on this star in Gaia, or data unclear"
+365227535,36.07461,7.37294,15.2,0.505332,1411.3123,13620.0,sectors 42 and 46,"No dip on this star in Gaia, or data unclear"
+366776682,188.95502,2.93961,14.06,0.553061,1930.4592,12590.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+367077207,316.12697,73.61377,14.11,0.811986,1739.0366,21960.0,neighboring fields,"Known binary, blended or poorly fitted star"
+367516379,120.80533,24.72677,14.5,0.613632,2500.5499,3950.0,sectors 42 and 46,"No dip on this star in Gaia, or data unclear"
+371790764,173.98454,73.90488,14.28,1.610818,1684.1458,25320.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+373615320,114.21561,42.63322,13.83,2.097333,1843.8386,17130.0,sectors 20-23,Dip shape does not fit a planet
+373730924,193.68819,28.52165,14.81,1.992224,1930.7695,25220.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+376652021,198.51134,33.87948,13.76,0.691003,1930.5327,21000.0,sectors 20-23,"Known binary, blended or poorly fitted star"
+376758185,179.11426,5.89088,13.38,0.981403,2552.0325,48320.0,sectors 42 and 46,Too deep or too large for a planet
+376881367,284.08813,77.86292,13.97,0.571571,1683.6648,4340.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+376917813,205.29107,2.10546,14.59,1.793596,1931.1285,5770.0,sectors 42 and 46,"No dip on this star in Gaia, or data unclear"
+377041621,147.45997,8.51954,14.09,0.711489,2526.1978,5360.0,sectors 42 and 46,"Alternate dips differ, or a second eclipse"
+377166492,149.72431,8.03252,13.7,0.501756,2526.6282,4430.0,sectors 42 and 46,Dip shape does not fit a planet
+377390231,161.47656,55.68218,14.94,1.678581,1873.3293,29710.0,sectors 20-23,"Known binary, blended or poorly fitted star"
+381230171,18.68933,13.0456,15.02,1.823998,2448.1598,6120.0,sectors 42 and 46,Dip not proven to be on this star
+381848368,52.56957,41.11426,15.0,0.873614,1791.4957,16570.0,neighboring fields,Too deep or too large for a planet
+384880905,16.00232,16.95357,13.59,1.842305,1766.3954,12620.0,sectors 42 and 46,"Passed every test, and new"
+385115159,20.44266,12.40378,14.1,1.665786,2448.7828,8760.0,sectors 42 and 46,Dip not proven to be on this star
+385151159,51.0303,46.65409,13.39,0.463065,1791.0876,6660.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+385151172,51.02661,46.66202,14.44,0.463064,1791.0888,7390.0,neighboring fields,Dip shape does not fit a planet
+386825391,120.31998,23.78674,13.84,1.940029,2500.6597,16910.0,sectors 42 and 46,Dip shape does not fit a planet
+387057483,106.72478,85.8345,14.89,0.768971,1816.7952,23480.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+387280885,109.97922,15.8026,13.95,0.835212,1492.4633,4500.0,sectors 42 and 46,"No dip on this star in Gaia, or data unclear"
+387448841,311.53524,68.27997,14.9,1.910161,1713.1378,6610.0,neighboring fields,Dip not proven to be on this star
+387529062,312.39382,68.92417,14.53,0.714993,1739.3457,6540.0,neighboring fields,"Known binary, blended or poorly fitted star"
+387602246,312.82545,67.37328,14.87,2.143047,1712.1199,15130.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+388135363,318.3591,66.8585,14.34,1.455286,1764.805,10060.0,neighboring fields,"Passed every test, and new"
+393496970,160.75007,10.0992,14.34,1.753814,2526.588,10490.0,sectors 42 and 46,"Known binary, blended or poorly fitted star"
+393651103,239.92468,16.87492,13.42,0.575372,1956.3338,5090.0,neighboring fields,"Known binary, blended or poorly fitted star"
+393946979,211.79508,43.87113,14.44,1.120149,1739.3855,16970.0,sectors 20-23,"Passed every test, and new"
+393960195,212.01723,44.86719,13.63,0.581394,1739.1321,43990.0,sectors 20-23,Too deep or too large for a planet
+393998101,261.87547,16.51537,13.31,1.042991,1984.5613,3740.0,neighboring fields,Too deep or too large for a planet
+396738256,97.38443,70.33522,15.11,0.685,1816.7827,14030.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+396739318,97.44509,67.99862,13.42,1.246838,1816.5216,20590.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+396800288,98.54343,68.21937,13.93,1.186878,1816.5224,14550.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+397119694,35.45379,89.5958,13.69,1.369493,1816.9,41450.0,sectors 20-23,"Known binary, blended or poorly fitted star"
+397142149,57.6132,85.70795,13.59,0.481131,1816.1449,3040.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+399057180,187.89901,7.6545,13.97,0.771401,1930.3922,48700.0,sectors 20-23,Too deep or too large for a planet
+400025204,18.42654,34.27717,14.98,0.554713,1764.81,24140.0,neighboring fields,Dip shape does not fit a planet
+400409254,291.82978,84.08783,14.97,1.466085,1791.3241,37690.0,sectors 20-23,"Passed every test, and new"
+400618258,95.97824,33.92192,15.29,0.759041,1842.9598,6010.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+400733005,127.61148,30.09146,14.6,2.099769,2500.5201,7180.0,sectors 42 and 46,Dip shape does not fit a planet
+404739549,30.66502,15.64259,15.15,0.589614,2447.883,18950.0,sectors 42 and 46,"No dip on this star in Gaia, or data unclear"
+405291676,1.26351,7.17384,13.7,0.938442,2448.545,5440.0,sectors 42 and 46,Dip not proven to be on this star
+406140185,142.65147,11.19178,14.3,1.891333,2526.7589,22320.0,sectors 42 and 46,Dip shape does not fit a planet
+406537067,312.60172,83.73502,14.62,1.886807,1791.5728,19530.0,sectors 20-23,"Passed, but already published"
+407578112,119.29435,46.21128,13.97,2.037374,1842.9168,7900.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+408196234,56.02285,33.4,13.41,0.735844,1791.0201,4020.0,neighboring fields,"Known binary, blended or poorly fitted star"
+408413007,357.6867,8.2508,13.89,1.116042,2448.544,14850.0,sectors 42 and 46,"Two similar stars, or too heavy"
+408816478,127.10528,12.18543,14.18,1.15055,1492.307,6970.0,sectors 42 and 46,Dip not proven to be on this star
+410707618,51.92987,48.78608,13.92,0.76894,1791.1381,4150.0,neighboring fields,Dip shape does not fit a planet
+411122060,151.03602,7.2092,14.63,1.619918,2526.9686,19850.0,sectors 42 and 46,Too deep or too large for a planet
+411280219,196.64693,5.09889,14.55,0.654655,1931.0069,9930.0,sectors 20-23,Dip not proven to be on this star
+411527509,6.45684,23.41637,14.31,0.828764,1764.9494,13970.0,neighboring fields,"Known binary, blended or poorly fitted star"
+411549600,7.13758,21.51254,13.62,0.907539,1765.4894,15290.0,neighboring fields,"Known binary, blended or poorly fitted star"
+415901485,27.95437,42.76982,14.19,0.815906,1790.9172,20900.0,neighboring fields,Dip shape does not fit a planet
+416260600,287.28676,56.4423,13.55,1.518149,1684.3348,8760.0,neighboring fields,Too deep or too large for a planet
+416520343,157.72467,57.07776,13.87,1.142056,1872.8043,4630.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+416740316,54.00604,9.9437,14.08,1.552973,1438.6272,10840.0,sectors 42 and 46,"No dip on this star in Gaia, or data unclear"
+417562194,317.56795,62.54801,14.82,2.137216,1712.578,23580.0,neighboring fields,Too deep or too large for a planet
+417643956,310.13578,78.48548,13.39,0.776439,1764.8616,3400.0,neighboring fields,"Known binary, blended or poorly fitted star"
+417735337,299.37601,67.2381,14.53,0.70951,1683.7935,3680.0,neighboring fields,Too deep or too large for a planet
+417829910,138.19964,65.14047,13.9,0.706043,1842.7099,7510.0,sectors 20-23,Dip not proven to be on this star
+417834952,138.44921,63.55944,13.52,1.511218,1842.913,44300.0,sectors 20-23,Too deep or too large for a planet
+418084367,45.76105,45.8244,15.28,2.052145,1791.9925,25700.0,neighboring fields,Dip not proven to be on this star
+419997921,34.86371,2.58625,14.07,1.539655,1412.2352,20390.0,sectors 42 and 46,Dip shape does not fit a planet
+421330798,288.94636,54.74152,14.88,2.081306,1684.3996,7380.0,neighboring fields,Dip shape does not fit a planet
+422077857,342.18399,1.60364,14.87,0.910957,2448.3048,15420.0,sectors 42 and 46,Dip shape does not fit a planet
+422339737,315.4852,64.86628,15.18,1.856842,1712.1759,22140.0,neighboring fields,Dip shape does not fit a planet
+422588778,352.93942,1.06174,15.11,1.183502,2447.9939,15950.0,sectors 42 and 46,"No dip on this star in Gaia, or data unclear"
+422606529,353.78509,3.79359,13.43,0.455902,2448.1014,4090.0,sectors 42 and 46,"Alternate dips differ, or a second eclipse"
+422926491,40.24307,46.25169,15.01,0.941411,1790.7311,4890.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+422961479,41.94634,42.47696,15.21,1.344253,1791.9213,5720.0,neighboring fields,"Known binary, blended or poorly fitted star"
+423929721,308.36699,66.49244,13.7,1.182588,1711.5557,3570.0,neighboring fields,Dip shape does not fit a planet
+424011664,10.24142,36.24209,15.17,0.718239,1765.3102,12660.0,neighboring fields,Too deep or too large for a planet
+426735545,71.32557,81.92139,15.01,0.870374,1816.3244,12200.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+428786793,69.94881,84.96895,15.27,1.148435,1816.6236,11300.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+429032137,1.3293,5.44265,14.9,2.10701,2449.5108,6320.0,sectors 42 and 46,Too deep or too large for a planet
+431778527,53.83188,43.78338,13.99,0.700697,1791.0946,4940.0,neighboring fields,Dip not proven to be on this star
+431865301,55.96104,46.87786,14.22,0.680627,1791.2842,3030.0,neighboring fields,Too deep or too large for a planet
+431866883,55.95619,45.91211,13.83,1.179485,1790.822,5820.0,neighboring fields,Dip shape does not fit a planet
+431890866,55.99873,45.12117,14.99,1.510609,1791.6218,10600.0,neighboring fields,Too deep or too large for a planet
+431893766,56.1368,47.04796,13.49,0.539191,1790.9318,2110.0,neighboring fields,Dip not proven to be on this star
+431927149,56.20302,42.64275,14.57,1.538267,1792.0001,10190.0,neighboring fields,Dip not proven to be on this star
+431961526,56.71245,42.34163,14.06,0.492708,1790.9699,5080.0,neighboring fields,Dip shape does not fit a planet
+431990771,56.8254,44.54604,14.13,0.976382,1791.1028,4570.0,neighboring fields,Dip not proven to be on this star
+432049320,57.16856,44.09004,14.7,0.940512,1791.6137,20920.0,neighboring fields,Dip shape does not fit a planet
+432096533,57.6552,43.02836,14.57,1.453397,1791.5264,5410.0,neighboring fields,Dip not proven to be on this star
+432694685,14.15334,38.16706,15.34,0.948281,1765.4627,17730.0,neighboring fields,"Known binary, blended or poorly fitted star"
+433140469,40.77376,40.60181,14.77,0.50679,1791.1895,13880.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+433286927,41.93962,38.81066,13.46,2.043782,1791.0674,47090.0,neighboring fields,Too deep or too large for a planet
+433350638,42.15177,41.87899,14.63,0.951844,1791.317,12400.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+433417572,42.50929,41.0921,15.29,0.717321,1791.1706,5930.0,neighboring fields,Dip not proven to be on this star
+433500919,52.65818,38.49755,14.83,0.49464,1790.9916,13270.0,neighboring fields,Too deep or too large for a planet
+437757224,5.58596,28.32528,13.97,0.776071,1765.0823,6380.0,neighboring fields,Too deep or too large for a planet
+437757228,5.5849,28.33068,14.52,0.776073,1765.0779,8010.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+439852408,335.33816,-2.53282,15.1,0.758539,2447.7282,30380.0,sectors 42 and 46,Dip shape does not fit a planet
+440661167,7.15523,27.79805,14.67,0.908671,1764.8323,19170.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+440778435,108.78392,14.7929,14.82,0.831267,1492.4941,3180.0,sectors 42 and 46,"No dip on this star in Gaia, or data unclear"
+440787860,109.08707,11.96161,15.07,1.397003,1491.691,2240.0,sectors 42 and 46,Dip not proven to be on this star
+440825607,109.26606,17.85989,15.1,1.22351,2501.381,7850.0,sectors 42 and 46,"Passed every test, and new"
+441809977,266.55871,76.19336,13.42,1.095501,1683.8685,47370.0,neighboring fields,Too deep or too large for a planet
+441810396,266.72154,77.73909,13.62,1.80475,1684.859,43360.0,neighboring fields,Too deep or too large for a planet
+443886092,121.75144,10.70328,14.94,1.260399,1492.1115,4380.0,sectors 42 and 46,Dip shape does not fit a planet
+443886094,121.75108,10.70519,14.93,1.260398,1492.1154,4410.0,sectors 42 and 46,Too deep or too large for a planet
+445066560,130.45021,55.64723,13.38,0.517292,1842.768,48020.0,sectors 20-23,Too deep or too large for a planet
+445072529,198.24404,25.18237,14.69,0.653846,1930.2216,12040.0,sectors 20-23,Dip not proven to be on this star
+445807858,167.72749,48.40734,14.61,0.572901,1871.9112,13910.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+445872000,230.16658,30.52662,15.23,0.612274,1956.103,23520.0,neighboring fields,"Known binary, blended or poorly fitted star"
+445886244,238.79907,23.40663,14.01,1.474202,1956.4269,16390.0,neighboring fields,"Passed, but already published"
+446155763,87.37391,83.41544,13.74,1.897913,1817.2598,4660.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+446156758,88.87987,79.45708,14.54,1.062121,1816.7399,9570.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+446171342,206.1843,77.47953,14.59,1.936624,1684.7246,5840.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+453368195,112.93259,50.35623,13.86,1.470165,1843.3892,4410.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+453386445,113.73045,49.26601,14.72,0.827283,1842.5641,21640.0,sectors 20-23,Too deep or too large for a planet
+453388943,113.98924,53.28996,13.48,0.791316,1843.361,31420.0,sectors 20-23,"Known binary, blended or poorly fitted star"
+453389433,114.0075,53.20858,13.69,1.102174,1842.9493,3390.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+453443699,147.63738,48.45157,13.64,1.346636,1871.9244,15890.0,sectors 20-23,"Known binary, blended or poorly fitted star"
+455304361,147.58332,2.65858,14.18,1.747277,1517.9348,25710.0,sectors 42 and 46,Dip not proven to be on this star
+456110372,51.54273,46.07539,14.12,1.105231,1790.8419,6290.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+456131239,51.60338,43.38391,15.29,1.001072,1791.4833,11040.0,neighboring fields,Dip not proven to be on this star
+456134950,51.65888,45.98241,14.73,1.209288,1791.7258,15110.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+456141674,51.89794,45.51051,14.45,0.58052,1791.0023,16210.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+456166577,51.91033,46.50668,13.43,1.592355,1791.8332,4070.0,neighboring fields,"Known binary, blended or poorly fitted star"
+456268533,102.51467,68.75711,13.5,0.814799,1843.0339,2460.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+458461286,232.15448,71.33184,13.36,0.903226,1683.6966,40640.0,sectors 20-23,Too deep or too large for a planet
+458711463,232.07037,19.52368,15.25,1.510174,1957.3736,3900.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+459766716,143.36143,57.11169,14.45,2.015672,1871.8804,14310.0,sectors 20-23,"Passed every test, and new"
+459788115,144.26217,57.45185,14.98,0.737298,1871.9217,14880.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+459798252,192.99327,36.81768,13.61,0.733089,1903.4629,43080.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+459831500,213.34405,23.64125,15.25,0.611636,1930.4428,22500.0,sectors 20-23,"Known binary, blended or poorly fitted star"
+459864191,80.52407,85.33273,14.3,1.90239,1817.8592,18210.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+459904865,131.71345,87.16304,14.58,1.394955,1816.8919,27600.0,sectors 20-23,"Known binary, blended or poorly fitted star"
+459905452,133.32159,84.78953,15.25,1.008547,1816.8231,32010.0,sectors 20-23,Too deep or too large for a planet
+459957221,249.59174,85.26118,13.56,0.485173,1683.7945,3160.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+461596941,9.59558,84.44454,14.32,1.871226,1791.8554,8730.0,sectors 20-23,Dip not proven to be on this star
+461639216,22.34766,85.19924,14.08,1.329758,1791.9338,10230.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+461655341,123.71686,49.45412,14.67,0.786473,1843.3013,17440.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+462573320,224.80101,59.18694,13.6,1.514116,1712.6673,34120.0,sectors 20-23,Too deep or too large for a planet
+462669142,263.35561,22.46107,13.67,0.674716,1983.7775,15420.0,neighboring fields,"Known binary, blended or poorly fitted star"
+462670170,263.48851,23.96858,14.84,0.469029,1984.1136,14470.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+467294094,309.17035,61.71414,13.96,1.239901,1711.9442,7350.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+467294103,309.17329,61.7101,13.9,1.239902,1711.9504,7200.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+467573149,47.91508,35.15945,14.94,1.520442,1790.8896,2870.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+467822520,58.27188,38.84006,15.16,0.499062,1790.8197,7750.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+468859969,93.71164,70.76288,14.07,1.130443,1816.9274,5820.0,sectors 20-23,"Known binary, blended or poorly fitted star"
+468872104,93.89051,66.52807,15.14,1.104518,1816.9563,30830.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+468917350,96.10808,68.2499,14.58,0.540966,1816.515,5630.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+470980454,111.34447,48.91674,14.14,1.472726,1843.3677,34920.0,sectors 20-23,"Known binary, blended or poorly fitted star"
+471010635,280.2084,20.97544,14.47,0.504692,2010.3171,2910.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+500281060,173.43682,36.9506,15.06,2.152626,1902.7331,23170.0,sectors 20-23,Dip not proven to be on this star
+506620655,35.08203,39.62701,14.44,0.473533,1791.0565,7940.0,neighboring fields,Too deep or too large for a planet
+506922768,96.44439,34.70528,13.4,1.475126,1843.5896,27570.0,sectors 20-23,Dip not proven to be on this star
+611017055,13.21179,9.14857,14.68,0.855081,2447.8262,24610.0,sectors 42 and 46,"Known binary, blended or poorly fitted star"
+611838422,3.79429,30.33962,14.38,2.10088,1765.1646,8030.0,neighboring fields,"Alternate dips differ, or a second eclipse"
+620298691,36.13671,24.10164,13.46,1.710925,1791.6821,8730.0,neighboring fields,"Passed, but already published"
+621654833,31.2953,43.39469,14.6,2.012128,1790.9701,17270.0,neighboring fields,Dip shape does not fit a planet
+640392006,58.43537,17.89816,14.44,1.39645,2448.5292,2710.0,sectors 42 and 46,"Known binary, blended or poorly fitted star"
+640824263,43.75217,18.66694,14.69,1.055032,2447.9554,11780.0,sectors 42 and 46,Dip shape does not fit a planet
+642473453,54.37608,42.1289,15.31,0.578847,1791.0008,4280.0,neighboring fields,Dip shape does not fit a planet
+644436197,42.00638,45.2488,14.4,0.990088,1791.3356,13430.0,neighboring fields,"No dip on this star in Gaia, or data unclear"
+740316493,113.70757,22.65006,14.67,0.515991,2552.618,15200.0,sectors 42 and 46,"No dip on this star in Gaia, or data unclear"
+743694976,110.50857,79.33801,14.04,1.614506,1817.6203,15830.0,sectors 20-23,"Known binary, blended or poorly fitted star"
+840770678,154.99772,46.12026,14.11,1.786601,1872.7203,24280.0,sectors 20-23,Dip not proven to be on this star
+841182805,146.22563,62.37437,14.6,0.683327,1872.3492,41390.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+1001109907,208.07643,48.07582,14.0,2.053727,1739.6751,27480.0,sectors 20-23,"No dip on this star in Gaia, or data unclear"
+1270466482,259.60721,34.88686,15.38,0.543429,1983.9604,3220.0,neighboring fields,Dip not proven to be on this star
+1400001899,260.72086,32.08107,15.03,1.250405,1984.4023,17400.0,neighboring fields,Size not pinned down
+1550812076,270.95307,46.4211,13.53,0.71588,1683.4199,17820.0,neighboring fields,Dip shape does not fit a planet
+1684346859,277.09702,18.82763,13.79,0.645375,2010.78,3430.0,neighboring fields,"No dip on this star in Gaia, or data unclear"

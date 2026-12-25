@@ -1,0 +1,363 @@
+tic,gaia_dr3_source_id,ra_deg,dec_deg,tess_mag,period_d,depth_ppm,sectors_with_dip,sectors_measured,on_input_list,result,detail
+219108677,2260216132816502656,271.1783,70.43035,14.03,1.994406,12555.0,41,41,1,already on a list of planets or candidates,
+350132371,2223379435271205248,329.09137,68.99803,9.27,1.03183,4617.0,11,11,1,already on a list of planets or candidates,
+85538625,494545491065242880,56.83668,69.94202,13.78,1.825758,7459.0,1,3,0,dip did not return in two sectors,
+85878813,493425019997623680,58.81754,68.6135,14.18,1.407946,6479.0,1,3,0,dip did not return in two sectors,
+102886429,1121634218339857536,128.93385,70.97089,15.21,1.034265,8667.0,1,4,0,dip did not return in two sectors,
+137545693,1144376757367657344,136.49233,80.29311,14.38,1.888743,2078.0,1,4,0,dip did not return in two sectors,
+137581060,1144928128089205248,143.4064,81.69911,14.4,0.660718,866.0,1,6,0,dip did not return in two sectors,
+141525871,1143374552519390208,102.01108,81.5789,14.16,0.921928,1891.0,1,4,0,dip did not return in two sectors,
+141605449,1142006313377127936,107.67787,79.85261,13.75,1.014869,642.0,1,5,0,dip did not return in two sectors,
+147792559,1111290459623279104,110.25151,71.3693,14.55,0.865478,2494.0,1,4,0,dip did not return in two sectors,
+154339064,1113319986289075456,98.91251,72.47561,14.06,1.282468,2138.0,1,4,0,dip did not return in two sectors,
+154435323,1138088031892660096,125.40611,78.2655,14.0,1.370028,1626.0,1,4,0,dip did not return in two sectors,
+160145961,1727765326278931072,237.19159,86.09402,14.88,1.700509,2011.0,1,8,0,dip did not return in two sectors,
+160162428,1727779379411968000,241.13822,86.39358,14.86,1.695344,2027.0,1,8,0,dip did not return in two sectors,
+219882617,1637561323616360704,261.55378,68.59849,14.85,1.211607,890.0,1,20,0,dip did not return in two sectors,
+219882618,1637561323616361088,261.58444,68.59657,14.75,1.210908,1025.0,1,20,0,dip did not return in two sectors,
+219898424,1637338913029826688,263.46539,68.5631,15.26,1.214992,2740.0,1,17,0,dip did not return in two sectors,
+230392454,2252284427733181824,286.35742,62.781,15.39,1.603892,1911.0,1,22,0,dip did not return in two sectors,
+235999433,2291933023187849088,304.65524,79.40157,15.04,0.97864,1976.0,1,9,0,dip did not return in two sectors,
+243277604,2143548122225001600,288.25569,59.25181,13.43,1.191896,459.0,0,19,0,dip did not return in two sectors,
+255926207,2246325452667476096,308.16278,66.06836,14.42,1.894457,2157.0,1,6,0,dip did not return in two sectors,
+256504806,2272680918183004544,327.039,71.73017,14.75,0.59263,3029.0,1,3,0,dip did not return in two sectors,
+256640222,2224632225689666432,327.65752,71.46738,13.91,0.592446,1335.0,1,4,0,dip did not return in two sectors,
+256640648,2272771387374074112,327.72856,71.76709,14.25,0.593548,1717.0,1,4,0,dip did not return in two sectors,
+259130545,2261667075848716160,291.71534,69.11022,14.78,1.634936,1120.0,1,20,0,dip did not return in two sectors,
+264027726,2291926391758398080,306.60923,79.49318,14.23,0.976632,1201.0,1,9,0,dip did not return in two sectors,
+281114190,500539822301466112,69.02318,71.50022,14.14,0.735751,1629.0,1,4,0,dip did not return in two sectors,
+289564221,544422808834314880,54.17116,73.18227,14.71,0.911022,4385.0,1,3,0,dip did not return in two sectors,
+298363455,1144927883275020544,142.82022,81.74115,15.07,0.657219,2257.0,1,7,0,dip did not return in two sectors,
+312849649,1122789633262460288,125.12364,72.76728,14.11,0.465748,7381.0,1,3,0,dip did not return in two sectors,
+312986167,1137733061435758592,130.87425,77.14184,13.76,1.370212,1247.0,1,4,0,dip did not return in two sectors,
+321989577,2272329143182531584,324.1148,71.36907,14.97,0.468874,2024.0,1,6,0,dip did not return in two sectors,
+321989721,2272316636237642368,323.95093,71.16393,13.9,0.467293,961.0,1,6,0,dip did not return in two sectors,
+322130612,2272704076646439808,324.44887,71.41664,13.66,0.468102,1097.0,1,5,0,dip did not return in two sectors,
+322131775,2224095182979900928,324.70234,69.80008,15.24,0.573453,2182.0,1,5,0,dip did not return in two sectors,
+322439386,2224709844337969152,328.25166,71.42387,14.25,0.589617,1820.0,1,3,0,dip did not return in two sectors,
+358617598,1130389285834979712,177.32912,80.83038,14.2,1.327064,1286.0,1,8,0,dip did not return in two sectors,
+367818368,2286357502803455744,353.72166,81.05825,13.98,1.548664,5009.0,1,4,0,dip did not return in two sectors,
+371217320,2224672460942754944,329.28803,71.59541,15.27,0.589893,3745.0,1,3,0,dip did not return in two sectors,
+387811317,2271560962512046720,315.38795,70.17214,13.46,0.645971,1217.0,0,6,0,dip did not return in two sectors,
+387832829,2270030270527219840,315.65746,67.70724,14.89,1.564674,5947.0,1,5,0,dip did not return in two sectors,
+388080437,2270937573779195904,318.23087,70.76373,15.01,1.102812,5257.0,1,6,0,dip did not return in two sectors,
+388433122,2286307268866180864,354.76187,80.90832,13.99,1.547874,5222.0,1,4,0,dip did not return in two sectors,
+388433330,2286378496603706240,354.6286,81.29661,15.23,1.550705,7821.0,1,4,0,dip did not return in two sectors,
+388436507,2286313178741142400,355.33543,81.09439,14.12,1.546518,4207.0,1,4,0,dip did not return in two sectors,
+388508478,2283309209895124224,357.11396,80.79588,15.1,1.545282,4998.0,1,3,0,dip did not return in two sectors,
+388508760,2286341181928064896,357.42064,81.31162,13.9,1.548838,8690.0,1,3,0,dip did not return in two sectors,
+388508872,2286406156193278976,357.24372,81.53884,14.71,1.54963,8352.0,1,3,0,dip did not return in two sectors,
+388508879,2286405468998509184,357.07046,81.54618,15.29,1.549005,1494.0,1,12,0,dip did not return in two sectors,
+388531483,2286324620534219008,358.41657,81.07316,15.18,1.545742,9516.0,1,4,0,dip did not return in two sectors,
+396326254,549233137845461632,41.23831,76.61238,13.85,0.782897,3896.0,1,4,0,dip did not return in two sectors,
+396443426,549191493842271104,42.59409,76.70461,15.13,0.784512,6975.0,1,4,0,dip did not return in two sectors,
+396445169,549187095795776384,42.95671,76.6186,15.2,0.786322,3305.0,1,4,0,dip did not return in two sectors,
+396471665,549198434509648256,43.25711,76.60818,14.31,0.780844,1525.0,1,4,0,dip did not return in two sectors,
+396471800,549214033830599296,43.23056,76.79917,14.91,0.780109,3772.0,1,4,0,dip did not return in two sectors,
+396534397,549000831653817984,44.15946,76.35804,15.26,0.782907,2977.0,1,4,0,dip did not return in two sectors,
+396534819,549222280167997952,44.12308,76.97924,14.74,0.785252,2520.0,1,4,0,dip did not return in two sectors,
+396562622,549208501912926336,44.4685,76.87582,14.61,0.779241,1850.0,1,4,0,dip did not return in two sectors,
+396601994,549299658298728960,44.89184,76.89661,14.94,0.784467,5697.0,1,4,0,dip did not return in two sectors,
+396603468,549110473577029760,45.14512,76.79327,14.7,0.783024,5484.0,1,4,0,dip did not return in two sectors,
+398264141,2291956559608874880,308.12321,79.71605,14.97,0.975506,2475.0,1,10,0,dip did not return in two sectors,
+415735023,1144987261198764160,142.22201,82.10192,15.02,0.658897,2490.0,1,7,0,dip did not return in two sectors,
+422424714,2272423804261536128,318.99912,70.74866,14.56,1.110705,3340.0,1,5,0,dip did not return in two sectors,
+422425127,2270856038119981312,318.97284,70.18611,14.98,1.103842,3179.0,1,6,0,dip did not return in two sectors,
+422453264,2270849544129462144,319.44131,70.20358,13.47,1.104144,1701.0,1,6,0,dip did not return in two sectors,
+802734784,1137694715966422016,123.8623,77.82802,14.87,1.362227,2159.0,1,4,0,dip did not return in two sectors,
+71347944,1110193834213873920,115.51168,70.18794,14.34,0.543278,7503.0,4,4,0,"dip returned, dropped by the automatic cuts",lasts too long
+85743179,495174171197928064,57.54561,70.95289,13.95,1.126912,55046.0,7,7,0,"dip returned, dropped by the automatic cuts",too deep
+85794423,495355624976157312,58.654,71.82427,13.68,0.530719,5589.0,3,3,0,"dip returned, dropped by the automatic cuts",second eclipse; strong variation outside the dip
+86081261,494058544854996736,60.55279,69.74296,14.88,1.856773,36616.0,3,3,0,"dip returned, dropped by the automatic cuts",alternate dips differ
+102608946,494255975909710336,61.67856,70.52878,13.9,0.548319,7691.0,3,3,0,"dip returned, dropped by the automatic cuts",strong variation outside the dip
+103073911,501332260947203328,61.05814,72.0878,14.33,1.256457,6097.0,3,4,0,"dip returned, dropped by the automatic cuts",alternate dips differ
+103221937,549898819119235968,63.13288,74.35305,14.77,0.893194,1139.0,3,8,0,"dip returned, dropped by the automatic cuts",too shallow; strong variation outside the dip
+103301072,554660739557564416,64.22186,77.881,14.31,0.751563,2033.0,2,5,0,"dip returned, dropped by the automatic cuts",combined signal too weak; alternate dips differ
+103302723,550304027811206144,64.60657,74.96875,14.31,0.452344,6598.0,5,5,0,"dip returned, dropped by the automatic cuts",strong variation outside the dip
+137206079,561870031141642880,31.04564,77.50795,15.04,1.931343,24816.0,4,4,0,"dip returned, dropped by the automatic cuts",second eclipse; strong variation outside the dip
+137267194,555129509466955264,50.7681,77.65524,14.76,1.226289,17778.0,5,5,0,"dip returned, dropped by the automatic cuts",alternate dips differ
+137332261,544708303900063232,51.39834,73.77587,13.42,1.731627,3436.0,2,3,0,"dip returned, dropped by the automatic cuts",dip missing in a sector; strong variation outside the dip
+137332603,544663395722090112,51.44984,73.39553,14.13,1.731085,7823.0,2,3,0,"dip returned, dropped by the automatic cuts",dip in fewer than two sectors in the joint data
+137420432,1149033086031219456,128.68124,83.52665,15.34,0.546667,2799.0,2,6,0,"dip returned, dropped by the automatic cuts",combined signal too weak
+137580995,1144958570817192064,143.61439,81.99582,15.25,0.659532,2847.0,2,7,0,"dip returned, dropped by the automatic cuts",combined signal too weak
+137603556,1144719598837023872,144.1863,81.38025,14.51,2.011607,37479.0,6,6,0,"dip returned, dropped by the automatic cuts",dip missing in a sector; lasts too long
+138355485,552499546373073152,86.74637,78.58484,14.65,1.777713,12057.0,3,6,0,"dip returned, dropped by the automatic cuts",dip missing in a sector
+140628604,500597512302001920,71.3002,72.19737,14.66,0.679672,34597.0,4,4,0,"dip returned, dropped by the automatic cuts",alternate dips differ
+140713746,500922692865863424,73.4094,72.91094,13.81,0.873402,22894.0,4,4,0,"dip returned, dropped by the automatic cuts",alternate dips differ
+140777019,551747617859166976,74.38705,76.09725,14.86,1.120487,53250.0,5,5,0,"dip returned, dropped by the automatic cuts",alternate dips differ; too deep
+141601262,1142002636885310592,106.16232,79.76678,13.93,1.382653,51333.0,5,5,0,"dip returned, dropped by the automatic cuts",alternate dips differ; too deep
+142092015,553457358440789120,79.33482,78.90046,14.38,2.032178,15691.0,7,7,0,"dip returned, dropped by the automatic cuts",strong variation outside the dip
+147761420,1111370861410936704,109.59577,71.809,14.36,0.858287,754.0,3,8,0,"dip returned, dropped by the automatic cuts",combined signal too weak; too shallow; lasts too long
+147796049,1111270256097191424,110.45911,71.16105,14.37,0.864197,2923.0,2,4,0,"dip returned, dropped by the automatic cuts",dip in fewer than two sectors in the joint data
+153894332,1137737631280970112,130.37973,77.23965,14.26,1.367578,2178.0,2,4,0,"dip returned, dropped by the automatic cuts",combined signal too weak; dip missing in a sector; second eclipse; lasts too long
+154436679,1149089264203504128,125.7128,83.59447,13.46,0.545871,2316.0,4,6,0,"dip returned, dropped by the automatic cuts",dip missing in a sector; strong variation outside the dip
+154907528,1729207438858465664,200.09604,88.59002,14.11,0.812782,42530.0,6,6,0,"dip returned, dropped by the automatic cuts",alternate dips differ
+155636851,1725398215182958976,202.61099,83.49262,14.16,1.424259,52652.0,6,6,0,"dip returned, dropped by the automatic cuts",too deep; strong variation outside the dip
+159244998,1722554053480202240,226.87659,83.65086,15.25,1.721995,3111.0,2,10,0,"dip returned, dropped by the automatic cuts",combined signal too weak; dip missing in a sector
+159296615,1722550961103755008,228.54581,83.6284,14.17,1.724796,1918.0,5,10,0,"dip returned, dropped by the automatic cuts",too shallow
+159299386,1722343668802516352,229.84543,83.3143,15.16,1.725031,3693.0,4,12,0,"dip returned, dropped by the automatic cuts",dip missing in a sector; lasts too long
+159332408,1723830930077802624,232.06453,83.30841,13.46,1.724791,716.0,2,11,0,"dip returned, dropped by the automatic cuts",combined signal too weak; too shallow; strong variation outside the dip
+159454378,1708739651949373568,243.57335,79.70753,14.46,1.713409,62073.0,21,22,0,"dip returned, dropped by the automatic cuts",dip missing in a sector; too deep
+159463666,1710630846309026816,244.07565,81.34957,15.2,0.643324,3518.0,3,12,0,"dip returned, dropped by the automatic cuts",combined signal too weak; second eclipse; strong variation outside the dip
+160083277,1728826355000064512,225.24138,87.32899,15.13,1.509485,8502.0,3,5,0,"dip returned, dropped by the automatic cuts",alternate dips differ
+160119589,1727600777492133632,232.53505,86.37843,15.24,1.697231,6156.0,2,8,0,"dip returned, dropped by the automatic cuts",strong variation outside the dip
+160143955,1727406610610773760,234.52913,86.17165,13.87,1.700824,1414.0,2,8,0,"dip returned, dropped by the automatic cuts",dip missing in a sector; too shallow; lasts too long
+160144949,1727388125071442304,235.96495,85.94968,14.44,1.701095,1614.0,2,8,0,"dip returned, dropped by the automatic cuts",combined signal too weak; dip missing in a sector; too shallow; lasts too long
+160144981,1727769586886591616,236.04136,86.15789,13.88,1.7054,1114.0,4,8,0,"dip returned, dropped by the automatic cuts",dip missing in a sector; too shallow; lasts too long
+160145036,1727789618614073600,236.67017,86.44929,14.93,1.70122,2901.0,2,8,0,"dip returned, dropped by the automatic cuts",combined signal too weak
+160145996,1727771854629329664,237.34464,86.25462,14.53,1.700991,1511.0,2,8,0,"dip returned, dropped by the automatic cuts",combined signal too weak; dip missing in a sector; too shallow
+160146851,1727317378370041216,238.8154,85.5418,13.9,1.780993,48042.0,8,8,0,"dip returned, dropped by the automatic cuts",alternate dips differ
+160161267,1727718871912667264,239.57655,86.07007,14.44,1.70284,2113.0,3,8,0,"dip returned, dropped by the automatic cuts",lasts too long
+160161296,1727766975546393856,239.69987,86.1885,15.08,1.705941,4436.0,3,8,0,"dip returned, dropped by the automatic cuts",dip missing in a sector; second eclipse; strong variation outside the dip; lasts too long
+160161333,1727777901943210112,239.93134,86.35698,14.96,1.704111,3487.0,2,8,0,"dip returned, dropped by the automatic cuts",combined signal too weak; strong variation outside the dip
+160162319,1727700558172057600,241.34409,85.84787,13.55,1.700901,2526.0,2,8,0,"dip returned, dropped by the automatic cuts",dip missing in a sector; strong variation outside the dip
+160162325,1727700558172057728,241.33332,85.8577,13.9,1.701068,1664.0,2,8,0,"dip returned, dropped by the automatic cuts",dip missing in a sector; too shallow; strong variation outside the dip
+160163445,1727775187523883520,241.68992,86.31199,13.42,1.69612,969.0,3,8,0,"dip returned, dropped by the automatic cuts",dip missing in a sector; second eclipse; too shallow; strong variation outside the dip; lasts too long
+160164645,1727820267500721664,243.24627,86.72581,14.8,1.701308,2642.0,2,8,0,"dip returned, dropped by the automatic cuts",combined signal too weak; dip missing in a sector; strong variation outside the dip
+160165702,1727799651657715328,244.23084,86.42798,13.8,1.701113,2452.0,3,8,0,"dip returned, dropped by the automatic cuts",dip missing in a sector; strong variation outside the dip
+198082629,1124370696623427072,140.91003,74.87392,14.33,2.059185,55453.0,5,5,0,"dip returned, dropped by the automatic cuts",too deep
+219107061,2161704014135805696,271.22153,66.04327,15.39,1.340819,17787.0,7,7,0,"dip returned, dropped by the automatic cuts",alternate dips differ
+219846499,1649150622849756800,255.47076,69.83005,15.18,0.55023,34556.0,20,20,0,"dip returned, dropped by the automatic cuts",alternate dips differ
+229402588,2239229307701536384,292.65618,60.53708,14.51,0.570527,26602.0,10,20,0,"dip returned, dropped by the automatic cuts",dip missing in a sector
+229445747,2240915786739510784,293.79042,61.92096,14.88,0.471163,1909.0,3,20,0,"dip returned, dropped by the automatic cuts",dip missing in a sector; alternate dips differ; too shallow; lasts too long
+229451506,2242694384237887232,294.11036,65.60296,14.76,2.099484,25604.0,19,20,0,"dip returned, dropped by the automatic cuts",dip missing in a sector; alternate dips differ
+229453856,2240959870284416000,294.29052,62.50151,14.75,0.47119,2714.0,4,17,0,"dip returned, dropped by the automatic cuts",dip missing in a sector
+229458418,2240931489140310272,294.74836,62.13477,15.18,0.468067,2924.0,5,20,0,"dip returned, dropped by the automatic cuts",dip missing in a sector; alternate dips differ; lasts too long
+229462400,2241033709362017408,295.15189,62.36623,15.31,0.471395,100.0,1,40,0,"dip returned, dropped by the automatic cuts",combined signal too weak; dip missing in a sector; alternate dips differ; too shallow; lasts too long
+229483003,2240996669564440448,295.67875,62.59166,14.58,0.468104,1105.0,2,18,0,"dip returned, dropped by the automatic cuts",combined signal too weak; dip missing in a sector; too shallow
+229736744,2265757705780162176,279.28663,71.35848,13.54,0.481333,723.0,5,20,0,"dip returned, dropped by the automatic cuts",dip missing in a sector; too shallow
+229781943,2256273593356816384,283.56019,68.88017,15.2,0.864464,51785.0,21,21,0,"dip returned, dropped by the automatic cuts",alternate dips differ; too deep
+229964424,2252542263207884544,289.60035,63.24947,15.0,0.510506,27484.0,19,19,0,"dip returned, dropped by the automatic cuts",strong variation outside the dip
+229969061,2240489485465600768,289.71912,62.59388,14.18,1.770695,12160.0,18,20,0,"dip returned, dropped by the automatic cuts",dip missing in a sector; alternate dips differ
+230015894,2242062611727324032,291.36578,63.66099,13.53,1.67896,710.0,2,22,0,"dip returned, dropped by the automatic cuts",combined signal too weak; too shallow
+230024417,2242203310558980480,292.01423,64.40945,15.22,0.755212,1947.0,35,42,0,"dip returned, dropped by the automatic cuts",too shallow
+230080757,1649515214033678464,245.53681,68.41559,14.71,1.859586,10226.0,22,22,0,"dip returned, dropped by the automatic cuts",second eclipse
+230086424,1648620142849248256,246.8228,67.56325,14.7,1.077556,12226.0,15,20,0,"dip returned, dropped by the automatic cuts",dip missing in a sector
+230122871,1636054271132163328,250.47432,66.15698,15.09,1.920141,51896.0,21,21,0,"dip returned, dropped by the automatic cuts",too deep
+230379690,2252737392164018560,285.2566,63.46734,14.75,1.596859,1891.0,3,20,0,"dip returned, dropped by the automatic cuts",dip missing in a sector; too shallow; strong variation outside the dip; lasts too long
+230382393,2252306280526646016,285.49078,62.67905,15.07,1.600944,1944.0,2,20,0,"dip returned, dropped by the automatic cuts",combined signal too weak; dip missing in a sector; too shallow; lasts too long
+230385729,2252289616053659648,285.95143,62.92093,15.06,1.592991,1369.0,2,22,0,"dip returned, dropped by the automatic cuts",combined signal too weak; too shallow; lasts too long
+230388691,2252668226010510336,286.07663,63.12102,15.19,1.604199,1329.0,2,20,0,"dip returned, dropped by the automatic cuts",combined signal too weak; dip missing in a sector; too shallow
+230388822,2252290200169234432,286.20214,62.89668,13.73,1.594138,674.0,3,20,0,"dip returned, dropped by the automatic cuts",combined signal too weak; dip missing in a sector; too shallow
+230388984,2252276799871209984,286.10631,62.64881,14.54,1.598831,1474.0,2,19,0,"dip returned, dropped by the automatic cuts",combined signal too weak; dip missing in a sector; too shallow
+232638761,2154675175600327040,281.20649,59.25688,14.06,1.862705,2685.0,5,18,0,"dip returned, dropped by the automatic cuts",dip missing in a sector
+232646499,2154657278473753984,281.61417,59.02262,15.38,1.860936,3076.0,3,18,0,"dip returned, dropped by the automatic cuts",combined signal too weak; dip missing in a sector; second eclipse; strong variation outside the dip; lasts too long
+233053554,1440768705252264448,269.17922,64.76662,13.17,1.522646,5074.0,18,18,1,"dip returned, dropped by the automatic cuts",dip missing in a sector
+233193726,1637926700778972800,264.02766,69.0959,14.05,1.212669,1481.0,4,18,0,"dip returned, dropped by the automatic cuts",dip missing in a sector; too shallow
+233198793,1634539728224295936,264.99855,67.58045,13.7,1.868006,2564.0,33,37,0,"dip returned, dropped by the automatic cuts",dip missing in a sector
+233532907,2157048750624229504,280.59794,62.01779,14.27,1.87337,11766.0,15,19,0,"dip returned, dropped by the automatic cuts",dip missing in a sector
+233579107,2156347640162907392,282.36899,60.60987,15.02,1.502687,9538.0,20,22,0,"dip returned, dropped by the automatic cuts",dip missing in a sector; alternate dips differ
+233611504,2253179945593836800,283.36602,63.74378,15.01,1.39318,1913.0,2,21,0,"dip returned, dropped by the automatic cuts",combined signal too weak; dip missing in a sector; too shallow; strong variation outside the dip
+233629213,2253079305919870848,284.6212,63.1139,14.74,1.595327,1015.0,2,20,0,"dip returned, dropped by the automatic cuts",combined signal too weak; dip missing in a sector; too shallow; lasts too long
+233720294,2159968091434051968,276.29335,62.99663,13.8,1.099132,1308.0,9,17,0,"dip returned, dropped by the automatic cuts",dip missing in a sector; too shallow
+233722919,2159960635370811392,276.62453,62.77719,15.1,1.103126,3599.0,3,18,0,"dip returned, dropped by the automatic cuts",dip missing in a sector
+235994847,2292000849311345280,303.67021,79.73653,14.67,0.980078,2162.0,2,9,0,"dip returned, dropped by the automatic cuts",dip in fewer than two sectors in the joint data
+235997241,2291996893645428480,304.33459,79.81919,14.2,0.977817,934.0,2,9,0,"dip returned, dropped by the automatic cuts",combined signal too weak; too shallow
+235999514,2291942300317208704,304.94765,79.57343,14.16,0.977672,1138.0,4,11,0,"dip returned, dropped by the automatic cuts",dip missing in a sector; too shallow; lasts too long
+235999573,2291990781908025088,304.45515,79.69594,15.27,0.974579,3499.0,2,11,0,"dip returned, dropped by the automatic cuts",combined signal too weak; dip missing in a sector
+235999741,2292033903379824768,304.53728,80.03127,14.55,0.975398,7582.0,2,9,0,"dip returned, dropped by the automatic cuts",dip missing in a sector
+236002012,2292016173754870016,305.42345,79.82462,14.34,0.977592,1556.0,3,9,0,"dip returned, dropped by the automatic cuts",dip missing in a sector; too shallow
+236969535,2244943675789896320,304.69275,65.48339,14.83,0.571939,9197.0,10,11,0,"dip returned, dropped by the automatic cuts",second eclipse; strong variation outside the dip
+236970249,2244943160393920000,305.00189,65.58089,13.93,0.625246,7788.0,5,10,0,"dip returned, dropped by the automatic cuts",dip missing in a sector
+237101326,1648020771572869888,240.69182,71.22429,13.04,1.537399,2583.0,17,19,1,"dip returned, dropped by the automatic cuts",alternate dips differ
+237105843,1709960483518186240,256.22488,80.50605,13.69,1.840738,4421.0,6,15,0,"dip returned, dropped by the automatic cuts",dip missing in a sector; alternate dips differ; second eclipse; strong variation outside the dip; lasts too long
+237207272,2263980791910045184,293.71524,72.26818,15.29,1.245592,3104.0,3,18,0,"dip returned, dropped by the automatic cuts",combined signal too weak; dip missing in a sector; alternate dips differ
+237230685,2288117580400466304,297.15232,73.40386,13.37,1.682034,596.0,6,22,0,"dip returned, dropped by the automatic cuts",combined signal too weak; dip missing in a sector; too shallow
+237236983,2288161423426797696,298.20225,73.96038,14.53,1.677503,2685.0,5,20,0,"dip returned, dropped by the automatic cuts",dip missing in a sector
+237252526,2288257836852686592,298.3882,74.1116,15.11,1.686865,3860.0,3,18,0,"dip returned, dropped by the automatic cuts",combined signal too weak; dip missing in a sector; strong variation outside the dip
+237276951,2288698053821281792,299.06385,75.04772,14.41,0.944082,1131.0,3,16,0,"dip returned, dropped by the automatic cuts",combined signal too weak; dip missing in a sector; too shallow
+237292694,2288026355295669376,301.32732,73.92373,15.11,0.713545,9663.0,10,14,0,"dip returned, dropped by the automatic cuts",dip missing in a sector; strong variation outside the dip
+243316865,2143380893378759808,289.5936,58.85463,13.91,1.027282,48203.0,43,43,0,"dip returned, dropped by the automatic cuts",alternate dips differ
+255920362,2274395984524030336,307.43654,70.06581,13.67,0.948924,706.0,3,10,0,"dip returned, dropped by the automatic cuts",combined signal too weak; dip missing in a sector; too shallow; lasts too long
+255995756,2274337366810405376,308.02308,69.74875,15.01,2.181822,8820.0,8,9,0,"dip returned, dropped by the automatic cuts",strong variation outside the dip
+256352006,2272280421073206528,322.81579,70.68756,14.22,0.467621,6571.0,4,5,0,"dip returned, dropped by the automatic cuts",dip missing in a sector; alternate dips differ; strong variation outside the dip
+256352222,2272303785695443072,322.74706,70.93164,14.88,0.469761,6459.0,3,6,0,"dip returned, dropped by the automatic cuts",dip missing in a sector; lasts too long
+256378208,2247753409035356672,298.61587,65.64973,14.03,1.222883,561.0,4,20,0,"dip returned, dropped by the automatic cuts",combined signal too weak; dip missing in a sector; too shallow
+256771467,570107056861214336,59.34144,83.06542,13.32,1.214715,50719.0,5,5,0,"dip returned, dropped by the automatic cuts",too deep
+258390268,2263730721734631808,296.92975,71.82874,14.96,0.839772,4733.0,7,20,0,"dip returned, dropped by the automatic cuts",dip missing in a sector; lasts too long
+258920814,2254913085157567872,288.91042,66.17317,14.58,0.592085,1022.0,4,21,0,"dip returned, dropped by the automatic cuts",dip missing in a sector; too shallow; lasts too long
+259098172,2254787603393003904,291.00318,66.27089,15.04,0.591013,1413.0,3,19,0,"dip returned, dropped by the automatic cuts",combined signal too weak; dip missing in a sector; too shallow; lasts too long
+259126603,2261659791584162176,291.37571,68.99839,13.96,1.630722,1020.0,9,22,0,"dip returned, dropped by the automatic cuts",combined signal too weak; dip missing in a sector; too shallow
+259236432,2260956104141700864,292.93876,67.49668,13.97,1.072578,4246.0,14,19,0,"dip returned, dropped by the automatic cuts",dip missing in a sector; second eclipse; strong variation outside the dip
+264028055,2292028611980165248,306.18118,80.18039,13.3,0.97573,2274.0,6,8,0,"dip returned, dropped by the automatic cuts",dip missing in a sector
+264392736,2263316446369860608,296.20766,71.23559,15.34,1.455169,3272.0,5,22,0,"dip returned, dropped by the automatic cuts",dip missing in a sector; lasts too long
+264405483,2284726136785955200,324.05678,78.78232,13.32,0.456308,64596.0,15,15,0,"dip returned, dropped by the automatic cuts",too deep
+265310107,2270552572910866432,319.83294,69.34836,13.36,0.897238,2562.0,5,5,0,"dip returned, dropped by the automatic cuts",dip in fewer than two sectors in the joint data
+268054211,2241222894082865920,297.89283,63.03525,15.16,0.557856,8595.0,10,16,0,"dip returned, dropped by the automatic cuts",dip missing in a sector; second eclipse; strong variation outside the dip
+268319535,1723460802680135552,266.1798,84.59983,14.77,2.204658,47877.0,7,8,0,"dip returned, dropped by the automatic cuts",dip missing in a sector; second eclipse
+268403605,2303377255605626752,278.22941,85.8225,15.27,0.522167,24161.0,8,8,0,"dip returned, dropped by the automatic cuts",dip in fewer than two sectors in the joint data
+269596562,2249926284529426048,300.75286,67.96796,13.91,0.472113,16119.0,19,19,0,"dip returned, dropped by the automatic cuts",alternate dips differ
+269661408,2251374616219761536,300.95667,70.72171,15.26,1.313822,20416.0,18,21,0,"dip returned, dropped by the automatic cuts",dip missing in a sector; alternate dips differ
+280032619,2263628467153124992,297.48592,71.12854,14.14,1.450618,1190.0,3,18,0,"dip returned, dropped by the automatic cuts",combined signal too weak; dip missing in a sector; too shallow
+280688099,543301959808760960,56.37155,71.58246,14.76,0.55402,10568.0,3,3,0,"dip returned, dropped by the automatic cuts",alternate dips differ
+281116334,500462547250243072,69.26993,70.92454,14.84,1.669386,6695.0,2,4,0,"dip returned, dropped by the automatic cuts",dip missing in a sector; lasts too long
+281308469,497185968240376704,70.7638,70.27175,15.21,1.706302,41224.0,3,3,0,"dip returned, dropped by the automatic cuts",second eclipse; strong variation outside the dip
+281431932,497426967444926080,71.43274,71.00401,13.54,0.613431,9825.0,3,3,0,"dip returned, dropped by the automatic cuts",second eclipse; strong variation outside the dip
+281485749,497487990340129664,72.17463,71.37087,14.57,0.962325,12640.0,3,3,0,"dip returned, dropped by the automatic cuts",second eclipse
+288268375,1706686588863615616,259.69747,80.00874,14.39,1.835937,985.0,2,16,0,"dip returned, dropped by the automatic cuts",combined signal too weak; too shallow; strong variation outside the dip
+289509758,544605259044492416,53.95505,73.89167,14.54,1.164591,29631.0,3,3,0,"dip returned, dropped by the automatic cuts",alternate dips differ
+289510260,544440641538242048,53.68624,73.37603,14.34,0.917575,3413.0,2,3,0,"dip returned, dropped by the automatic cuts",combined signal too weak
+289564074,544417586154098048,54.40701,73.0525,14.17,0.913461,5157.0,2,3,0,"dip returned, dropped by the automatic cuts",combined signal too weak; strong variation outside the dip
+289564777,544587907376642688,54.28982,73.72658,13.63,0.909371,3032.0,2,3,0,"dip returned, dropped by the automatic cuts",combined signal too weak; strong variation outside the dip
+289816858,569945806608990336,66.71408,82.86472,15.36,1.965462,19914.0,7,7,0,"dip returned, dropped by the automatic cuts",alternate dips differ
+289910047,558439245624315264,88.20985,83.90109,12.36,2.103318,13001.0,8,8,1,"dip returned, dropped by the automatic cuts",second eclipse; strong variation outside the dip; lasts too long
+293566398,1147620454108099584,146.07264,84.15885,13.87,0.463978,1825.0,11,11,0,"dip returned, dropped by the automatic cuts",too shallow
+297899783,568262454306534528,54.8135,81.54738,14.95,0.634014,18176.0,4,4,0,"dip returned, dropped by the automatic cuts",alternate dips differ
+297962542,1130353792225318784,174.5265,80.485,14.15,1.330389,3501.0,3,7,0,"dip returned, dropped by the automatic cuts",dip missing in a sector; second eclipse; strong variation outside the dip
+298363492,1144931323544830848,142.78455,81.79582,15.23,0.660802,3264.0,2,6,0,"dip returned, dropped by the automatic cuts",dip missing in a sector; lasts too long
+298363504,1144932766653676288,143.02926,81.81539,13.53,0.660611,1367.0,3,6,0,"dip returned, dropped by the automatic cuts",dip missing in a sector; too shallow; lasts too long
+310894275,498822007181298304,79.1428,71.72934,14.55,1.337492,22279.0,2,2,0,"dip returned, dropped by the automatic cuts",dip in fewer than two sectors in the joint data
+312868213,1137430420860538880,126.69091,77.30106,14.09,1.364253,7320.0,3,4,0,"dip returned, dropped by the automatic cuts",dip missing in a sector; second eclipse; strong variation outside the dip; lasts too long
+321449034,2272457133208029696,320.53408,71.14803,14.93,0.790084,10444.0,5,6,0,"dip returned, dropped by the automatic cuts",dip missing in a sector; alternate dips differ
+321818225,2272301689751213568,322.33376,70.96912,13.72,0.467823,2104.0,3,6,0,"dip returned, dropped by the automatic cuts",dip missing in a sector
+321854529,2272301792830428544,322.34951,70.97794,15.2,0.467663,6066.0,3,6,0,"dip returned, dropped by the automatic cuts",dip missing in a sector; alternate dips differ
+321910186,2272525818324574464,323.22811,71.41384,13.49,1.172474,60626.0,15,15,0,"dip returned, dropped by the automatic cuts",too deep
+321911007,2272526161921808384,323.3482,71.42584,15.18,0.468111,3142.0,2,5,0,"dip returned, dropped by the automatic cuts",combined signal too weak
+321988382,2272264203276927232,323.77192,70.85061,15.4,0.467091,216.0,2,15,0,"dip returned, dropped by the automatic cuts",combined signal too weak; alternate dips differ; too shallow
+321988438,2272265405867755008,323.71718,70.92378,13.88,0.469874,3763.0,3,6,0,"dip returned, dropped by the automatic cuts",dip missing in a sector; alternate dips differ
+321988988,2272538909384885632,323.58405,71.67997,14.71,1.592878,43958.0,5,5,0,"dip returned, dropped by the automatic cuts",alternate dips differ
+322054098,2223996295653678720,323.93089,69.51603,14.59,1.478669,3986.0,2,4,0,"dip returned, dropped by the automatic cuts",combined signal too weak; dip missing in a sector
+322062001,2223977947550557056,324.23884,69.28393,11.13,1.566097,1765.0,11,11,1,"dip returned, dropped by the automatic cuts",too shallow
+322324984,2272687927569591040,326.11341,71.68377,14.39,1.069967,30668.0,13,13,0,"dip returned, dropped by the automatic cuts",alternate dips differ
+323011102,2277635592455626880,319.1201,75.9962,15.06,1.371574,47265.0,6,6,0,"dip returned, dropped by the automatic cuts",lasts too long
+331549428,2223191281344754688,329.80961,68.86422,13.84,0.606634,10112.0,5,5,0,"dip returned, dropped by the automatic cuts",dip missing in a sector; alternate dips differ
+331792625,561618449137849856,34.79265,78.06855,14.86,0.606978,12025.0,6,6,0,"dip returned, dropped by the automatic cuts",alternate dips differ
+333866436,2278046706725428864,309.14552,75.64911,14.84,1.252301,10080.0,5,8,0,"dip returned, dropped by the automatic cuts",dip missing in a sector
+349977766,2250251121496281728,305.28493,69.36053,14.35,2.058306,2469.0,2,12,0,"dip returned, dropped by the automatic cuts",dip missing in a sector; strong variation outside the dip
+352410163,2277713485982231552,310.26637,74.10282,15.2,1.705717,27999.0,7,7,0,"dip returned, dropped by the automatic cuts",alternate dips differ
+352979458,2275213677578062080,310.87204,72.48134,15.14,1.165407,3598.0,2,7,0,"dip returned, dropped by the automatic cuts",combined signal too weak
+352979724,2275014150576848256,311.109,72.11551,13.87,1.159974,1893.0,2,6,0,"dip returned, dropped by the automatic cuts",too shallow
+356820664,1651616140236822528,269.18753,73.16966,15.04,0.791452,2226.0,6,20,0,"dip returned, dropped by the automatic cuts",dip missing in a sector
+356862131,2257242194382825984,275.67339,66.48665,13.72,0.608795,2196.0,10,17,0,"dip returned, dropped by the automatic cuts",dip missing in a sector; second eclipse; strong variation outside the dip
+362224242,2292604859152377472,285.70701,77.3546,14.88,2.117777,15674.0,21,21,0,"dip returned, dropped by the automatic cuts",alternate dips differ; second eclipse
+364074364,2290319146277547136,306.12699,76.88799,14.43,0.544614,1151.0,3,12,0,"dip returned, dropped by the automatic cuts",combined signal too weak; too shallow
+364132087,2275099087850263936,312.28492,72.26811,14.36,0.580216,1349.0,3,8,0,"dip returned, dropped by the automatic cuts",combined signal too weak; dip missing in a sector; alternate dips differ; too shallow
+364176418,2278163048799171712,311.99591,76.00347,14.65,2.191922,1589.0,17,19,0,"dip returned, dropped by the automatic cuts",alternate dips differ; too shallow
+366582596,2290502936518051200,304.93396,76.85568,14.34,0.544609,1306.0,3,12,0,"dip returned, dropped by the automatic cuts",combined signal too weak; dip missing in a sector; too shallow
+366640259,2290215517306314752,305.59086,76.64722,14.76,0.544288,2312.0,3,12,0,"dip returned, dropped by the automatic cuts",dip missing in a sector; strong variation outside the dip
+367080213,2278375357622539136,315.801,76.39034,14.16,0.556356,3570.0,7,7,0,"dip returned, dropped by the automatic cuts",alternate dips differ
+367755564,1724446072473209216,251.74915,85.32239,14.48,0.546799,6678.0,8,8,0,"dip returned, dropped by the automatic cuts",second eclipse; strong variation outside the dip
+367817847,2283259216475566080,353.61267,80.26081,14.9,1.741524,38554.0,10,11,0,"dip returned, dropped by the automatic cuts",dip missing in a sector; alternate dips differ
+367818462,2286372036972891904,353.52096,81.2115,14.77,1.549235,10001.0,3,5,0,"dip returned, dropped by the automatic cuts",dip missing in a sector
+367854290,2267208094759487616,276.33071,74.07965,14.58,0.991527,5328.0,40,41,0,"dip returned, dropped by the automatic cuts",alternate dips differ
+372368267,571914653976926976,76.63502,86.44706,14.91,0.559371,1716.0,2,7,0,"dip returned, dropped by the automatic cuts",too shallow
+372733153,1134323029201333760,161.44629,82.32422,15.2,1.524094,51902.0,4,4,0,"dip returned, dropped by the automatic cuts",second eclipse; too deep
+372758561,1133671255028113024,174.16538,81.69836,14.0,1.941171,34010.0,8,8,0,"dip returned, dropped by the automatic cuts",alternate dips differ
+377255303,2154982321598882304,286.33413,57.65668,13.91,1.811895,1338.0,6,19,0,"dip returned, dropped by the automatic cuts",dip missing in a sector; second eclipse; too shallow; strong variation outside the dip
+385442851,565343044776705152,24.09333,79.07061,15.24,2.022124,19575.0,4,4,0,"dip returned, dropped by the automatic cuts",alternate dips differ
+387237586,2274331834892887680,308.7053,69.7777,13.71,1.085501,58938.0,23,23,0,"dip returned, dropped by the automatic cuts",too deep
+387353797,2274952715364420864,310.41722,71.387,13.64,0.552462,37728.0,22,23,0,"dip returned, dropped by the automatic cuts",dip missing in a sector
+387356767,2246894449934647040,310.48602,67.55863,13.47,1.738253,23026.0,7,7,0,"dip returned, dropped by the automatic cuts",dip missing in a sector; alternate dips differ
+387510468,2246164889610329856,312.07984,67.72323,13.62,0.596545,4446.0,6,6,0,"dip returned, dropped by the automatic cuts",second eclipse; strong variation outside the dip
+387561605,2246083182153137408,312.50863,67.08537,14.53,0.722219,2382.0,11,14,0,"dip returned, dropped by the automatic cuts",dip missing in a sector; strong variation outside the dip
+387680287,2271834500388894080,314.21712,70.93731,14.37,0.779402,30186.0,7,7,0,"dip returned, dropped by the automatic cuts",alternate dips differ
+388078787,2271696236801660032,318.09325,71.04932,15.26,0.903195,20929.0,3,6,0,"dip returned, dropped by the automatic cuts",dip missing in a sector
+388434170,2287721550056388608,354.90139,83.31798,13.59,1.808287,54505.0,4,4,0,"dip returned, dropped by the automatic cuts",too deep
+388434171,2287721515696647296,354.7621,83.32289,13.45,1.795448,45817.0,14,14,0,"dip returned, dropped by the automatic cuts",dip missing in a sector
+388436159,2283265023271451648,355.1154,80.4226,13.58,1.642147,56411.0,11,12,0,"dip returned, dropped by the automatic cuts",dip missing in a sector; too deep
+388439953,2286387430135718272,356.24196,81.29549,14.92,1.548744,23388.0,2,4,0,"dip returned, dropped by the automatic cuts",dip missing in a sector; second eclipse
+388441512,2281875481092146560,356.42478,78.4243,15.18,0.744384,8770.0,4,5,0,"dip returned, dropped by the automatic cuts",dip missing in a sector
+388505297,2286387430135716480,356.26161,81.29998,13.98,1.549601,5971.0,2,4,0,"dip returned, dropped by the automatic cuts",dip missing in a sector
+388565033,2287458354460866688,358.9802,82.7718,13.84,0.698603,52241.0,4,4,0,"dip returned, dropped by the automatic cuts",too deep
+388566737,2282194236385021312,359.60973,79.58788,15.34,1.604552,23341.0,4,4,0,"dip returned, dropped by the automatic cuts",strong variation outside the dip
+395393708,560401083606563200,26.30092,77.12908,15.16,0.592351,17997.0,3,3,0,"dip returned, dropped by the automatic cuts",strong variation outside the dip
+395655039,561011965394914176,32.21076,76.65322,13.93,0.60942,5064.0,3,4,0,"dip returned, dropped by the automatic cuts",dip missing in a sector; second eclipse; strong variation outside the dip
+395772392,561151809530338688,34.42224,77.35516,14.25,0.595526,14763.0,2,4,0,"dip returned, dropped by the automatic cuts",dip missing in a sector
+396345942,549239494396755072,42.2322,76.78959,14.62,0.784637,2833.0,2,4,0,"dip returned, dropped by the automatic cuts",combined signal too weak
+396444972,549217401084946432,42.98674,76.85885,13.7,0.784796,1900.0,3,4,0,"dip returned, dropped by the automatic cuts",too shallow; strong variation outside the dip; lasts too long
+396450757,2286009850970423296,342.34907,80.08577,14.95,0.633453,12112.0,5,5,0,"dip returned, dropped by the automatic cuts",strong variation outside the dip
+396453094,2282701283043334272,344.31875,78.93539,15.33,1.76541,21027.0,5,5,0,"dip returned, dropped by the automatic cuts",strong variation outside the dip
+396471672,549175172966772608,43.20481,76.61395,14.62,0.788063,399.0,0,9,0,"dip returned, dropped by the automatic cuts",combined signal too weak; too shallow
+396471809,549213174837372416,43.43242,76.81098,14.68,0.784748,2720.0,2,4,0,"dip returned, dropped by the automatic cuts",combined signal too weak; strong variation outside the dip
+396472066,549274537033652608,43.38538,77.13758,14.63,0.78272,5088.0,2,4,0,"dip returned, dropped by the automatic cuts",dip missing in a sector
+396473637,549194242621575424,43.55581,76.52986,14.25,0.782346,3632.0,2,4,0,"dip returned, dropped by the automatic cuts",dip missing in a sector
+396473851,548977879348621184,43.50585,76.25857,14.88,0.782819,4966.0,2,4,0,"dip returned, dropped by the automatic cuts",dip missing in a sector
+396534254,548973206424227584,43.87975,76.14495,13.67,0.783748,5919.0,2,4,0,"dip returned, dropped by the automatic cuts",dip missing in a sector
+396534451,549004954822408704,43.95442,76.43955,14.72,0.782929,2152.0,2,4,0,"dip returned, dropped by the automatic cuts",combined signal too weak
+396534620,549199705819946368,43.84414,76.69164,13.34,0.784422,1989.0,2,4,0,"dip returned, dropped by the automatic cuts",dip missing in a sector; too shallow
+396562601,549208772494085248,44.36749,76.90336,15.25,0.784574,7315.0,3,4,0,"dip returned, dropped by the automatic cuts",dip missing in a sector; strong variation outside the dip; lasts too long
+396562688,549203519750882560,44.39426,76.76931,14.2,0.787148,3866.0,2,4,0,"dip returned, dropped by the automatic cuts",dip missing in a sector; strong variation outside the dip; lasts too long
+396601723,549008631314377728,44.95883,76.52007,14.39,0.783146,797.0,0,10,0,"dip returned, dropped by the automatic cuts",combined signal too weak; too shallow
+396601984,549299589579254016,44.79088,76.87565,13.85,0.781755,4611.0,2,4,0,"dip returned, dropped by the automatic cuts",dip missing in a sector
+396603513,549015778139916416,45.1279,76.74359,14.04,0.783047,2039.0,2,4,0,"dip returned, dropped by the automatic cuts",dip missing in a sector
+396603561,549012342166089856,45.20093,76.68108,15.22,0.781154,11752.0,2,4,0,"dip returned, dropped by the automatic cuts",dip missing in a sector
+397133547,571342014578198912,53.33134,84.76512,13.47,1.997345,26208.0,6,6,0,"dip returned, dropped by the automatic cuts",strong variation outside the dip
+397288276,574621411085706112,34.3109,86.04946,15.37,2.01314,23466.0,3,4,0,"dip returned, dropped by the automatic cuts",second eclipse; strong variation outside the dip; lasts too long
+398237512,2291953913909038720,306.96188,79.7319,15.17,0.977471,2698.0,2,11,0,"dip returned, dropped by the automatic cuts",combined signal too weak; dip missing in a sector
+398237596,2291975045148144768,307.19105,79.9281,14.77,0.980641,1839.0,3,11,0,"dip returned, dropped by the automatic cuts",dip missing in a sector; too shallow
+398304905,2285773627769005952,344.8519,79.72535,12.08,0.985715,3601.0,5,5,1,"dip returned, dropped by the automatic cuts",alternate dips differ
+398326435,2286533424664418432,349.59944,81.42,15.05,0.546936,28337.0,5,5,0,"dip returned, dropped by the automatic cuts",strong variation outside the dip
+399687588,554167402434108032,56.42509,76.76911,15.31,0.751547,5898.0,2,5,0,"dip returned, dropped by the automatic cuts",combined signal too weak; alternate dips differ
+399691786,543511691652305536,57.715,72.63702,15.32,0.472836,18029.0,3,3,0,"dip returned, dropped by the automatic cuts",alternate dips differ
+399764819,571975505074360832,28.82046,81.4936,13.92,1.847653,2687.0,3,5,0,"dip returned, dropped by the automatic cuts",dip missing in a sector
+400406381,2240936058985496320,294.5594,62.2645,13.77,0.471189,1508.0,6,20,0,"dip returned, dropped by the automatic cuts",dip missing in a sector; too shallow
+400406631,2240958358456041600,294.54616,62.55193,13.56,0.471165,630.0,4,18,0,"dip returned, dropped by the automatic cuts",combined signal too weak; dip missing in a sector; too shallow
+400406633,2240958392815780096,294.55601,62.55345,14.25,0.471157,1620.0,7,18,0,"dip returned, dropped by the automatic cuts",dip missing in a sector; too shallow
+415706371,1144989563301341184,140.03343,81.92999,13.68,0.655469,964.0,2,6,0,"dip returned, dropped by the automatic cuts",dip missing in a sector; too shallow; lasts too long
+415733413,1144918850959732352,141.91392,81.52472,13.87,0.659649,1469.0,2,6,0,"dip returned, dropped by the automatic cuts",dip missing in a sector; too shallow
+415733437,1144923764402323072,141.85534,81.627,14.36,0.660065,1491.0,2,7,0,"dip returned, dropped by the automatic cuts",too shallow; lasts too long
+417671017,485744381521588864,81.98785,70.23251,13.44,1.084775,52170.0,2,2,0,"dip returned, dropped by the automatic cuts",too deep
+418262819,2274204532061310592,323.58264,74.3679,14.63,0.475498,13176.0,5,5,0,"dip returned, dropped by the automatic cuts",strong variation outside the dip
+418264308,553955162329835648,54.91767,75.70531,14.45,1.507532,16335.0,5,5,0,"dip returned, dropped by the automatic cuts",alternate dips differ
+420110564,2305261165700408960,282.02277,88.26028,14.08,0.744723,16055.0,7,7,0,"dip returned, dropped by the automatic cuts",alternate dips differ
+420655541,565620327865040768,14.29564,80.29685,13.65,1.754757,62450.0,12,12,0,"dip returned, dropped by the automatic cuts",too deep
+423929295,2246804942815909504,308.47312,66.91986,14.04,1.772843,7346.0,6,7,0,"dip returned, dropped by the automatic cuts",alternate dips differ
+423954024,2224729532468141824,328.36603,71.70241,15.08,0.595288,4862.0,2,4,0,"dip returned, dropped by the automatic cuts",dip missing in a sector; alternate dips differ
+428884259,567926480488467712,47.72243,80.51463,15.29,0.658356,11173.0,2,3,0,"dip returned, dropped by the automatic cuts",second eclipse; strong variation outside the dip
+441797803,1652365594850012288,264.37894,73.2612,10.68,1.888913,3373.0,17,17,1,"dip returned, dropped by the automatic cuts",alternate dips differ
+441808837,1651575355227223168,266.73336,72.73311,14.61,1.366342,2862.0,4,20,0,"dip returned, dropped by the automatic cuts",dip missing in a sector
+459185763,1145651091343836928,138.59999,81.98887,13.95,0.661732,3062.0,3,6,0,"dip returned, dropped by the automatic cuts",dip missing in a sector; alternate dips differ; lasts too long
+459185791,1145655626829053568,138.2847,82.09889,14.21,0.659652,1132.0,2,6,0,"dip returned, dropped by the automatic cuts",combined signal too weak; too shallow
+461538056,2304705568731465984,344.61097,88.19355,13.8,0.581885,1749.0,5,7,0,"dip returned, dropped by the automatic cuts",dip missing in a sector; too shallow
+461547149,2300173725399773568,352.44744,85.10285,15.12,1.506627,15253.0,14,14,0,"dip returned, dropped by the automatic cuts",second eclipse
+461578058,575748204345618688,0.12024,87.59986,14.99,0.963294,12306.0,6,6,0,"dip returned, dropped by the automatic cuts",alternate dips differ
+462585884,1724645839991907328,251.5709,85.55337,13.99,0.628477,2452.0,5,8,0,"dip returned, dropped by the automatic cuts",second eclipse; strong variation outside the dip
+468276617,566616485399769472,6.06193,80.76295,14.82,1.035164,27840.0,6,6,0,"dip returned, dropped by the automatic cuts",dip missing in a sector; alternate dips differ
+468292294,567366833366234624,6.69401,83.31684,15.22,1.145485,7165.0,12,12,0,"dip returned, dropped by the automatic cuts",strong variation outside the dip
+468297367,564869911179606016,7.87216,79.70808,15.08,1.115104,1539.0,10,13,0,"dip returned, dropped by the automatic cuts",too shallow
+468320102,567133599461673088,9.67627,82.83683,14.91,1.194401,26753.0,5,5,0,"dip returned, dropped by the automatic cuts",second eclipse; strong variation outside the dip
+468910629,1107478109213354752,95.99085,70.5642,14.34,0.933329,2867.0,2,4,0,"dip returned, dropped by the automatic cuts",combined signal too weak; dip missing in a sector
+470213861,2287643381651379072,343.71317,82.8001,13.92,1.360943,65533.0,5,5,0,"dip returned, dropped by the automatic cuts",too deep
+470269432,2286376091421998208,354.16755,81.33862,14.62,1.549015,12193.0,2,4,0,"dip returned, dropped by the automatic cuts",dip missing in a sector
+470675447,2305593974126383744,292.56157,88.36143,13.58,0.673865,3473.0,6,7,0,"dip returned, dropped by the automatic cuts",second eclipse; strong variation outside the dip
+514734477,561815055560357504,37.75111,79.51909,13.96,0.770122,62440.0,5,5,0,"dip returned, dropped by the automatic cuts",second eclipse; too deep; strong variation outside the dip
+649272964,548199081519491456,49.73998,75.74914,13.4,1.21008,59929.0,3,3,0,"dip returned, dropped by the automatic cuts",too deep
+670669860,501332260944593024,61.05652,72.08731,15.21,1.256509,14777.0,3,4,0,"dip returned, dropped by the automatic cuts",alternate dips differ
+1201381222,1707485658937812608,241.18685,77.55465,13.52,0.588772,42555.0,14,14,0,"dip returned, dropped by the automatic cuts",alternate dips differ
+1717901554,2156131345607360128,282.27013,59.5149,13.78,1.856767,978.0,2,16,0,"dip returned, dropped by the automatic cuts",combined signal too weak; dip missing in a sector; too shallow; strong variation outside the dip
+85745192,494961862376456192,57.86664,70.54404,14.51,1.481589,42595.0,7,7,0,"unlisted signal, tested with Gaia",Too deep or too large for a planet
+85988097,494094828737285120,59.67899,69.50019,14.89,1.550255,9567.0,7,7,0,"unlisted signal, tested with Gaia","No dip on this star in Gaia, or data unclear"
+103297660,501262373238866816,64.25464,72.5124,14.68,1.932201,14554.0,8,8,0,"unlisted signal, tested with Gaia","Passed every test, and new"
+103450213,501594253951766784,67.28341,72.57056,14.45,1.246314,4412.0,9,9,0,"unlisted signal, tested with Gaia","Known binary, blended or poorly fitted star"
+103450214,501594253951766272,67.29782,72.57064,14.14,1.246319,2878.0,9,9,0,"unlisted signal, tested with Gaia",Dip shape does not fit a planet
+137399848,544875841984183808,53.042,74.56196,13.63,0.706365,21782.0,8,8,0,"unlisted signal, tested with Gaia","Known binary, blended or poorly fitted star"
+230381311,2253677818203240448,285.4895,64.88378,14.92,0.965717,4896.0,32,39,0,"unlisted signal, tested with Gaia","Known binary, blended or poorly fitted star"
+235992329,2291883476445257472,302.65556,79.3462,14.81,1.636145,20523.0,23,23,0,"unlisted signal, tested with Gaia","No dip on this star in Gaia, or data unclear"
+259036987,2254880099808994560,290.4449,66.73816,15.25,0.571999,31709.0,40,40,0,"unlisted signal, tested with Gaia",Dip shape does not fit a planet
+275859405,543201109679390720,50.99485,71.71332,14.6,1.203022,2248.0,7,7,0,"unlisted signal, tested with Gaia",Dip shape does not fit a planet
+279375356,2273928142326695680,324.89544,73.71712,13.9,1.582929,48245.0,15,15,0,"unlisted signal, tested with Gaia",Too deep or too large for a planet
+280787413,500235601177908864,64.48673,70.85372,14.81,1.81764,18007.0,9,9,0,"unlisted signal, tested with Gaia","Passed every test, and new"
+297822720,555496059156090368,50.64934,78.47839,14.09,0.517128,2340.0,7,8,0,"unlisted signal, tested with Gaia",Too deep or too large for a planet
+319555882,543778048343775872,56.92138,73.30768,14.73,1.195112,26927.0,9,9,0,"unlisted signal, tested with Gaia","Known binary, blended or poorly fitted star"
+331794698,568914842659216000,34.62454,81.11323,13.77,1.64327,7986.0,9,9,0,"unlisted signal, tested with Gaia","Known binary, blended or poorly fitted star"
+388433615,2286642963509170560,354.87864,81.91062,14.99,0.471785,2784.0,7,10,0,"unlisted signal, tested with Gaia",Dip shape does not fit a planet
+395524530,560397991230071040,27.39073,77.24615,15.22,1.471111,22266.0,9,9,0,"unlisted signal, tested with Gaia",Too deep or too large for a planet
+395524741,561915523434932992,27.36069,77.54957,14.82,0.464185,2882.0,9,9,0,"unlisted signal, tested with Gaia",Dip shape does not fit a planet
+395771610,561199535206932992,33.91496,77.369,14.71,1.357577,10619.0,10,10,0,"unlisted signal, tested with Gaia","Known binary, blended or poorly fitted star"
+397069971,555321610467927808,53.53577,78.49507,13.61,0.987439,4097.0,9,9,0,"unlisted signal, tested with Gaia","Known binary, blended or poorly fitted star"
+397098149,555013339192860416,61.97226,79.06341,13.34,1.756833,30498.0,9,9,0,"unlisted signal, tested with Gaia","Known binary, blended or poorly fitted star"
+397288078,574564580078561664,34.51495,85.45566,15.39,1.107416,12209.0,11,11,0,"unlisted signal, tested with Gaia",Too deep or too large for a planet
+408680153,543791139404000128,57.5208,73.58563,14.71,0.832989,17770.0,9,9,0,"unlisted signal, tested with Gaia","Known binary, blended or poorly fitted star"
+408681140,543484822336980096,57.33722,72.4591,15.4,0.492604,3894.0,8,8,0,"unlisted signal, tested with Gaia",Too deep or too large for a planet
+418262371,2274303625546842880,323.34835,74.9583,13.92,2.081167,48423.0,16,16,0,"unlisted signal, tested with Gaia",Too deep or too large for a planet
+418311156,550629311454701056,59.32537,74.77269,15.32,0.859654,6693.0,7,9,0,"unlisted signal, tested with Gaia","Known binary, blended or poorly fitted star"
+418311774,549830619336494208,59.20421,73.98298,15.0,0.840183,7121.0,8,8,0,"unlisted signal, tested with Gaia",Dip shape does not fit a planet
+418313541,495383559443423744,59.17645,72.02112,14.7,1.649047,6396.0,9,9,0,"unlisted signal, tested with Gaia",Dip shape does not fit a planet
+426763323,500352149410086144,66.72031,71.5023,14.74,0.887964,24797.0,9,9,0,"unlisted signal, tested with Gaia","Known binary, blended or poorly fitted star"
+428678757,569157903447740928,46.00866,81.61473,15.03,1.575453,10544.0,9,9,0,"unlisted signal, tested with Gaia",Dip shape does not fit a planet
+428862494,568372061871633024,47.07175,81.03859,14.46,1.866074,4183.0,7,8,0,"unlisted signal, tested with Gaia",Too deep or too large for a planet
+459858627,571811918359309696,72.39521,86.22631,14.48,1.796888,12082.0,13,13,0,"unlisted signal, tested with Gaia",Too deep or too large for a planet
+470162334,2287111149305034112,333.87627,81.6171,15.05,2.173857,10609.0,14,14,0,"unlisted signal, tested with Gaia",Dip shape does not fit a planet
+470165782,2299323528031359232,334.56352,82.75168,14.88,1.629822,7747.0,15,16,0,"unlisted signal, tested with Gaia","No dip on this star in Gaia, or data unclear"
+470206058,2285907802547824128,339.32289,79.73751,15.06,0.895241,8903.0,13,13,0,"unlisted signal, tested with Gaia",Too deep or too large for a planet
+649420968,555321610470519552,53.53172,78.49528,14.71,0.987439,3957.0,9,9,0,"unlisted signal, tested with Gaia",Dip shape does not fit a planet

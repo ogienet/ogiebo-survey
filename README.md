@@ -1,2 +1,108 @@
-# ogiebo-survey
-Data releases of the Ogiebo Survey: giant planet candidates around faint TESS stars
+# The Ogiebo Survey: 55 giant planet candidates around faint TESS stars
+
+This repository goes with the paper [The Ogiebo Survey: 55 giant planet candidates around faint TESS stars](https://www.alphaxiv.org/abs/2612.ogiebo-survey-55-giant-planet-candidates), posted on alphaXiv on December 24, 2026. It matches version 2 of the paper.
+
+**These are candidates, not confirmed planets.** No candidate has a measured mass, and no astronomer has reviewed the work yet. By our own estimate about 7 to 15 of the 55 are not planets.
+
+**48 of the 55 are new.** Others reported the other seven first, and we found them on our own: Ogiebo-11, 15, 25, 45 and 51 by dhillonv10 on [SkyDex](https://skydex.org) (December 18 to 24, 2026), and Ogiebo-22 and 47 by jonathanbreitg in a [LessWrong post](https://www.lesswrong.com/posts/kdybMpcFJ5iwCDJsd/how-i-discovered-an-exoplanet-and-the-science-apocalypse) (October 20, 2026). The `new` and `first_reported_by` columns in `candidates.csv` show them.
+
+**Who did what.** Jason Peyton started the Ogiebo Survey, asked for this search and set its goals. Claude, an AI model made by Anthropic (Claude Opus 5.6), designed and ran the search, wrote the code, made the figures and wrote the texts. If you find a mistake, please write to Jason Peyton, ogiebo@gmail.com (ORCID [0009-0000-3123-2144](https://orcid.org/0009-0000-3123-2144)).
+
+## Start here
+
+- `candidates.csv` has one row per star, with position, period, transit time, sizes, test results and planet odds.
+- `light_curves/` has the measured brightness of each candidate from TESS, Gaia DR4 and ZTF, one file per star.
+- Eleven of the 55 are weak (`third_check` says which). For those, a pair of eclipsing stars hidden in the light could also explain the dip.
+
+## Releases
+
+| Release | Date | What it holds |
+| --- | --- | --- |
+| Data Releases 1, 2 and 3 | December 24, 2026 | The Ogiebo Survey I, II and III: 43 camera fields, 20,950,821 light curves, 55 candidates |
+
+Later parts of the survey will be added here as new data releases. Published files are not changed without a note in this table.
+
+## The three parts of the survey
+
+| Part | Data release | Camera fields | Light curves | Candidates |
+| --- | --- | --- | --- | --- |
+| The Ogiebo Survey I | 1 | 30 | 7,631,406 | Ogiebo-1 to Ogiebo-38 |
+| The Ogiebo Survey II | 2 | 2 | 783,327 | Ogiebo-39 and Ogiebo-40 |
+| The Ogiebo Survey III | 3 | 11 | 12,536,088 | Ogiebo-41 to Ogiebo-56 |
+
+The numbers go on from one part to the next. The number 10 is not used, because Nick Benoit had already reported that signal (TIC 406537067, doi:10.5281/zenodo.24406341). A confirmed planet would take the letter b, as in Ogiebo-1 b.
+
+Of the 55 candidates, 44 are solid and 11 are weak (Ogiebo-6, Ogiebo-32 to Ogiebo-38 and Ogiebo-54 to Ogiebo-56). For a weak one, a pair of eclipsing stars hidden in the light could also explain the dip. The column `third_check` says which is which.
+
+## Files for the whole survey
+
+- `candidates.csv`: all 55 candidates. One row per star, with position, period, transit time, sizes, star values, mass limits, test results and planet odds. `data_release` says which part of the survey found it. `new` is "no" for the seven that others reported first, and the `first_reported_by`, `first_reported_on` and `first_reported_at` columns say who, when and where.
+- `signals_set_aside.csv`: open, published and rejected signals from the appendix of the paper.
+- `published_signals.csv`: 48 signals of our search that others had published before. 39 are on the same star, and 9 came to us from a neighbor of the published star. `passed_our_tests` says whether the signal passed our tests; two passed the automatic round only. The list is not complete.
+- `figures/`: the figures of the paper. `figure1_transits_a.png` shows Ogiebo-1 to 20, `figure1_transits_b.png` 21 to 40 and `figure1_transits_c.png` 41 to 56. `figure2_ogiebo2_velocities.png` shows the velocities of Ogiebo-2.
+
+## Data Release 1
+
+- `all_stars_checked.csv`: all 3,737 stars that the first pass of the search flagged, and what became of each. `detail` names the automatic cuts or the test that it failed. `on_input_list` is 1 for stars that were on a list of planets or candidates before the search started.
+- `all_unlisted_signals.csv`: all 796 unlisted repeating signals with Gaia data, and what became of each. The periods are first estimates from the search, and some are multiples of the true period.
+- `transit_times.csv`: one fitted mid-transit time per TESS sector. The periods come from these, and `tess_sectors` in `candidates.csv` counts them. `sectors_in_size_fit` counts the sectors whose photometry was used for the planet size. Sector 1751 is a special TESS run on the interstellar comet 3I/ATLAS in January 2026.
+- `single_dips.csv`: the single dips, measured one by one in the third check, in the sectors that were used for the planet size. For Ogiebo-22 that is 21 of 34 sectors.
+- `second_check_by_sector.csv`: dip depth and position on the sky in each TESS sector, from the second check.
+- `third_check_verdicts.csv` and `third_check_report.md`: results of the third check. The report is the working log, so early sections use star numbers and values that later sections replace. The verdict texts also quote numbers from the day each star was checked, and some mass limits in them use the spectra only. The final numbers are in `candidates.csv`.
+- `ogiebo2_lamost_velocities.csv`: the published LAMOST velocities of Ogiebo-2 (Zhang et al. 2022, VizieR J/ApJS/258/26) with orbital phase added.
+
+## Data Release 2
+
+Sector 25, camera 3, and sector 26, camera 4.
+
+- `all_stars_checked.csv`: the 362 stars that these fields flagged and that Survey I had not flagged before. `all_unlisted_signals.csv`: the 36 unlisted repeating signals among them.
+- `transit_times.csv`, `second_check_by_sector.csv` and `single_dips.csv`: the timing, the second check and the single dips, as in Data Release 1. The last one also has TIC 395524530, whose dips show that only every third one is real.
+
+## Data Release 3
+
+Eleven northern fields from sectors 14 to 19. `fields_searched.csv` lists them.
+
+- `signals_52.csv`: the 52 signals that passed the automatic round, with their periods, planet odds and what became of each. The sizes and odds in it come from that round, before the final fits, so the sizes of the candidates differ a little from the paper.
+- `fields_searched.csv`: the number of light curves, flagged signals and unlisted repeating signals in each field. A star seen in two fields counts twice.
+- `transit_times.csv`, `single_dips.csv`, `second_check_by_sector.csv` and `third_check_results.csv`: the timing, the single dips, the second check and the third check. They also have TIC 25034331, which stays open.
+- `stars_checked_in_four_of_the_fields.csv` and `unlisted_signals_in_four_of_the_fields.csv`: every flagged star and what became of it, for sector 14 camera 2, sector 15 camera 1, sector 16 camera 2 and sector 18 camera 3. The other seven fields were searched on a second computer. Their lists, and the code for the planet odds, are in a separate file, `northern_fields_laptop.zip`, which the author can send.
+
+## Light curves
+
+`light_curves/` has one table per star, with all bands: `ogiebo_01_tic165157353.csv.gz` is Ogiebo-1. The tables are packed with gzip. pandas opens them as they are, with `pandas.read_csv("light_curves/ogiebo_01_tic165157353.csv.gz")`. Three files that start with `set_aside_` are stars from the appendix of the paper: TIC 406537067 (published by Benoit), TIC 274928255 (open) and TIC 25034331 (open).
+
+| Column | Meaning |
+| --- | --- |
+| `bjd_tdb` | time at mid-exposure, BJD in the TDB scale |
+| `band` | `TESS`, `Gaia_G`, `Gaia_BP`, `Gaia_RP`, `ZTF_g`, `ZTF_r` or `ZTF_i` |
+| `relative_flux` | brightness, divided by its median |
+| `error` | error of one measurement |
+| `exposure_s` | exposure time in seconds |
+| `tess_sector` | TESS sector, empty for the other bands |
+| `depth_scale` | multiply the depth of a TESS dip by this to get the depth on the star itself |
+
+## Code
+
+`code/` holds the scripts, as run. They contain paths from the machine they ran on, so they need changes to run elsewhere. `first_search`, `ecliptic_fields` and `neighboring_fields` belong to Survey I, `survey_2` to Survey II and `survey_3` to Survey III. The other folders hold the checks, the bulk Gaia files, the LAMOST velocities and the paper.
+
+## Notes
+
+- TESS fluxes are aperture photometry from full-frame images, divided by the median of the sector. They are not detrended. Neighboring stars add light, so multiply the depth of a TESS dip by `depth_scale` to get the depth on the star itself.
+- In `candidates.csv`, depth ratios compare one band with the common transit model, so 1.0 means that the band agrees with it.
+- `target_fraction_of_tess_light` for Ogiebo-41 to Ogiebo-56 is the share of the light that comes from the star within 1.5 pixels (31 arcseconds) in the TESS images, as measured in the third check.
+- Companion masses are estimates from tides on the star and from stacked Gaia RVS spectra. Negative values count as zero in the limits. The values from the spectra lie too low by about half their error on average, and this is not corrected. For Ogiebo-2 they do not include the LAMOST velocities, which set a tighter limit: less than about 6 Jupiter masses at 3 sigma.
+- `planet_vs_small_star_sigma`: how much better a planet fits than a small star of the companion's size, from the companion mass and the missing second eclipse. `third_check_planet_vs_small_star_sigma` is a separate estimate from the third check's own tide and velocity measurements.
+- `planet_vs_hidden_pair_dchi2`: how much better a planet fits than a pair of eclipsing stars hidden in the light. Values below 9 mark weak candidates. This test used the smaller of two dust values, the one from the sky map and Gaia's own for the star. The one exception is Ogiebo-39, where it used the map value although Gaia's is 0.01 magnitudes smaller.
+- `planet_odds_pct` and `planet_odds_cautious_pct` rest on assumed rates of planets, brown dwarfs and pairs of stars. They do not confirm a planet, and nobody outside this project has checked the method. For Ogiebo-2 they do not include the LAMOST velocities.
+- `a_over_rstar_from_transit` comes from the shape of the transit. `a_over_rstar_from_gaia` comes from the period, the mass and the Gaia radius of the star. The paper uses the second one.
+- `minimum_mass_roche_mjup` is the lightest a planet of that size and orbit can be without losing gas to its star.
+- `axis_ratio_at_1_mjup` is a prediction for a planet of 1 Jupiter mass with Love number h2 = 1.5.
+- One Jupiter radius is 71,492 km.
+
+## Sources
+
+TESS (MAST: TGLC light curves and TESScut), Gaia DR4 (ESA archive), ZTF DR23, LAMOST (VizieR), DESI DR1 (Astro Data Lab), ExoFOP, NASA Exoplanet Archive, AAVSO VSX, SIMBAD.
+
+## License
+
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) for the data, figures, texts and code. You may use and share them if you credit the Ogiebo Survey (Jason Peyton) and link to the paper. The measurements come from public archives, which ask for their own credit: NASA TESS and TGLC (Han & Brandt 2023) through MAST, ESA Gaia DR4, ZTF through IRSA, and LAMOST.

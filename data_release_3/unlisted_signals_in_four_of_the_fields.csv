@@ -1,0 +1,372 @@
+tic,ra_deg,dec_deg,tess_mag,period_d,epoch_btjd,depth_ppm,part,first_failed_test_or_result
+233954563,305.39918,56.12074,14.38,1.62283,1683.5368,17320.0,sector 14 camera 2,passed the automatic tests
+233800023,303.39179,55.88491,14.21,1.77729,1683.8887,6630.0,sector 14 camera 2,"No dip on this star in Gaia, or data unclear"
+198590019,270.95307,46.4211,13.53,0.715881,1683.4167,18160.0,sector 14 camera 2,Dip shape does not fit a planet
+47877428,280.59015,51.01535,14.43,1.840322,1685.0204,11410.0,sector 14 camera 2,passed the automatic tests
+48350523,283.54629,51.67338,15.06,0.652777,1683.7742,7290.0,sector 14 camera 2,Dip not proven to be on this star
+157652332,279.50495,37.90306,14.12,0.47859,1683.5624,8690.0,sector 14 camera 2,"No dip on this star in Gaia, or data unclear"
+123449126,282.32409,44.96151,14.73,1.837632,1683.765,6960.0,sector 14 camera 2,passed the automatic tests
+508423974,289.6552,45.96628,14.0,1.630071,1683.9651,9050.0,sector 14 camera 2,Too deep or too large for a planet
+351909253,285.40976,46.54134,15.12,0.73223,1684.1083,5430.0,sector 14 camera 2,Dip shape does not fit a planet
+239305516,300.45581,43.93434,14.85,1.023483,1683.9724,2910.0,sector 14 camera 2,Dip not proven to be on this star
+273575230,297.89659,43.56384,14.76,0.971934,1683.5262,28290.0,sector 14 camera 2,Too deep or too large for a planet
+28367312,298.12473,51.11281,14.45,0.538194,1683.9132,17390.0,sector 14 camera 2,Too deep or too large for a planet
+271966988,295.97943,43.41029,14.92,1.307653,1684.1093,11010.0,sector 14 camera 2,Dip shape does not fit a planet
+193714462,306.29129,47.3535,14.79,1.217268,1684.2801,2620.0,sector 14 camera 2,Dip shape does not fit a planet
+268705050,299.09528,47.70674,14.97,0.626429,1683.3956,4710.0,sector 14 camera 2,Dip shape does not fit a planet
+311785506,300.22512,53.01962,14.33,0.860814,1684.2421,4440.0,sector 14 camera 2,Dip not proven to be on this star
+268380530,298.87128,46.75194,14.72,1.166855,1683.6244,3440.0,sector 14 camera 2,Dip shape does not fit a planet
+187943653,307.6849,46.93445,15.26,0.56197,1683.6725,2320.0,sector 14 camera 2,Dip not proven to be on this star
+275748575,305.16909,46.18185,13.82,0.707836,1683.8538,2840.0,sector 14 camera 2,Dip not proven to be on this star
+185490808,301.90601,46.24311,14.64,0.947473,1684.2254,4400.0,sector 14 camera 2,Dip not proven to be on this star
+185877270,302.72607,43.59838,14.84,0.596222,1683.6766,2930.0,sector 14 camera 2,Dip shape does not fit a planet
+185777629,302.67048,44.55774,13.9,1.11833,1684.4505,6760.0,sector 14 camera 2,"No dip on this star in Gaia, or data unclear"
+193246897,305.34607,44.86812,13.76,0.825289,1684.1214,3640.0,sector 14 camera 2,Dip not proven to be on this star
+193613100,306.19635,43.21076,14.28,1.223592,1683.4307,2890.0,sector 14 camera 2,Dip not proven to be on this star
+185404763,301.77577,45.74327,14.8,1.098333,1683.7735,2180.0,sector 14 camera 2,Dip shape does not fit a planet
+28450331,298.23793,48.17574,13.3,1.68209,1684.2488,2740.0,sector 14 camera 2,Dip not proven to be on this star
+193865482,306.4676,47.91271,15.11,0.746201,1683.8362,4090.0,sector 14 camera 2,Dip shape does not fit a planet
+27772630,296.23983,48.27739,13.62,0.509628,1683.6219,3690.0,sector 14 camera 2,Dip not proven to be on this star
+186039568,303.06462,42.97733,14.24,1.536528,1684.5408,15700.0,sector 14 camera 2,Dip shape does not fit a planet
+239291893,300.29038,43.99206,13.85,1.588457,1684.3524,5970.0,sector 14 camera 2,"No dip on this star in Gaia, or data unclear"
+303176813,299.79262,50.12281,14.99,1.09424,1684.2284,3970.0,sector 14 camera 2,Depth changes with color
+193106772,305.10823,44.49984,14.21,2.013573,1684.7448,17960.0,sector 14 camera 2,Too deep or too large for a planet
+273505466,297.70716,42.04739,13.46,2.155274,1684.4357,8800.0,sector 14 camera 2,Too deep or too large for a planet
+258854353,306.70683,47.52106,15.37,1.181102,1683.9577,5500.0,sector 14 camera 2,Dip not proven to be on this star
+27640181,295.80208,50.49865,14.83,2.097694,1684.692,9020.0,sector 14 camera 2,"No dip on this star in Gaia, or data unclear"
+26414533,291.38702,49.71621,15.11,1.843115,1684.6139,17440.0,sector 14 camera 2,"No dip on this star in Gaia, or data unclear"
+63130409,292.11912,46.91234,14.98,0.568833,1683.4222,4790.0,sector 14 camera 2,"No dip on this star in Gaia, or data unclear"
+27909455,296.88103,51.81139,14.95,0.797375,1683.7376,40390.0,sector 14 camera 2,passed the automatic tests
+295417019,303.47669,52.65274,13.78,1.554936,1684.6181,7100.0,sector 14 camera 2,"No dip on this star in Gaia, or data unclear"
+364964140,301.26488,53.83286,14.09,0.910753,1683.9413,4160.0,sector 14 camera 2,"No dip on this star in Gaia, or data unclear"
+27074773,294.09494,51.70998,14.46,1.950034,1684.464,2880.0,sector 14 camera 2,Dip not proven to be on this star
+352340548,305.5763,51.53785,14.65,1.389671,1683.9076,6330.0,sector 14 camera 2,Dip shape does not fit a planet
+352340540,305.57298,51.53458,14.01,1.389678,1683.9066,6670.0,sector 14 camera 2,Dip shape does not fit a planet
+366643491,311.7342,42.04462,14.42,0.765995,1711.7914,2850.0,sector 15 camera 1,"Alternate dips differ, or a second eclipse"
+43202656,302.75941,40.21614,13.54,1.412758,1712.737,3240.0,sector 15 camera 1,Dip shape does not fit a planet
+170441720,298.20051,37.57189,13.59,1.072713,1711.982,2690.0,sector 15 camera 1,Dip shape does not fit a planet
+16107660,307.25515,36.66118,15.12,0.775095,1684.1576,2470.0,sector 15 camera 1,Dip shape does not fit a planet
+172067197,299.37282,38.01715,13.82,1.769293,1712.1609,3830.0,sector 15 camera 1,Dip not proven to be on this star
+136401064,305.65149,35.35226,14.58,0.518403,1683.5532,13880.0,sector 15 camera 1,Dip shape does not fit a planet
+14618666,306.30832,37.82278,13.52,0.576517,1683.6957,5940.0,sector 15 camera 1,Dip shape does not fit a planet
+12497722,304.61505,37.935,14.17,0.86691,1683.9955,4720.0,sector 15 camera 1,Dip shape does not fit a planet
+65528330,310.26603,37.8429,13.93,0.803625,1711.8413,3030.0,sector 15 camera 1,Dip shape does not fit a planet
+171409509,298.93064,37.49262,14.6,1.933395,1684.8222,2670.0,sector 15 camera 1,Dip not proven to be on this star
+16740552,307.89976,39.79582,13.33,1.598812,1684.7161,5110.0,sector 15 camera 1,Dip shape does not fit a planet
+1965025402,303.91043,35.17238,14.14,1.251535,1711.6737,2540.0,sector 15 camera 1,"No dip on this star in Gaia, or data unclear"
+355912055,300.24214,36.5771,14.48,1.434307,1712.7658,4120.0,sector 15 camera 1,"No dip on this star in Gaia, or data unclear"
+406129513,304.61636,43.8091,13.53,0.804242,1683.4895,3440.0,sector 15 camera 1,Dip shape does not fit a planet
+171777127,299.27244,36.23185,13.54,0.565094,1711.9755,2330.0,sector 15 camera 1,"No dip on this star in Gaia, or data unclear"
+14525453,306.14582,36.85014,14.37,1.094503,1683.7475,13430.0,sector 15 camera 1,Dip shape does not fit a planet
+14625938,306.21602,39.10507,15.35,1.109106,1684.2346,9740.0,sector 15 camera 1,Dip shape does not fit a planet
+104911846,300.48142,35.91661,15.04,1.484032,1712.6296,2080.0,sector 15 camera 1,Dip shape does not fit a planet
+199374872,306.70201,33.42143,14.56,2.142474,1684.7531,7000.0,sector 15 camera 1,Dip shape does not fit a planet
+378818355,302.7178,35.25545,15.35,0.985233,1711.8724,2440.0,sector 15 camera 1,Dip shape does not fit a planet
+171102038,298.73654,40.02936,14.6,0.718111,1711.5731,7660.0,sector 15 camera 1,"No dip on this star in Gaia, or data unclear"
+14090337,305.81463,36.62744,14.2,0.77536,1683.5542,2120.0,sector 15 camera 1,Dip shape does not fit a planet
+193613100,306.19635,43.21076,14.28,1.223599,1683.4231,3020.0,sector 15 camera 1,Dip not proven to be on this star
+43899186,303.11204,35.93584,15.32,0.966279,1712.1587,3040.0,sector 15 camera 1,Dip shape does not fit a planet
+65420512,310.15369,40.9649,14.91,0.702717,1711.4283,2900.0,sector 15 camera 1,Dip shape does not fit a planet
+408199080,307.31456,34.39241,14.78,1.006083,1683.8798,6380.0,sector 15 camera 1,"No dip on this star in Gaia, or data unclear"
+171503283,298.85682,40.49057,15.23,1.014971,1712.3987,2310.0,sector 15 camera 1,Dip not proven to be on this star
+65928675,310.82355,37.84104,13.36,0.697383,1711.6682,12160.0,sector 15 camera 1,Dip shape does not fit a planet
+64155929,309.09045,40.92748,14.44,0.82843,1683.772,5470.0,sector 15 camera 1,Dip shape does not fit a planet
+188732249,308.73318,44.75699,14.42,0.696795,1711.7175,18940.0,sector 15 camera 1,"No dip on this star in Gaia, or data unclear"
+170741589,298.38838,39.86577,13.36,0.715223,1711.8991,3330.0,sector 15 camera 1,"No dip on this star in Gaia, or data unclear"
+171101216,298.75624,40.19688,15.15,0.533192,1711.8632,8590.0,sector 15 camera 1,"No dip on this star in Gaia, or data unclear"
+67119241,311.7844,40.35347,13.47,1.137957,1711.7486,3450.0,sector 15 camera 1,Dip not proven to be on this star
+105632760,300.9758,35.36693,14.82,1.23758,1711.7942,2820.0,sector 15 camera 1,Dip shape does not fit a planet
+92779809,303.11842,35.05785,14.58,2.114133,1713.3702,9420.0,sector 15 camera 1,"No dip on this star in Gaia, or data unclear"
+230563281,307.64785,34.74463,15.3,0.683661,1683.653,3350.0,sector 15 camera 1,Dip shape does not fit a planet
+416711599,304.36551,35.50739,15.16,0.686921,1683.9262,4840.0,sector 15 camera 1,Dip shape does not fit a planet
+42727496,302.53446,37.99137,15.1,0.458355,1711.6184,2410.0,sector 15 camera 1,Dip not proven to be on this star
+135624162,305.21799,35.74826,13.38,0.893771,1683.5915,12230.0,sector 15 camera 1,"No dip on this star in Gaia, or data unclear"
+65419075,310.11917,40.56512,13.64,0.590401,1711.6141,2700.0,sector 15 camera 1,Dip shape does not fit a planet
+1966326430,302.02561,36.15584,13.35,2.067678,1711.6313,4370.0,sector 15 camera 1,Dip not proven to be on this star
+169744783,297.64878,39.26067,13.97,0.685842,1711.7664,7580.0,sector 15 camera 1,"No dip on this star in Gaia, or data unclear"
+43570554,302.89415,39.08444,13.65,0.490402,1711.8407,2120.0,sector 15 camera 1,Dip not proven to be on this star
+136740990,305.90764,34.08694,14.63,1.742182,1684.9288,6520.0,sector 15 camera 1,Dip shape does not fit a planet
+66487432,311.27962,38.48188,14.7,1.889834,1712.3119,6330.0,sector 15 camera 1,"No dip on this star in Gaia, or data unclear"
+378906272,303.86071,34.55306,14.01,0.75053,1683.9591,5130.0,sector 15 camera 1,"No dip on this star in Gaia, or data unclear"
+12374026,304.65807,39.35199,13.74,1.591495,1683.907,3450.0,sector 15 camera 1,Dip not proven to be on this star
+12373974,304.65872,39.35787,14.43,1.591487,1683.9152,5550.0,sector 15 camera 1,passed the automatic tests
+16834167,307.87604,38.63689,13.51,0.685812,1683.5015,2160.0,sector 15 camera 1,Dip not proven to be on this star
+195715623,314.39812,38.16973,14.64,1.934544,1712.8096,4210.0,sector 15 camera 1,Dip shape does not fit a planet
+194161047,312.29272,38.05742,14.36,1.096195,1711.7472,6890.0,sector 15 camera 1,"No dip on this star in Gaia, or data unclear"
+99317744,309.96034,34.56261,14.97,1.904482,1684.9325,12000.0,sector 15 camera 1,"No dip on this star in Gaia, or data unclear"
+283611475,314.46862,36.72911,13.86,1.148391,1712.5185,2220.0,sector 15 camera 1,Dip shape does not fit a planet
+236229627,313.86457,34.73133,14.85,0.645463,1711.712,18290.0,sector 15 camera 1,"No dip on this star in Gaia, or data unclear"
+232743455,311.19356,33.596,13.84,0.496586,1711.6541,6190.0,sector 15 camera 1,"No dip on this star in Gaia, or data unclear"
+196150063,315.12213,36.97044,14.82,0.936816,1711.6477,2880.0,sector 15 camera 1,"Alternate dips differ, or a second eclipse"
+1957184403,309.79689,35.07023,15.33,1.095647,1684.1737,11280.0,sector 15 camera 1,"No dip on this star in Gaia, or data unclear"
+194629725,312.848,36.5466,15.16,0.487659,1711.4267,2740.0,sector 15 camera 1,Dip not proven to be on this star
+230475011,307.35932,32.0453,14.75,0.52559,1683.4732,2120.0,sector 15 camera 1,Dip not proven to be on this star
+99319124,309.98714,34.27562,15.32,0.709746,1683.395,11810.0,sector 15 camera 1,passed the automatic tests
+236551330,314.64097,32.7506,14.5,1.771724,1712.9847,5700.0,sector 15 camera 1,"No dip on this star in Gaia, or data unclear"
+436221164,306.50812,29.08794,14.12,0.903326,1683.815,4820.0,sector 15 camera 1,"No dip on this star in Gaia, or data unclear"
+224609302,312.08939,23.52858,14.18,0.737917,1683.9488,2310.0,sector 15 camera 1,Dip shape does not fit a planet
+161716478,309.49301,31.84116,14.54,1.355323,1712.1799,7010.0,sector 15 camera 1,passed the automatic tests
+406297460,308.13175,29.76835,14.34,1.594063,1683.8584,2090.0,sector 15 camera 1,Dip not proven to be on this star
+429692388,317.41111,31.71891,14.15,1.884321,1711.4817,2660.0,sector 15 camera 1,Dip shape does not fit a planet
+126606691,316.15608,24.76885,14.95,1.300768,1712.1823,10930.0,sector 15 camera 1,"No dip on this star in Gaia, or data unclear"
+282547250,311.70739,24.23213,14.4,1.223835,1684.4125,15550.0,sector 15 camera 1,Too deep or too large for a planet
+408269602,310.55833,24.66955,14.78,0.452625,1683.7014,3780.0,sector 15 camera 1,"No dip on this star in Gaia, or data unclear"
+429884728,317.35383,31.82355,15.32,0.46149,1711.6811,6960.0,sector 15 camera 1,"No dip on this star in Gaia, or data unclear"
+230748724,312.34939,31.60928,14.85,0.592774,1711.5383,4370.0,sector 15 camera 1,Dip not proven to be on this star
+243483642,309.68396,23.27479,14.8,2.161161,1684.134,4560.0,sector 15 camera 1,Dip not proven to be on this star
+282067801,311.19349,27.11493,14.11,0.781237,1683.5009,4310.0,sector 15 camera 1,"No dip on this star in Gaia, or data unclear"
+126754584,316.54295,27.32462,13.55,0.609892,1711.5491,5130.0,sector 15 camera 1,"No dip on this star in Gaia, or data unclear"
+163242270,316.02779,30.09803,15.24,1.300935,1712.2647,3870.0,sector 15 camera 1,Dip not proven to be on this star
+230834321,312.60266,31.95935,14.11,0.559167,1711.8413,6470.0,sector 15 camera 1,"No dip on this star in Gaia, or data unclear"
+236198264,313.55601,32.21553,15.2,0.473458,1711.5944,4950.0,sector 15 camera 1,"No dip on this star in Gaia, or data unclear"
+239566140,316.70414,32.20126,15.04,0.51024,1711.6635,6320.0,sector 15 camera 1,Dip not proven to be on this star
+429693001,317.22916,33.067,13.74,1.752179,1713.1423,2580.0,sector 15 camera 1,passed the automatic tests
+368278026,318.85897,24.2139,13.56,1.953618,1711.6986,20920.0,sector 15 camera 1,Dip shape does not fit a planet
+367168585,308.86575,27.78454,14.03,1.303245,1684.4408,13600.0,sector 15 camera 1,passed the automatic tests
+282555056,311.85722,27.2035,13.84,0.690717,1683.5701,2130.0,sector 15 camera 1,passed the automatic tests
+76694470,317.81395,32.6954,14.36,0.574293,1711.6773,7990.0,sector 15 camera 1,"No dip on this star in Gaia, or data unclear"
+286723080,313.33069,22.8523,13.67,0.903537,1711.8193,2150.0,sector 15 camera 1,Dip shape does not fit a planet
+162396683,332.18592,35.20875,13.64,1.566004,1711.7676,9970.0,sector 15 camera 1,passed the automatic tests
+287859731,327.43914,32.36521,15.17,1.036522,1711.4434,3180.0,sector 15 camera 1,"Alternate dips differ, or a second eclipse"
+274829260,322.82102,36.11991,14.79,0.891647,1712.2072,18590.0,sector 15 camera 1,"No dip on this star in Gaia, or data unclear"
+160807390,323.47103,32.79486,14.62,1.042542,1711.6671,4890.0,sector 15 camera 1,Dip not proven to be on this star
+288128184,328.49796,35.5164,14.92,1.433382,1712.1658,3930.0,sector 15 camera 1,passed the automatic tests
+372251313,324.86513,36.74747,13.54,1.757578,1711.6811,5430.0,sector 15 camera 1,Dip shape does not fit a planet
+236667966,329.79263,32.96545,14.5,0.520454,1711.4139,3810.0,sector 15 camera 1,Dip not proven to be on this star
+236678418,330.11173,29.90648,13.63,0.819343,1711.4565,5000.0,sector 15 camera 1,"No dip on this star in Gaia, or data unclear"
+163544736,320.49686,33.59569,13.49,0.744554,1711.9912,3020.0,sector 15 camera 1,"No dip on this star in Gaia, or data unclear"
+430106677,325.21697,30.32892,14.08,1.403587,1712.4477,14420.0,sector 15 camera 1,Dip shape does not fit a planet
+236650504,329.44055,30.42803,15.35,0.528328,1711.5219,16120.0,sector 15 camera 1,"No dip on this star in Gaia, or data unclear"
+298888494,328.7197,28.98849,15.24,0.726671,1711.7532,7360.0,sector 15 camera 1,"No dip on this star in Gaia, or data unclear"
+298972941,332.67474,31.63862,14.74,0.726392,1711.786,3970.0,sector 15 camera 1,Depth changes with color
+297770565,324.18724,28.77248,15.26,2.113807,1713.4542,18840.0,sector 15 camera 1,Dip shape does not fit a planet
+163701419,320.77987,31.91575,14.83,1.159874,1711.5415,2700.0,sector 15 camera 1,"No dip on this star in Gaia, or data unclear"
+162178540,331.25214,33.0168,13.56,1.672136,1711.5524,13590.0,sector 15 camera 1,passed the automatic tests
+15415452,322.7873,27.35596,14.28,2.101688,1712.8304,6280.0,sector 15 camera 1,Dip shape does not fit a planet
+418921407,328.92142,31.09059,13.66,1.468493,1712.7675,3400.0,sector 15 camera 1,"No dip on this star in Gaia, or data unclear"
+15175259,321.98708,29.05113,14.74,0.606933,1711.9581,11350.0,sector 15 camera 1,"No dip on this star in Gaia, or data unclear"
+162032407,330.67195,31.3649,14.73,1.085776,1711.9178,10270.0,sector 15 camera 1,Dip shape does not fit a planet
+116631464,318.42384,35.11548,14.06,1.918149,1713.171,2320.0,sector 15 camera 1,Dip not proven to be on this star
+297768137,324.19663,26.14464,13.36,1.112437,1712.3825,4890.0,sector 15 camera 1,Too deep or too large for a planet
+468472762,321.26552,40.82412,13.47,0.711256,1711.7445,16010.0,sector 15 camera 1,"No dip on this star in Gaia, or data unclear"
+345804921,327.00917,47.09476,13.54,1.503001,1712.8719,2820.0,sector 15 camera 1,"No dip on this star in Gaia, or data unclear"
+371845497,322.0119,39.90237,15.35,0.622569,1711.5368,6840.0,sector 15 camera 1,Dip shape does not fit a planet
+305482368,330.30119,41.20403,14.16,0.869333,1711.6877,3080.0,sector 15 camera 1,Dip not proven to be on this star
+240360427,322.85764,43.26794,15.11,1.791782,1712.3346,5440.0,sector 15 camera 1,Dip shape does not fit a planet
+351478931,325.74995,40.75902,14.99,1.07477,1711.5979,19260.0,sector 15 camera 1,"No dip on this star in Gaia, or data unclear"
+394885614,324.86034,49.38312,13.56,0.547906,1711.6286,4670.0,sector 15 camera 1,"No dip on this star in Gaia, or data unclear"
+420949144,325.26406,48.305,14.91,0.588635,1711.438,4900.0,sector 15 camera 1,Dip shape does not fit a planet
+420949155,325.2625,48.30678,15.22,0.588637,1711.4419,4560.0,sector 15 camera 1,"No dip on this star in Gaia, or data unclear"
+274942350,322.90274,41.58754,13.79,1.966991,1712.3331,9770.0,sector 15 camera 1,"No dip on this star in Gaia, or data unclear"
+279363648,321.13949,38.77958,14.76,1.826669,1713.0558,2850.0,sector 15 camera 1,Dip shape does not fit a planet
+387943169,325.49942,48.52105,15.35,1.809025,1712.3998,3090.0,sector 15 camera 1,Dip shape does not fit a planet
+395175798,326.17666,48.48397,15.36,0.778248,1711.7151,24970.0,sector 15 camera 1,"No dip on this star in Gaia, or data unclear"
+167465767,319.37188,40.80053,14.99,0.836254,1711.693,6100.0,sector 15 camera 1,Dip shape does not fit a planet
+345503553,326.65105,42.28,14.54,0.673552,1711.793,9180.0,sector 15 camera 1,"No dip on this star in Gaia, or data unclear"
+383958658,321.92148,48.08683,13.53,1.62012,1712.9954,5370.0,sector 15 camera 1,Too deep or too large for a planet
+240618898,326.29001,43.86364,14.4,1.927505,1712.8731,3760.0,sector 15 camera 1,Depth changes with color
+240618891,326.28579,43.86655,14.73,1.927477,1712.9052,2270.0,sector 15 camera 1,Dip not proven to be on this star
+64591709,322.32235,48.12182,14.26,0.653245,1711.7022,14900.0,sector 15 camera 1,"No dip on this star in Gaia, or data unclear"
+2010755542,323.47294,46.71571,15.34,1.263796,1711.6429,10030.0,sector 15 camera 1,Dip not proven to be on this star
+275849292,321.81505,43.83879,14.7,0.524982,1711.8891,3420.0,sector 15 camera 1,Dip shape does not fit a planet
+365493016,323.9064,49.65554,14.08,1.584705,1711.5916,3470.0,sector 15 camera 1,Dip not proven to be on this star
+455517187,328.42681,45.5959,15.01,1.757985,1712.9957,10550.0,sector 15 camera 1,"No dip on this star in Gaia, or data unclear"
+305656165,321.51741,44.13623,15.37,0.819148,1712.1398,5090.0,sector 15 camera 1,Dip shape does not fit a planet
+166289564,317.61155,41.33375,15.27,0.55806,1711.7694,3070.0,sector 15 camera 1,Depth changes with color
+331005617,329.67641,41.9308,14.05,1.887009,1712.6626,15180.0,sector 15 camera 1,"No dip on this star in Gaia, or data unclear"
+304514910,315.63761,41.9261,13.71,1.911554,1712.2058,4400.0,sector 15 camera 1,"No dip on this star in Gaia, or data unclear"
+275409854,323.92367,39.47115,15.05,2.031399,1712.9125,5020.0,sector 15 camera 1,Dip not proven to be on this star
+139222036,320.86463,46.50576,15.04,0.858889,1711.7557,2680.0,sector 15 camera 1,Dip shape does not fit a planet
+273930746,316.49609,42.34371,14.43,0.743796,1711.8093,2790.0,sector 15 camera 1,Dip shape does not fit a planet
+357867466,328.29759,42.07554,13.4,1.600318,1712.9334,8500.0,sector 15 camera 1,"No dip on this star in Gaia, or data unclear"
+346297162,327.7047,46.6157,13.95,1.348957,1711.8478,14550.0,sector 15 camera 1,Dip shape does not fit a planet
+136858411,317.97567,42.43624,14.28,0.484231,1711.7319,2640.0,sector 15 camera 1,Dip shape does not fit a planet
+240347495,322.87903,46.67994,14.44,1.648956,1712.459,19920.0,sector 15 camera 1,Too deep or too large for a planet
+1961779747,319.85286,42.25962,14.85,1.558009,1712.3032,8090.0,sector 15 camera 1,"No dip on this star in Gaia, or data unclear"
+195525960,314.00861,41.45903,15.33,1.377332,1712.2315,5600.0,sector 15 camera 1,Dip shape does not fit a planet
+283464043,314.45481,41.91922,14.82,1.372314,1711.4941,4680.0,sector 15 camera 1,passed the automatic tests
+353088779,312.30874,43.57742,15.38,1.589271,1712.6668,8480.0,sector 15 camera 1,Dip shape does not fit a planet
+297263656,313.17366,43.42252,14.05,0.459121,1711.7103,2580.0,sector 15 camera 1,Dip shape does not fit a planet
+165436852,316.66234,37.62638,14.43,1.68527,1712.8635,17020.0,sector 15 camera 1,"No dip on this star in Gaia, or data unclear"
+196213731,315.33949,41.39283,14.91,1.196888,1712.3489,5420.0,sector 15 camera 1,Dip shape does not fit a planet
+62598408,319.023,48.31968,14.87,1.219755,1711.7939,3150.0,sector 15 camera 1,"No dip on this star in Gaia, or data unclear"
+468623231,314.80382,45.222,15.03,0.457742,1711.6864,2220.0,sector 15 camera 1,Dip shape does not fit a planet
+136719547,317.78939,47.13837,15.26,0.576448,1739.1204,2200.0,sector 15 camera 1,Dip shape does not fit a planet
+304252816,315.30334,47.60257,13.45,0.753476,1712.0168,6480.0,sector 15 camera 1,"No dip on this star in Gaia, or data unclear"
+273414481,316.19341,43.59241,14.56,0.504629,1711.7758,4630.0,sector 15 camera 1,"No dip on this star in Gaia, or data unclear"
+137626312,318.66047,46.42417,14.61,0.719341,1711.9794,3760.0,sector 15 camera 1,Dip shape does not fit a planet
+278906927,313.65038,45.56421,15.06,1.15034,1712.1823,5670.0,sector 15 camera 1,Dip not proven to be on this star
+272900570,315.88479,44.42492,14.83,0.612296,1711.9706,21480.0,sector 15 camera 1,"No dip on this star in Gaia, or data unclear"
+356756144,313.0616,46.79844,14.98,0.904598,1711.8001,4110.0,sector 15 camera 1,Dip not proven to be on this star
+468654178,314.85072,47.11566,14.34,0.943201,1711.874,2370.0,sector 15 camera 1,"No dip on this star in Gaia, or data unclear"
+366841162,311.74073,46.4277,15.3,0.515806,1711.4695,5800.0,sector 15 camera 1,"No dip on this star in Gaia, or data unclear"
+417490381,323.36698,50.57486,15.29,1.643151,1711.8083,5630.0,sector 15 camera 1,Dip not proven to be on this star
+417490361,323.36268,50.57663,13.43,1.64315,1711.8078,3550.0,sector 15 camera 1,Dip not proven to be on this star
+297030194,312.06977,47.16935,13.95,0.924671,1712.2864,3580.0,sector 15 camera 1,Dip shape does not fit a planet
+138613669,319.9855,47.25061,14.64,1.138628,1711.7988,13670.0,sector 15 camera 1,"No dip on this star in Gaia, or data unclear"
+468562286,314.08823,45.35558,15.1,0.644434,1711.5903,3410.0,sector 15 camera 1,"No dip on this star in Gaia, or data unclear"
+329618769,314.7613,45.1665,14.16,0.671974,1711.8607,3210.0,sector 15 camera 1,Dip shape does not fit a planet
+1980881564,305.49252,62.65231,15.35,1.116945,1739.0102,6410.0,sector 16 camera 2,Dip shape does not fit a planet
+255995756,308.02308,69.74875,15.01,2.181811,1712.4536,3170.0,sector 16 camera 2,Dip not proven to be on this star
+343622103,311.04338,64.76829,14.53,1.354483,1712.3933,33130.0,sector 16 camera 2,"No dip on this star in Gaia, or data unclear"
+424699946,294.3831,58.85472,15.14,0.904997,1739.3429,9790.0,sector 16 camera 2,"No dip on this star in Gaia, or data unclear"
+233279746,300.27569,57.64778,15.04,1.966179,1740.2335,40940.0,sector 16 camera 2,Depth changes with color
+27909455,296.88103,51.81139,14.95,0.797374,2770.5602,42800.0,sector 16 camera 2,passed the automatic tests
+287192015,292.58326,55.50813,15.24,1.303029,1739.2597,9590.0,sector 16 camera 2,Dip shape does not fit a planet
+303342241,308.32346,48.02605,15.2,1.615241,1711.4643,2500.0,sector 16 camera 2,"No dip on this star in Gaia, or data unclear"
+193985029,306.94475,47.83112,14.7,0.648379,1683.9885,10930.0,sector 16 camera 2,"No dip on this star in Gaia, or data unclear"
+193865482,306.4676,47.91271,15.11,0.746206,1683.8255,4040.0,sector 16 camera 2,Dip shape does not fit a planet
+364907283,301.25495,49.92684,15.35,2.117254,1739.2435,6670.0,sector 16 camera 2,Dip not proven to be on this star
+289784481,315.58057,49.13136,15.29,0.537207,1711.7717,6350.0,sector 16 camera 2,"No dip on this star in Gaia, or data unclear"
+313871664,318.45172,54.44321,13.47,0.86604,1711.4529,4020.0,sector 16 camera 2,"No dip on this star in Gaia, or data unclear"
+352548414,306.43317,58.98553,13.92,2.173563,1739.7932,8120.0,sector 16 camera 2,Too deep or too large for a planet
+63703808,320.42122,51.43186,15.29,1.604042,1711.7444,2190.0,sector 16 camera 2,Dip not proven to be on this star
+277387041,320.53083,51.19529,13.35,0.636397,1711.6063,2570.0,sector 16 camera 2,"Alternate dips differ, or a second eclipse"
+279283624,313.92003,47.57704,15.24,1.04111,1711.428,2760.0,sector 16 camera 2,Dip not proven to be on this star
+289900352,315.76871,49.58804,15.34,0.518244,1711.8855,5530.0,sector 16 camera 2,Dip shape does not fit a planet
+256194766,304.60441,52.80061,15.29,2.099273,1685.0157,2780.0,sector 16 camera 2,Dip not proven to be on this star
+387573590,318.42966,49.88772,14.42,1.341726,1712.6135,7040.0,sector 16 camera 2,"No dip on this star in Gaia, or data unclear"
+353220661,312.25044,47.6521,14.68,0.862474,1712.0456,5160.0,sector 16 camera 2,Dip shape does not fit a planet
+62689678,319.01618,51.12706,14.02,1.938792,1712.5474,12180.0,sector 16 camera 2,Dip shape does not fit a planet
+304252816,315.30334,47.60257,13.45,0.753476,1712.0168,6460.0,sector 16 camera 2,Dip shape does not fit a planet
+285982423,310.19276,52.36892,15.2,0.57734,1711.7517,2200.0,sector 16 camera 2,Dip not proven to be on this star
+375431550,315.82962,55.60117,14.39,0.76234,1711.6034,7630.0,sector 16 camera 2,"No dip on this star in Gaia, or data unclear"
+313876742,318.50347,54.7435,14.44,1.411303,1712.7012,8900.0,sector 16 camera 2,Dip shape does not fit a planet
+259413165,316.63835,49.13625,15.33,1.76849,1712.629,8520.0,sector 16 camera 2,passed the automatic tests
+365412396,311.86833,50.89554,14.06,1.337873,1712.3053,10030.0,sector 16 camera 2,Dip shape does not fit a planet
+295417019,303.47669,52.65274,13.78,1.554924,1684.6282,6940.0,sector 16 camera 2,"No dip on this star in Gaia, or data unclear"
+365688087,312.223,53.59206,13.95,0.523598,1711.6222,3500.0,sector 16 camera 2,"No dip on this star in Gaia, or data unclear"
+356756132,313.05825,46.80061,14.84,0.902349,1711.8401,6170.0,sector 16 camera 2,"No dip on this star in Gaia, or data unclear"
+315687506,320.94546,54.74503,14.51,0.866444,1711.912,3590.0,sector 16 camera 2,Dip shape does not fit a planet
+303349407,308.46248,49.8234,13.77,0.700234,1711.8381,2860.0,sector 16 camera 2,Dip shape does not fit a planet
+322504460,309.335,48.04229,14.52,1.608803,1712.3934,2550.0,sector 16 camera 2,Dip shape does not fit a planet
+303569930,308.65637,49.8237,14.05,1.092116,1711.887,6370.0,sector 16 camera 2,Dip shape does not fit a planet
+303568322,308.5674,50.26176,14.1,0.983408,1712.2422,16900.0,sector 16 camera 2,"No dip on this star in Gaia, or data unclear"
+315004230,319.96591,55.59357,13.75,1.496884,1711.8002,22330.0,sector 16 camera 2,Too deep or too large for a planet
+329180205,314.55581,47.16267,14.88,2.14221,1712.437,2640.0,sector 16 camera 2,"No dip on this star in Gaia, or data unclear"
+352616384,306.64175,57.85905,13.77,0.490112,1711.4268,2080.0,sector 16 camera 2,Dip not proven to be on this star
+364815985,311.07554,53.16866,15.33,0.533195,1711.5657,5490.0,sector 16 camera 2,Dip shape does not fit a planet
+233954563,305.39918,56.12074,14.38,1.622825,1683.5407,18260.0,sector 16 camera 2,passed the automatic tests
+364818773,311.40187,53.69845,15.25,1.548553,1711.9219,14850.0,sector 16 camera 2,"No dip on this star in Gaia, or data unclear"
+289962959,315.8254,53.4404,13.87,1.111359,1711.5577,2730.0,sector 16 camera 2,"No dip on this star in Gaia, or data unclear"
+429170716,312.92624,55.25403,14.89,0.707623,1711.5409,2010.0,sector 16 camera 2,"Alternate dips differ, or a second eclipse"
+297030194,312.06977,47.16935,13.95,0.924674,1712.2821,3930.0,sector 16 camera 2,Dip shape does not fit a planet
+233940597,305.09355,54.64572,14.68,1.396722,1738.7168,2430.0,sector 16 camera 2,"No dip on this star in Gaia, or data unclear"
+313102759,314.01111,48.63196,14.76,1.566475,1711.7205,3060.0,sector 16 camera 2,Dip shape does not fit a planet
+366050067,312.77868,51.652,14.6,1.600714,1711.4971,12130.0,sector 16 camera 2,"No dip on this star in Gaia, or data unclear"
+63981126,321.4283,52.71074,13.52,2.076852,1713.4648,2360.0,sector 16 camera 2,Dip shape does not fit a planet
+195491201,310.21297,46.96223,14.0,0.717234,1711.6987,21260.0,sector 16 camera 2,"No dip on this star in Gaia, or data unclear"
+388190447,311.88405,55.43256,15.4,0.482089,1711.5574,3290.0,sector 16 camera 2,Depth changes with color
+233800023,303.39179,55.88491,14.21,1.777287,1683.8887,7030.0,sector 16 camera 2,"No dip on this star in Gaia, or data unclear"
+322583908,309.28441,50.06664,14.62,1.511041,1711.7657,4310.0,sector 16 camera 2,Dip shape does not fit a planet
+416490384,309.80356,49.01863,15.27,1.395934,1711.7974,6050.0,sector 16 camera 2,Dip shape does not fit a planet
+352340548,305.5763,51.53785,14.65,1.389669,1683.9076,6340.0,sector 16 camera 2,Dip shape does not fit a planet
+352340540,305.57298,51.53458,14.01,1.389679,1683.9076,6400.0,sector 16 camera 2,Dip shape does not fit a planet
+276482285,308.18558,58.76542,14.63,1.895502,1713.0623,5790.0,sector 16 camera 2,Dip shape does not fit a planet
+364500374,310.51271,48.24834,15.34,1.327231,1712.1999,2090.0,sector 16 camera 2,Dip not proven to be on this star
+336639288,334.60578,59.89161,14.17,1.580686,1739.9379,9240.0,sector 16 camera 2,"No dip on this star in Gaia, or data unclear"
+321821694,322.16316,67.56953,15.1,0.517508,1738.8629,6910.0,sector 16 camera 2,"No dip on this star in Gaia, or data unclear"
+337002976,335.36884,65.36318,14.87,0.676542,1739.2209,6020.0,sector 16 camera 2,"No dip on this star in Gaia, or data unclear"
+335617981,332.62391,60.42484,15.36,0.81022,1738.8988,2630.0,sector 16 camera 2,Dip not proven to be on this star
+403846152,322.60688,62.3217,13.59,0.598171,1739.1806,4490.0,sector 16 camera 2,"No dip on this star in Gaia, or data unclear"
+367329231,333.95406,66.48891,15.22,1.646428,1739.2284,26240.0,sector 16 camera 2,Dip shape does not fit a planet
+256434873,327.08349,66.84713,15.25,0.641193,1739.1578,6100.0,sector 16 camera 2,Dip shape does not fit a planet
+455826501,322.57284,63.55434,14.52,1.015549,1738.763,7010.0,sector 16 camera 2,"No dip on this star in Gaia, or data unclear"
+334270506,330.81204,60.91693,15.23,0.502074,1738.9464,15510.0,sector 16 camera 2,"No dip on this star in Gaia, or data unclear"
+411312559,328.89116,63.32495,13.5,1.37986,1738.969,6510.0,sector 16 camera 2,"No dip on this star in Gaia, or data unclear"
+337476754,336.52297,60.16985,13.87,1.16453,1738.9782,2830.0,sector 16 camera 2,Dip not proven to be on this star
+334608440,331.15893,61.29945,15.31,0.61978,1738.8261,11860.0,sector 16 camera 2,"No dip on this star in Gaia, or data unclear"
+334062735,330.1439,61.69731,14.01,0.689976,1739.1195,2350.0,sector 16 camera 2,Dip shape does not fit a planet
+335033120,331.82838,62.70022,13.77,1.331816,1739.7088,2280.0,sector 16 camera 2,Dip shape does not fit a planet
+405326965,324.13974,62.1825,15.14,1.158858,1739.7634,27300.0,sector 16 camera 2,passed the automatic tests
+335361587,332.49011,65.1455,14.15,1.286893,1739.2516,3230.0,sector 16 camera 2,Dip not proven to be on this star
+338166921,337.90961,62.42367,14.4,2.061192,1738.8303,14290.0,sector 16 camera 2,passed the automatic tests
+316308590,328.20615,59.64963,13.66,1.305,1739.219,9940.0,sector 16 camera 2,Dip shape does not fit a planet
+414027540,336.80687,58.84774,15.29,0.905993,1738.9313,8530.0,sector 16 camera 2,Dip not proven to be on this star
+334702076,331.52469,60.91894,14.43,0.713399,1739.179,8370.0,sector 16 camera 2,"No dip on this star in Gaia, or data unclear"
+412113689,329.34884,64.34052,13.33,1.855707,1739.7003,5230.0,sector 16 camera 2,Dip not proven to be on this star
+408628664,326.67884,60.71068,15.18,1.07884,1738.8351,4480.0,sector 16 camera 2,"No dip on this star in Gaia, or data unclear"
+339002392,340.85479,60.55718,15.02,0.91292,1739.4621,12390.0,sector 16 camera 2,Dip shape does not fit a planet
+336297629,334.22374,65.15486,14.73,0.940875,1738.7697,2580.0,sector 16 camera 2,Dip shape does not fit a planet
+429766852,323.17392,55.16152,15.02,1.13714,1711.8371,4330.0,sector 16 camera 2,Dip not proven to be on this star
+276361374,329.07156,55.82845,14.17,0.743473,1739.378,3070.0,sector 16 camera 2,Dip not proven to be on this star
+353857268,330.34044,58.267,13.33,0.898142,1739.2398,5840.0,sector 16 camera 2,passed the automatic tests
+341559925,325.12519,56.34897,14.73,1.571578,1740.2988,4560.0,sector 16 camera 2,Dip shape does not fit a planet
+353748855,330.34484,57.32293,14.18,0.576685,1739.2735,3720.0,sector 16 camera 2,Dip not proven to be on this star
+429754369,322.92466,55.569,14.83,1.826029,1712.7027,6670.0,sector 16 camera 2,Too deep or too large for a planet
+388246373,326.14547,54.57407,14.46,0.6577,1738.8029,8250.0,sector 16 camera 2,"No dip on this star in Gaia, or data unclear"
+2017762771,325.6607,54.29823,15.22,1.623565,1739.9709,21010.0,sector 16 camera 2,"No dip on this star in Gaia, or data unclear"
+403851807,322.93406,60.68526,14.89,1.58451,1740.1166,6700.0,sector 16 camera 2,Dip not proven to be on this star
+260072016,325.34104,56.14972,13.87,0.486672,1739.1547,7420.0,sector 16 camera 2,"No dip on this star in Gaia, or data unclear"
+335270178,332.14133,59.97588,15.12,1.699803,1740.2508,27660.0,sector 16 camera 2,passed the automatic tests
+429825954,323.14084,58.31471,14.04,0.871259,1739.1042,5150.0,sector 16 camera 2,"No dip on this star in Gaia, or data unclear"
+420492578,8.09294,69.06135,14.86,0.698193,1790.7086,5660.0,sector 18 camera 3,"No dip on this star in Gaia, or data unclear"
+461375806,2.86579,70.84271,15.13,0.901602,1765.5364,3560.0,sector 18 camera 3,Dip not proven to be on this star
+461464598,4.78474,68.3207,14.9,1.360237,1765.5366,16870.0,sector 18 camera 3,Dip shape does not fit a planet
+378589328,1.01637,71.09577,14.88,1.50357,1765.9431,32000.0,sector 18 camera 3,"No dip on this star in Gaia, or data unclear"
+326533003,359.2311,60.90363,15.39,1.650712,1765.4205,4910.0,sector 18 camera 3,Dip shape does not fit a planet
+265189314,349.8806,62.04972,13.36,1.924693,1764.9598,11740.0,sector 18 camera 3,Too deep or too large for a planet
+377673362,348.45967,62.84949,13.67,0.885907,1765.5437,4860.0,sector 18 camera 3,"No dip on this star in Gaia, or data unclear"
+271447268,354.47759,61.53511,15.01,0.791467,1765.3859,2800.0,sector 18 camera 3,Dip shape does not fit a planet
+270140706,351.46098,61.72181,14.64,0.872241,1765.1797,7650.0,sector 18 camera 3,"No dip on this star in Gaia, or data unclear"
+378194423,352.37394,63.64239,13.99,1.460401,1766.2168,2330.0,sector 18 camera 3,Dip shape does not fit a planet
+270658476,353.15139,61.94546,15.26,0.923171,1765.0735,2120.0,sector 18 camera 3,Dip shape does not fit a planet
+326813053,359.6079,61.7369,13.52,1.066047,1765.7537,8200.0,sector 18 camera 3,"No dip on this star in Gaia, or data unclear"
+326732151,359.67234,62.78094,14.81,1.171149,1765.5685,5010.0,sector 18 camera 3,"No dip on this star in Gaia, or data unclear"
+2048090782,358.91283,62.81905,14.55,0.538175,1765.1893,3060.0,sector 18 camera 3,Dip shape does not fit a planet
+470726781,357.68594,65.00008,14.81,0.77708,1765.5072,3150.0,sector 18 camera 3,Dip shape does not fit a planet
+400338615,359.13877,63.63133,14.36,2.171554,1764.9687,7120.0,sector 18 camera 3,Dip shape does not fit a planet
+400338632,359.1411,63.62862,13.97,2.171556,1764.9687,6950.0,sector 18 camera 3,passed the automatic tests
+272219104,355.70048,62.34893,14.14,0.679072,1765.2224,2750.0,sector 18 camera 3,Dip shape does not fit a planet
+279670431,352.44664,60.85032,15.06,0.474103,1764.8551,14560.0,sector 18 camera 3,"No dip on this star in Gaia, or data unclear"
+271144155,353.76361,61.27914,13.5,1.196831,1765.5946,3290.0,sector 18 camera 3,Dip shape does not fit a planet
+265180437,349.81154,63.73544,13.97,0.773863,1765.3781,6400.0,sector 18 camera 3,"No dip on this star in Gaia, or data unclear"
+376889177,341.21404,69.16519,14.56,1.716878,1765.0036,10490.0,sector 18 camera 3,"No dip on this star in Gaia, or data unclear"
+427805913,352.95296,71.6507,15.19,1.610126,1766.1769,2080.0,sector 18 camera 3,Dip shape does not fit a planet
+365940250,355.99636,70.41423,13.89,1.515984,1765.3544,10990.0,sector 18 camera 3,"No dip on this star in Gaia, or data unclear"
+426088954,355.71718,67.42949,14.1,0.475522,1764.9438,8410.0,sector 18 camera 3,"No dip on this star in Gaia, or data unclear"
+435263921,346.82522,62.93755,15.24,0.803329,1764.8731,3680.0,sector 18 camera 3,Dip not proven to be on this star
+427851611,353.11973,67.25472,13.69,0.698839,1764.8932,3150.0,sector 18 camera 3,Dip not proven to be on this star
+279611433,348.53603,68.8894,14.02,0.71435,1764.9391,5340.0,sector 18 camera 3,Dip not proven to be on this star
+406630855,351.43693,71.20082,15.31,2.186735,1765.4876,6810.0,sector 18 camera 3,Too deep or too large for a planet
+433699779,341.30973,65.70499,13.5,0.798818,1765.403,3070.0,sector 18 camera 3,Dip not proven to be on this star
+433884913,342.07868,63.31841,14.61,1.162193,1765.1909,22580.0,sector 18 camera 3,"No dip on this star in Gaia, or data unclear"
+377609343,348.24682,63.31905,15.09,0.49246,1764.7905,5470.0,sector 18 camera 3,"No dip on this star in Gaia, or data unclear"
+377416377,343.69383,67.38243,14.32,1.389075,1765.1949,2550.0,sector 18 camera 3,Dip not proven to be on this star
+470879272,0.10458,66.31825,15.06,1.593349,1764.8289,9130.0,sector 18 camera 3,"No dip on this star in Gaia, or data unclear"
+606815351,0.50195,64.47172,15.1,0.762236,1765.5204,4170.0,sector 18 camera 3,Dip shape does not fit a planet
+282874072,0.88361,62.85204,15.38,0.841019,1764.8489,2610.0,sector 18 camera 3,Dip shape does not fit a planet
+368602270,12.29755,67.80123,13.94,1.060477,1791.4,3970.0,sector 18 camera 3,"No dip on this star in Gaia, or data unclear"
+378929672,10.37381,67.8966,14.54,0.521002,1791.1689,3920.0,sector 18 camera 3,"No dip on this star in Gaia, or data unclear"
+461355327,2.5242,66.80496,14.61,0.853965,1764.7931,12720.0,sector 18 camera 3,"No dip on this star in Gaia, or data unclear"
+401289563,7.5579,67.30144,13.44,0.534664,1764.8413,2320.0,sector 18 camera 3,Dip shape does not fit a planet
+444464859,8.05802,65.26872,14.53,1.075966,1764.8331,3780.0,sector 18 camera 3,Dip not proven to be on this star
+279267024,25.81651,71.9375,13.66,0.641116,1790.7272,3350.0,sector 18 camera 3,"No dip on this star in Gaia, or data unclear"
+368891712,17.11012,71.95341,15.02,0.764469,1791.093,5060.0,sector 18 camera 3,Dip shape does not fit a planet
+351771080,13.40997,69.67273,15.23,2.116475,1791.4655,2300.0,sector 18 camera 3,Dip not proven to be on this star
+275059659,9.82172,75.22918,14.24,1.762792,1790.7774,7150.0,sector 18 camera 3,passed the automatic tests
+395523084,27.74608,75.38823,13.81,1.798383,1792.0876,8630.0,sector 18 camera 3,"No dip on this star in Gaia, or data unclear"
+468772533,21.81647,75.06163,14.88,1.10268,1790.7681,17160.0,sector 18 camera 3,Dip shape does not fit a planet
+468697990,19.86757,75.8706,14.64,1.12455,1790.9851,4600.0,sector 18 camera 3,passed the automatic tests
+408732861,40.30218,79.75044,15.18,0.696822,1790.781,10010.0,sector 18 camera 3,"No dip on this star in Gaia, or data unclear"
+396006321,36.47342,76.83536,14.49,1.168044,1791.5908,13840.0,sector 18 camera 3,Dip not proven to be on this star
+399858244,31.85984,80.42112,13.95,1.040307,1791.0898,2600.0,sector 18 camera 3,Dip not proven to be on this star
+401324589,357.38208,76.57583,15.1,1.230879,1790.8964,10290.0,sector 18 camera 3,"No dip on this star in Gaia, or data unclear"
+396238900,39.60324,72.69359,15.3,1.929764,1791.4145,10710.0,sector 18 camera 3,Dip shape does not fit a planet
+396565505,44.25842,73.4337,14.1,0.840354,1790.7988,3700.0,sector 18 camera 3,Dip shape does not fit a planet
+399764819,28.82046,81.4936,13.92,1.851871,1791.1025,5350.0,sector 18 camera 3,Too deep or too large for a planet
+367185090,340.91848,77.7459,15.11,2.012678,1766.6497,18160.0,sector 18 camera 3,Dip shape does not fit a planet
+376113115,337.8486,71.00077,13.95,1.125923,1764.782,2570.0,sector 18 camera 3,"No dip on this star in Gaia, or data unclear"
+334492850,331.11559,64.56809,14.74,0.968017,1739.0048,2380.0,sector 18 camera 3,Dip not proven to be on this star
+337002976,335.36884,65.36318,14.87,0.676538,1739.2293,5830.0,sector 18 camera 3,"No dip on this star in Gaia, or data unclear"
+376365151,338.53698,70.40407,14.5,2.099343,1764.9086,6890.0,sector 18 camera 3,Too deep or too large for a planet
+323402384,333.50883,71.47211,14.96,2.056397,1765.4824,4370.0,sector 18 camera 3,passed the automatic tests
+256434873,327.08349,66.84713,15.25,0.6412,1739.1376,6140.0,sector 18 camera 3,Dip shape does not fit a planet
+336293093,333.84457,64.62691,15.18,1.01712,1739.3216,2230.0,sector 18 camera 3,Dip shape does not fit a planet
+367424424,334.06522,67.6905,14.39,0.560182,1790.8644,3240.0,sector 18 camera 3,"No dip on this star in Gaia, or data unclear"
+387409975,310.74327,70.27579,13.39,1.672754,1739.8376,4350.0,sector 18 camera 3,Dip not proven to be on this star
+322386395,326.49731,67.00532,13.31,2.110644,1739.5128,19170.0,sector 18 camera 3,Dip shape does not fit a planet
+305858685,318.11922,64.89783,14.41,0.989875,1739.629,2050.0,sector 18 camera 3,Dip not proven to be on this star
+334796598,331.36939,63.71449,15.08,1.53486,1739.5882,2680.0,sector 18 camera 3,Dip shape does not fit a planet
+366639634,333.34799,75.28532,13.8,1.93354,1765.9523,4860.0,sector 18 camera 3,passed the automatic tests
+336297629,334.22374,65.15486,14.73,0.940876,1738.7678,2820.0,sector 18 camera 3,Dip shape does not fit a planet

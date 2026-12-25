@@ -1,0 +1,35 @@
+tic,period_d,status,reason
+157374301,1.93787,Open,"Passes the transit tests. The mass tests give 79 ± 45 Jupiter masses, close to the smallest stars. The star’s own spots may cause part of this."
+73247442,0.46415,Open,"An 11-hour signal. A planet this close to its star would be the most stretched one known. Alternate dips differ by 3.5σ, so a hidden pair of stars is more likely."
+16876271,1.05427,Open,"A small dip that would mean a planet of 0.5 Jupiter radii, between Neptune and Saturn in size. Only two TESS sectors cover it, and it is too shallow for ZTF."
+240154309,1.14934,Open,"Nearly grazing, so its size is uncertain by 26%."
+159849053,1.54777,Open,"Nearly grazing, so its size is uncertain by 29%."
+68898454,1.65577,Open,"Nearly grazing, so its size is uncertain by 35%."
+274928255,1.78947,Open,Nearly grazing. The companion could be anywhere from 1.2 to 3 Jupiter radii across.
+1400001899,1.25041,Open,Two red dwarfs 0.6 arcseconds apart. The data do not show which one dims.
+148203395,1.81697,Open,Two stars 0.4 arcseconds apart. The size of the companion depends on which one dims.
+138621360,1.48767,Open,"The dip belongs to a fainter star 10 arcseconds away, Gaia DR4 942473540238383104, which lies beyond the brightness limit of the survey."
+406537067,1.88683,Published,Reported by Benoit (2026). Passes every test here. The third check cleared it as well.
+255807400,2.05143,Published,In the list of Lastovka et al. (2026). Passes every test here.
+202385191,1.99871,Published,In the same list. Our data show the dip on this star at only 2σ.
+165223755,0.62667,Rejected,"Probably two stars with a true period of 1.2533 days. Alternate dips differ, and the star is too bright to be single."
+355786219,1.79260,Rejected,"Probably two similar stars with a true period of 3.585 days, which matches the star’s rotation."
+408413007,1.11604,Rejected,The spectra fit two similar stars better than one.
+284063345,1.74554,Rejected,The spectra fit two similar stars better than one.
+130065219,0.92053,Rejected,The spectra fit two similar stars better than one.
+329448442,1.25983,Rejected,The spectra fit two similar stars better than one.
+166647344,1.77884,Rejected,The spectra fit two similar stars better than one.
+117507999,2.00136,Rejected,The dip comes from another star 20 arcseconds away.
+142443083,0.76696,Rejected,Alternate dips differ by more than 4σ.
+285094190,1.75172,Rejected,Alternate dips differ by 5σ. On SkyDex this star is listed as a planet candidate (dhillonv10 2026).
+236012409,0.83503,Rejected,Alternate dips differ by 3.6σ.
+73383747,2.16369,Rejected,"A clean transit, but the companion is 2.1 Jupiter radii across, more likely a small star."
+453386445,0.82728,Rejected,"Grazing, with a best-fit radius of 2.5 Jupiter radii."
+67401671,1.87441,Rejected,"Grazing, with a best-fit radius of 2.0 Jupiter radii."
+10024502,0.55253,Rejected,Depth changes with color.
+188504592,0.69378,Rejected,Depth changes with color.
+16651349,1.73499,Rejected,Depth changes with color.
+294499043,1.45015,Rejected,Depth changes with color.
+21536328,1.81901,Rejected,ZTF and Gaia disagree on the depth.
+395524530,4.41331,Rejected,"From Survey II. Found at 1.4711 days, but only every third dip is there. The dips are 7.6% deep, too deep for a planet."
+25034331,2.14122,Open,"From Survey III. Nearly grazing, so its size is uncertain by 55%."

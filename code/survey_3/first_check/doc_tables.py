@@ -1,0 +1,11 @@
+import pandas as pd, numpy as np; from names import NAME,ORDER
+X=pd.read_csv('work/table_final.csv').set_index('tic'); C=pd.read_csv('work/masscombo.csv').set_index('tic')
+pe=lambda v,e,nd: f"{v:.{nd}f}({int(round(e*10**nd))})"; f=lambda v,e: '—' if pd.isna(v) else f"{v:.0f} ± {e:.0f}".replace('-','−')
+print('| Name | TIC | RA (deg) | Dec (deg) | T mag | Period (days) | Mid-transit (BJD − 2,457,000) | TESS sectors |\n|---|---|---|---|---|---|---|---|')
+for t in ORDER: d=X.loc[t]; print(f"| {NAME[t]} | {t} | {d.ra:.5f} | {d.dec:+.5f} | {d['T']:.2f} | {pe(d.P,d.eP,7)} | {pe(d.Tc-2457000,d.eTc,5)} | {int(d.nsec)} |")
+print()
+print('| Name | Distance (pc) | Star temp. (K) | Star radius (R☉) | Rp/R★ | Impact parameter | Planet radius (RJup) | Duration (h) | Planet temp. (K) |\n|---|---|---|---|---|---|---|---|---|')
+for t in ORDER: d=X.loc[t]; print(f"| {NAME[t]} | {d.dist:.0f} | {d.Teff:.0f} | {d.Rs:.2f} ± {d.eRs:.2f} | {d.k:.4f} ± {d.ek:.4f} | {d.b:.2f} ± {d.eb:.2f} | {d.Rp:.2f} ± {d.eRp:.2f} | {d['T14']:.2f} ± {d.eT14:.2f} | {d.Teq:.0f} |")
+print()
+print('| Name | From tides | From Gaia spectra | Combined | Upper limit (3σ) |\n|---|---|---|---|---|')
+for t in ORDER: m=C.loc[t]; print(f"| {NAME[t]} | {f(m.tide,m.etide) if t!=257063503 else '—'} | {f(m.rv,m.erv)} | {f(m.M,m.eM)} | {m.lim3:.0f} |")

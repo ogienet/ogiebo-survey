@@ -1,0 +1,53 @@
+name,tic,ra_deg,dec_deg,tess_mag,period_d,mid_dip_btjd,depth_pct,radius_rjup_first_estimate,radius_err,planet_odds_pct,planet_odds_cautious_pct,likeliest_alternative,outcome,note
+Ogiebo-41,27909455,296.881032,51.811388,14.95,0.797374,1683.74216,2.36,1.27,0.07,98.5,84.0,brown dwarf,"candidate, solid","all 8 usable TESS sectors, 2019 to 2024, keep time to within a minute"
+Ogiebo-42,314034330,345.620711,57.236355,14.7,1.400584,1739.4041,4.08,1.49,0.05,99.7,97.5,brown dwarf,"candidate, solid",
+Ogiebo-43,288128184,328.497958,35.516398,14.92,1.433382,1712.1648,3.41,1.23,0.06,99.5,97.7,brown dwarf,"candidate, solid",
+Ogiebo-44,154823289,344.584249,42.7396,13.8,1.537899,1740.2005,1.34,1.05,0.08,97.8,90.5,brown dwarf,"candidate, solid",
+Ogiebo-45,405610537,0.676725,44.133375,14.71,1.580514,1765.068,2.15,1.07,0.05,96.1,81.2,brown dwarf,"candidate, solid, reported first by dhillonv10",https://skydex.org/tic-405610537-01
+Ogiebo-46,240795337,12.007156,53.519696,13.67,1.611588,1765.6027,1.11,1.47,0.09,99.8,99.4,brown dwarf,"candidate, solid",
+Ogiebo-47,233954563,305.399176,56.120735,14.38,1.622829,1683.5352,1.88,1.19,0.07,99.3,95.6,brown dwarf,"candidate, solid, reported first by jonathanbreitg","a dip was flagged by a computer in the TESS Ten Thousand list, without a period and unchecked; https://www.lesswrong.com/posts/kdybMpcFJ5iwCDJsd/how-i-discovered-an-exoplanet-and-the-science-apocalypse"
+Ogiebo-48,162178540,331.25214,33.016795,13.55,1.672138,1711.548,1.81,1.2,0.04,98.2,95.9,brown dwarf,"candidate, solid","a dip was flagged by a computer in the TESS Ten Thousand list, without a period and unchecked"
+Ogiebo-49,429693001,317.229157,33.066998,13.74,1.75218,1713.1437,1.12,1.52,0.08,99.9,99.7,brown dwarf,"candidate, solid",
+Ogiebo-50,190477090,325.09411,42.553453,14.59,1.806991,1712.6579,2.02,1.15,0.06,97.5,87.9,brown dwarf,"candidate, solid",
+Ogiebo-51,154488592,343.221944,43.727161,14.15,1.832767,1740.5428,2.65,1.15,0.05,95.8,89.7,brown dwarf,"candidate, solid, reported first by dhillonv10","a dip was flagged by a computer in the TESS Ten Thousand list, without a period and unchecked; https://skydex.org/tic-154488592-01"
+Ogiebo-52,123449126,282.324086,44.961507,14.73,1.83764,1683.755,1.88,0.97,0.06,96.3,81.7,brown dwarf,"candidate, solid",
+Ogiebo-53,444624846,20.53123,61.270727,13.94,2.140085,1792.5548,1.88,1.43,0.07,99.7,95.7,brown dwarf,"candidate, solid","a dip was flagged by a computer in the TESS Ten Thousand list, without a period and unchecked"
+Ogiebo-54,24790287,350.001379,48.954255,13.91,1.867424,1739.3566,1.19,1.61,0.09,99.9,99.8,planet of an unseen second star,"candidate, weak",
+Ogiebo-55,278858685,24.170447,66.631368,14.34,1.884598,1791.7111,1.65,1.26,0.11,94.5,84.0,brown dwarf,"candidate, weak",
+Ogiebo-56,338166921,337.909612,62.423666,14.4,2.061204,1738.825,1.32,1.5,0.1,98.0,95.1,pair of stars behind it,"candidate, weak",
+,648288746,50.325188,63.732431,14.07,1.078929,1791.5424,2.92,1.82,0.1,99.9,99.9,planet of an unseen second star,already listed,already listed as TOI 3722.01
+,259413165,316.638346,49.136246,15.33,1.768499,1712.618,4.27,1.84,0.11,99.2,96.7,very small star,open: unclear,"an object of 1.8 Jupiters, very large for a planet: may be a small star"
+,25034331,350.612352,52.306462,13.89,2.141224,1766.5009,1.73,1.41,0.17,96.6,78.1,brown dwarf,"open: nearly grazing, size uncertain by 55%",
+,385342398,49.167353,55.79461,13.45,1.835694,1791.2376,1.53,1.26,0.1,96.1,91.1,brown dwarf,"open: good odds, but low cautious odds or a warning sign","a faint second dip half an orbit later (4 sigma), which a planet should not show; a double star 25 arcsec away may cause it; a dip was flagged by a computer in the TESS Ten Thousand list, without a period and unchecked"
+,367168585,308.865748,27.784545,14.03,1.303241,1684.4433,1.41,1.28,0.08,95.6,86.6,brown dwarf,already listed,already listed by Gaia as candidate Gaia-TROI-00912
+,312554295,13.322159,56.277898,14.64,2.105344,1766.2369,1.76,1.22,0.08,93.0,61.8,very small star,"open: good odds, but low cautious odds or a warning sign",
+,323402384,333.508835,71.472113,14.96,2.056391,1765.4852,1.81,1.16,0.06,92.9,61.2,brown dwarf,"open: good odds, but low cautious odds or a warning sign",
+,439942193,1.028856,43.72428,14.94,1.305532,1765.7834,3.31,2.13,0.1,92.3,28.1,pair of stars behind it,open: unclear,V-shaped dip and an object larger than 2 Jupiters: may be a pair of stars
+,161716478,309.493012,31.841161,14.54,1.355324,1712.1802,2.51,1.13,0.07,88.7,49.3,brown dwarf,open: unclear,"a second star 0.5 arcsec away, about a third as bright: cannot tell which of the two dims"
+,115469831,286.001399,28.626819,14.34,1.481419,1684.5193,2.52,1.14,0.06,87.2,65.7,brown dwarf,"open: good odds, but low cautious odds or a warning sign",
+,12373974,304.658722,39.357867,14.43,1.591489,1683.9128,1.98,1.03,0.06,86.8,57.8,brown dwarf,"open: good odds, but low cautious odds or a warning sign",very crowded field: size of the dip taken from ground telescopes and Gaia
+,47877428,280.590147,51.015351,14.43,1.84032,1685.0202,1.63,1.37,0.08,86.6,61.7,very small star,"open: good odds, but low cautious odds or a warning sign",
+,400338632,359.141099,63.628621,13.97,2.171557,1764.9725,1.06,1.82,0.11,84.2,27.9,hidden pair of stars,"open: good odds, but low cautious odds or a warning sign",hot star; less certain
+,187531135,77.935494,38.677131,14.76,1.762193,1817.8463,2.21,1.11,0.08,83.5,50.3,brown dwarf,"open: good odds, but low cautious odds or a warning sign",
+,366639634,333.347992,75.285322,13.8,1.933533,1765.9606,0.53,1.58,0.1,82.0,70.8,planet of an unseen second star,"open: good odds, but low cautious odds or a warning sign",evolved star of 2.3 Suns
+,468697990,19.867572,75.870598,14.64,1.124549,1790.9869,1.93,1.36,0.09,76.4,33.1,hidden pair of stars,open: unclear,
+,327089281,23.561624,43.717464,14.58,1.889095,1764.9567,1.03,1.55,0.11,65.9,17.2,hidden pair of stars,open: unclear,
+,24583296,349.317518,53.529231,14.52,1.453727,1766.1497,2.86,1.19,0.08,62.9,21.5,very small star,open: unclear,
+,431686971,358.708525,49.502095,13.95,2.107547,1764.8294,1.18,1.55,0.1,52.3,14.5,hidden pair of stars,open: unclear,
+,275059659,9.82172,75.229185,14.24,1.762786,1790.7802,1.45,1.78,0.1,42.6,8.8,hidden pair of stars,open: unclear,"a dip was flagged by a computer in the TESS Ten Thousand list, without a period and unchecked"
+,449924036,59.396454,44.61173,15.26,2.080444,1817.0767,3.44,1.8,0.13,40.1,11.4,two similar stars,open: unclear,every other dip is deeper (3 sigma) and Gaia spectra lean towards two similar stars
+,335270178,332.141331,59.975878,15.12,1.699797,1740.2563,2.26,1.37,0.13,18.5,5.4,very small star,planet odds below 20%,
+,405326965,324.139737,62.182499,15.14,1.158863,1739.7586,2.41,1.35,0.08,15.8,4.0,hidden pair of stars,planet odds below 20%,
+,196949112,20.454659,46.630024,15.01,1.642811,1765.407,2.43,1.53,0.15,14.9,9.2,two similar stars,planet odds below 20%,
+,162396683,332.185918,35.208754,13.64,1.566001,1711.7666,1.2,1.49,0.15,11.0,1.2,hidden pair of stars,planet odds below 20%,
+,327253356,3.602631,59.888957,14.23,1.189816,1765.0278,0.88,1.66,0.14,0.5,0.3,hidden pair of stars,planet odds below 20%,
+,353857268,330.340438,58.266996,13.33,0.898143,1739.24,0.64,1.87,0.12,0.2,0.1,hidden pair of stars,planet odds below 20%,
+,407846010,336.798395,36.639726,14.9,0.834112,1739.2643,2.48,1.82,0.11,0.0,0.0,hidden pair of stars,planet odds below 20%,
+,252652801,346.569418,50.732159,15.36,1.301419,1739.3008,2.24,1.92,0.14,0.0,0.0,hidden pair of stars,planet odds below 20%,
+,445280769,12.732119,55.383976,14.81,0.548072,1764.7941,1.81,1.5,0.12,0.0,0.0,hidden pair of stars,planet odds below 20%,
+,420843942,11.400068,61.738862,13.95,0.818458,1765.0241,0.96,1.6,0.11,0.0,0.0,hidden pair of stars,planet odds below 20%,
+,11236617,29.802067,61.288121,14.52,0.799559,1791.2659,1.45,1.84,0.12,0.0,0.0,hidden pair of stars,planet odds below 20%,
+,265681277,59.5094,51.805535,14.77,0.564037,1816.5401,1.71,1.63,0.13,0.0,0.0,hidden pair of stars,planet odds below 20%,
+,99319124,309.987145,34.275616,15.32,0.709749,1683.3914,3.21,1.61,0.13,0.0,0.0,very small star,planet odds below 20%,
+,282555056,311.857217,27.203502,13.84,0.690712,1683.5681,1.07,2.05,0.11,0.0,0.0,hidden pair of stars,planet odds below 20%,
+,283464043,314.454805,41.919219,14.82,1.372317,1711.4913,1.57,1.5,0.12,0.0,0.0,hidden pair of stars,planet odds below 20%,

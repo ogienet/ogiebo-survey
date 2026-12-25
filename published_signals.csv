@@ -1,0 +1,49 @@
+tic,our_period_d,passed_our_tests,same_star,published_by,source,note
+264597989,1.742392,yes,yes,Roth et al. 2026 (T16),https://arxiv.org/abs/2604.18579,
+277673056,1.548349,yes,yes,Roth et al. 2026 (T16),https://arxiv.org/abs/2604.18579,
+277673742,1.640186,no,yes,Roth et al. 2026 (T16),https://arxiv.org/abs/2604.18579,
+283770454,1.191651,no,yes,Roth et al. 2026 (T16),https://arxiv.org/abs/2604.18579,"we found a third of the T16 period, which is right"
+387340082,1.571079,no,yes,Roth et al. 2026 (T16),https://arxiv.org/abs/2604.18579,"we found a third of the T16 period, which is right"
+408816478,1.15055,no,yes,Roth et al. 2026 (T16),https://arxiv.org/abs/2604.18579,
+443886092,1.260399,no,yes,Roth et al. 2026 (T16),https://arxiv.org/abs/2604.18579,
+455304361,1.747277,no,yes,Roth et al. 2026 (T16),https://arxiv.org/abs/2604.18579,
+157977299,1.16095,no,yes,Lastovka et al. 2026,https://arxiv.org/abs/2610.28518,"they list the close neighbor TIC 157977300 as well, with the same period"
+166090810,1.445876,no,yes,Lastovka et al. 2026,https://arxiv.org/abs/2610.28518,
+166152349,1.583628,no,yes,Lastovka et al. 2026,https://arxiv.org/abs/2610.28518,
+202385191,1.998722,no,yes,Lastovka et al. 2026,https://arxiv.org/abs/2610.28518,
+219775604,2.119158,yes,yes,Lastovka et al. 2026,https://arxiv.org/abs/2610.28518,
+233099817,1.616299,yes,yes,Lastovka et al. 2026,https://arxiv.org/abs/2610.28518,they give 2.0000 days; jonathanbreitg (2026) had 1.616301 days before us
+255807400,2.051433,yes,yes,Lastovka et al. 2026,https://arxiv.org/abs/2610.28518,
+255828577,0.695799,no,yes,Lastovka et al. 2026,https://arxiv.org/abs/2610.28518,
+287151358,1.454235,yes,yes,Lastovka et al. 2026,https://arxiv.org/abs/2610.28518,
+137479581,1.919826,yes,yes,dhillonv10 2026 (SkyDex),https://skydex.org/tic-137479581-01,Ogiebo-11
+308025598,1.154688,yes,yes,dhillonv10 2026 (SkyDex),https://skydex.org/tic-308025598-01,Ogiebo-15
+129864050,1.793882,yes,yes,dhillonv10 2026 (SkyDex),https://skydex.org/tic-129864050-01,Ogiebo-25
+405610537,1.580514,yes,yes,dhillonv10 2026 (SkyDex),https://skydex.org/tic-405610537-01,Ogiebo-45
+154488592,1.832767,yes,yes,dhillonv10 2026 (SkyDex),https://skydex.org/tic-154488592-01,Ogiebo-51
+285094190,1.751703,no,yes,dhillonv10 2026 (SkyDex),https://skydex.org/tic-285094190-01,
+309964948,1.138781,no,yes,dhillonv10 2026 (SkyDex),https://skydex.org/tic-309964948-01,we found a third of the true period of 3.4163 days
+352146955,1.446579,no,yes,dhillonv10 2026 (SkyDex),https://skydex.org/tic-352146955-01,
+28638278,1.821836,yes,yes,Gaia Collaboration 2026 (Gaia DR4 candidates),https://arxiv.org/abs/2612.15775,
+332506555,1.95788,no,yes,Gaia Collaboration 2026 (Gaia DR4 candidates),https://arxiv.org/abs/2612.15775,
+367168585,1.303245,automatic round only,yes,Gaia Collaboration 2026 (Gaia DR4 candidates),https://arxiv.org/abs/2612.15775,
+445886244,1.474202,yes,yes,Gaia Collaboration 2026 (Gaia DR4 candidates),https://arxiv.org/abs/2612.15775,
+620298691,1.710925,yes,yes,TESS Objects of Interest,https://exofop.ipac.caltech.edu/tess/,"TOI-5347.01, listed under TIC 21119973"
+648288746,1.078929,automatic round only,yes,TESS Objects of Interest,https://exofop.ipac.caltech.edu/tess/,"TOI-3722.01, listed under another star number"
+387409975,1.672754,no,yes,TESS Objects of Interest,https://exofop.ipac.caltech.edu/tess/,TOI-2563.01; we found a third of its period of 5.0182 days
+233500698,1.717552,yes,yes,jonathanbreitg 2026 (LessWrong),https://www.lesswrong.com/posts/kdybMpcFJ5iwCDJsd/how-i-discovered-an-exoplanet-and-the-science-apocalypse,Ogiebo-22
+233954563,1.62283,yes,yes,jonathanbreitg 2026 (LessWrong),https://www.lesswrong.com/posts/kdybMpcFJ5iwCDJsd/how-i-discovered-an-exoplanet-and-the-science-apocalypse,Ogiebo-47
+86281548,0.761703,no,yes,Aggarwal 2026,https://doi.org/10.5281/zenodo.24440416,
+144306994,1.598945,no,yes,Aggarwal 2026,https://doi.org/10.5281/zenodo.24440416,
+406537067,1.886807,yes,yes,Benoit 2026,https://doi.org/10.5281/zenodo.24406341,
+393496970,1.753814,no,yes,Castro Gonzalez et al. 2020 (K2),https://arxiv.org/abs/2007.12744,EPIC 248775938.01
+393651103,0.575372,no,yes,Crockett 2026,https://doi.org/10.5281/zenodo.23934729,a lower-confidence candidate (tier C)
+16740552,1.598812,no,no,TESS Objects of Interest,https://exofop.ipac.caltech.edu/tess/,"TOI-7016.01 on TIC 16740548, 6 arcseconds away"
+304514910,1.911554,no,no,TESS Objects of Interest,https://exofop.ipac.caltech.edu/tess/,"TOI-3535.01 on TIC 304514922, 11 arcseconds away"
+322504460,1.608803,no,no,TESS Objects of Interest,https://exofop.ipac.caltech.edu/tess/,"TOI-5243.01 on TIC 322504451, 8 arcseconds away"
+184892123,1.982798,no,no,TESS Objects of Interest,https://exofop.ipac.caltech.edu/tess/,"TOI-5090.01 on TIC 184892124, 18 arcseconds away"
+184892125,1.98279,no,no,TESS Objects of Interest,https://exofop.ipac.caltech.edu/tess/,"TOI-5090.01 on TIC 184892124, 20 arcseconds away"
+373730924,1.992224,no,no,Community TESS candidates (ExoFOP),https://exofop.ipac.caltech.edu/tess/,"CTOI 373730922.01, 19 arcseconds away"
+242942527,1.396456,no,no,Crossfield et al. 2016 (K2),https://ui.adsabs.harvard.edu/abs/2016ApJS..226....7C/abstract,"EPIC 210666756.01, 8 arcseconds away"
+640392006,1.39645,no,no,Crossfield et al. 2016 (K2),https://ui.adsabs.harvard.edu/abs/2016ApJS..226....7C/abstract,"EPIC 210666756.01, 2 arcseconds away"
+101306786,0.732633,no,no,Aggarwal 2026,https://doi.org/10.5281/zenodo.24440416,"candidate on TIC 101306789, 39 arcseconds away"
