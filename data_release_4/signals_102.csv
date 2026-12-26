@@ -1,5 +1,5 @@
 name,tic,ra_deg,dec_deg,tess_mag,period_d,mid_dip_btjd,depth_pct,radius_rjup_first_estimate,planet_odds_pct,planet_odds_cautious_pct,outcome,found_by,first_seen_in
-Ogiebo-57,378293255,358.12153,60.83262,13.89,1.12306,1765.3073,0.73,1.53,100.0,100.0,"candidate, solid","new fields, years of 0.45 to 2.2 days",sector 17 camera 3
+Ogiebo-57,378293255,358.12153,60.83262,13.89,1.12306,1765.3073,0.73,1.53,99.9,99.9,"candidate, solid","new fields, years of 0.45 to 2.2 days",sector 17 camera 3
 Ogiebo-58,305859183,318.00564,65.29479,14.49,2.126482,1740.4853,1.9,1.15,94.9,75.5,"candidate, solid","new fields, years of 0.45 to 2.2 days",sector 17 camera 3
 Ogiebo-59,427588058,348.06495,71.69278,14.65,2.228884,1766.4621,1.55,1.09,94.6,75.6,"candidate, solid","new fields, years of 2.2 to 10 days",sector 17 camera 3
 Ogiebo-60,341873250,275.18519,73.24372,13.96,2.371626,1683.48,0.87,1.3,99.8,99.2,"candidate, solid","new fields, years of 2.2 to 10 days",sector 15 camera 3
@@ -10,7 +10,7 @@ Ogiebo-64,407572708,3.33309,78.20067,15.06,3.521284,1791.9455,2.1,1.33,99.0,94.9
 Ogiebo-65,431425445,356.38287,51.55415,13.59,3.568798,1765.6411,0.76,1.44,99.8,96.1,"candidate, solid","new fields, years of 2.2 to 10 days",sector 24 camera 4
 Ogiebo-66,315156720,347.22906,57.74425,13.53,3.663842,1765.7434,1.01,1.42,97.1,79.8,"candidate, solid","new fields, years of 2.2 to 10 days",sector 17 camera 3
 Ogiebo-67,377977800,352.13811,65.82753,13.74,3.823077,1765.8862,0.56,1.51,99.9,99.7,"candidate, solid","new fields, years of 2.2 to 10 days",sector 17 camera 3
-Ogiebo-68,314208677,319.00389,55.86972,14.36,4.144425,1713.8778,0.83,1.65,100.0,99.4,"candidate, solid","new fields, years of 2.2 to 10 days",sector 17 camera 3
+Ogiebo-68,314208677,319.00389,55.86972,14.36,4.144425,1713.8778,0.83,1.65,99.9,99.4,"candidate, solid","new fields, years of 2.2 to 10 days",sector 17 camera 3
 Ogiebo-69,383674218,278.98659,61.26772,14.22,4.2037,1714.184,0.68,1.08,92.0,72.7,"candidate, solid","new fields, years of 2.2 to 10 days",sector 15 camera 2
 Ogiebo-70,428776001,26.93311,81.10742,14.04,4.285174,1794.5354,1.35,1.06,93.6,78.7,"candidate, solid",second look at the earlier fields,sector 26 camera 4
 Ogiebo-71,427585725,346.07682,71.22383,15.05,4.64541,1768.3141,1.67,1.35,94.2,74.6,"candidate, solid","new fields, years of 2.2 to 10 days",sector 24 camera 4
@@ -25,7 +25,7 @@ Ogiebo-79,325056068,330.5335,52.3482,13.62,3.309083,1740.732,0.75,1.35,95.5,72.1
 Ogiebo-80,148932571,188.95684,69.32404,14.49,3.600045,1684.9778,1.59,1.19,94.9,72.0,"candidate, weak","new fields, years of 2.2 to 10 days",sector 15 camera 4
 Ogiebo-81,188312369,308.18857,46.52939,13.68,3.90453,1711.803,0.64,1.33,99.7,98.6,"candidate, weak","new fields, years of 2.2 to 10 days",sector 15 camera 2
 Ogiebo-82,404714620,30.11808,15.24138,13.62,4.694587,2450.1691,2.16,1.14,97.6,90.4,"candidate, weak",second look at the earlier fields,sector 42 camera 3
-,189907694,95.77409,44.29267,13.76,1.264815,1843.7759,1.4,1.56,100.0,99.5,open: size uncertain by 28%,second look at the earlier fields,sector 20 camera 1
+,189907694,95.77409,44.29267,13.76,1.264815,1843.7759,1.4,1.56,99.9,99.5,open: size uncertain by 28%,second look at the earlier fields,sector 20 camera 1
 ,13389037,344.54881,63.07046,14.9,1.493575,1765.4829,0.81,1.45,99.8,98.8,open: noisy Gaia spectra fit two similar stars slightly better than one,"new fields, years of 0.45 to 2.2 days",sector 17 camera 3
 ,336389250,334.17351,64.28051,14.54,1.527962,1739.4343,0.66,1.44,99.8,99.5,"open: hint of a second eclipse, hidden star not excluded",second look at the earlier fields,sector 18 camera 3
 ,155873841,139.97779,67.51557,13.73,0.6401,1683.6058,2.45,1.79,98.6,91.6,rejected: two equal stars that circle each other in 1.2802 days,"new fields, years of 0.45 to 2.2 days",sector 14 camera 4

@@ -2,19 +2,19 @@
 
 This repository goes with two papers on alphaXiv, both first posted on December 24, 2026:
 
-- [The Ogiebo Survey: 55 giant planet candidates around faint TESS stars](https://www.alphaxiv.org/abs/2612.ogiebo-survey-55-giant-planet-candidates), on Surveys I, II and III (years of up to 2.2 days). The files match version 5.
-- [The Ogiebo Survey IV: 26 giant planet candidates with years of one to seven days](https://www.alphaxiv.org/abs/2612.ogiebo-survey-iv-26-giant-planet-candidates). The files match version 3.
+- [The Ogiebo Survey: 55 giant planet candidates around faint TESS stars](https://www.alphaxiv.org/abs/2612.ogiebo-survey-55-giant-planet-candidates), on Surveys I, II and III (years of up to 2.2 days). The files match version 6.
+- [The Ogiebo Survey IV: 26 giant planet candidates with years of one to seven days](https://www.alphaxiv.org/abs/2612.ogiebo-survey-iv-26-giant-planet-candidates). The files match version 4.
 
 **These are candidates, not confirmed planets.** No candidate has a measured mass, and no professional astronomer has reviewed the work yet. By our own estimates about 7 to 15 of the first 55 and about four of the other 26 are not planets of the star we see, and the real numbers may be higher.
 
-**For 74 of the 81 we know of no earlier report.** Others reported the other seven first, and we found them on our own: Ogiebo-11, 15, 25, 45 and 51 by dhillonv10 on [SkyDex](https://skydex.org) (December 18 to 24, 2026), and Ogiebo-22 and 47 by jonathanbreitg in a [LessWrong post](https://www.lesswrong.com/posts/kdybMpcFJ5iwCDJsd/how-i-discovered-an-exoplanet-and-the-science-apocalypse) (October 20, 2026). The `new` and `first_reported_by` columns in `candidates.csv` show them.
+**For 73 of the 81 we know of no earlier report.** Others reported the other eight first, and we found them on our own: Ogiebo-11, 15, 25, 45 and 51 by dhillonv10 on [SkyDex](https://skydex.org) (December 18 to 24, 2026), Ogiebo-22 and 47 by jonathanbreitg in a [LessWrong post](https://www.lesswrong.com/posts/kdybMpcFJ5iwCDJsd/how-i-discovered-an-exoplanet-and-the-science-apocalypse) (October 20, 2026), and Ogiebo-63 by Didh on the [Planet Hunters TESS forum](https://www.zooniverse.org/projects/nora-dot-eisner/planet-hunters-tess/talk/2110/4203179?comment=6862492) (December 14, 2026). The `new` and `first_reported_by` columns in `candidates.csv` show them. The 73 also have two entries on SkyDex, one for [Surveys I to III](https://skydex.org/ogiebo-survey-giant-planets) and one for [Survey IV](https://skydex.org/ogiebo-survey-iv-giant-planets).
 
 **Who did what.** Jason Peyton, an amateur astronomer, started the Ogiebo Survey, asked for this search and set its goals. Claude, an AI model made by Anthropic (Claude Opus 5.6), designed and ran the search, wrote the code, made the figures and wrote the texts. If you find a mistake, please write to Jason Peyton, ogiebo@gmail.com (ORCID [0009-0000-3123-2144](https://orcid.org/0009-0000-3123-2144)).
 
 ## Start here
 
 - `candidates.csv` has one row per star, with position, period, transit time, sizes, test results and planet odds.
-- `light_curves/` has the measured brightness of the first 55 candidates from TESS, Gaia DR4 and ZTF, one file per star.
+- `light_curves/` has the measured brightness of all 81 candidates from TESS, Gaia DR4 and ZTF, one file per star.
 - Eighteen of the 81 are weak (`third_check` says which). For those, a pair of eclipsing stars hidden in the light could also explain the dip.
 
 ## Releases
@@ -23,8 +23,10 @@ This repository goes with two papers on alphaXiv, both first posted on December 
 | --- | --- | --- |
 | Data Releases 1, 2 and 3 | December 24, 2026 | The Ogiebo Survey I, II and III: 43 camera fields, 20,950,821 light curves, 55 candidates |
 | Addition to Data Release 3 | December 24, 2026 | The star lists of the other seven northern fields, and the code for the planet odds |
-| Data Release 4, tables | December 24, 2026 | The Ogiebo Survey IV: 18 more camera fields, 8,604,331 light curves, and a second look at the earlier fields, 26 candidates. `candidates.csv`, `signals_set_aside.csv` and `published_signals.csv` now cover all four parts. The light curves and code of this part are not here yet; the author can send them. |
+| Data Release 4, tables | December 24, 2026 | The Ogiebo Survey IV: 18 more camera fields, 8,604,331 light curves, and a second look at the earlier fields, 26 candidates. `candidates.csv`, `signals_set_aside.csv` and `published_signals.csv` now cover all four parts. |
 | Corrections | December 24, 2026 | Wording only: signals are now called grazing where the planet never stands fully in front of the star. No number has changed. |
+| Data Release 4, complete | December 25, 2026 | The 26 light curves, the figures and the code of Survey IV. |
+| Corrections | December 25, 2026 | Ogiebo-63 was reported first by Didh, so 73 instead of 74 candidates have no earlier report. Binnenfeld et al. 2026 are now named as the authors of the list of transit candidates from Gaia DR4. Odds above 99.9% are written as 99.9. No measurement has changed. |
 
 Later parts of the survey will be added here as new data releases. Published files are not changed without a note in this table.
 
@@ -43,10 +45,10 @@ Of the 81 candidates, 63 are solid and 18 are weak (Ogiebo-6, Ogiebo-32 to Ogieb
 
 ## Files for the whole survey
 
-- `candidates.csv`: all 81 candidates. One row per star, with position, period, transit time, sizes, star values, mass limits, test results and planet odds. `data_release` says which part of the survey found it. `new` is "yes" where we know of no earlier report and "no" for the seven that others reported first, and the `first_reported_by`, `first_reported_on` and `first_reported_at` columns say who, when and where.
+- `candidates.csv`: all 81 candidates. One row per star, with position, period, transit time, sizes, star values, mass limits, test results and planet odds. `data_release` says which part of the survey found it. `new` is "yes" where we know of no earlier report and "no" for the eight that others reported first, and the `first_reported_by`, `first_reported_on` and `first_reported_at` columns say who, when and where.
 - `signals_set_aside.csv`: open, published and rejected signals from the appendices of the papers.
-- `published_signals.csv`: 80 signals of our search that others had published before. 71 are on the same star, and 9 came to us from a neighbor of the published star. `passed_our_tests` says whether the signal passed our tests. Those of Survey IV, except TIC 453353493, went through the automatic round only. The list is not complete.
-- `figures/`: the figures of the first paper. `figure1_transits_a.png` shows Ogiebo-1 to 20, `figure1_transits_b.png` 21 to 40 and `figure1_transits_c.png` 41 to 56. `figure2_ogiebo2_velocities.png` shows the velocities of Ogiebo-2.
+- `published_signals.csv`: 81 signals of our search that others had published before. 72 are on the same star, and 9 came to us from a neighbor of the published star. `passed_our_tests` says whether the signal passed our tests. Those of Survey IV, except TIC 453353493 and Ogiebo-63, went through the automatic round only. The list is not complete.
+- `figures/`: the figures of the first paper. `figure1_transits_a.png` shows Ogiebo-1 to 20, `figure1_transits_b.png` 21 to 40 and `figure1_transits_c.png` 41 to 56. `figure2_ogiebo2_velocities.png` shows the velocities of Ogiebo-2. The files that start with `survey_4_` are the figures of the second paper.
 
 ## Data Release 1
 
@@ -81,14 +83,14 @@ The Ogiebo Survey IV searched 18 northern fields for years of 0.45 to 10 days an
 
 - `candidates_57_82.csv`: the 26 candidates, the same rows as in `candidates.csv`.
 - `fields_searched.csv`: for each of the 18 new fields the number of light curves, the stars checked and the signals, for short and for longer years. "Already listed or judged before" are signals on lists of known planets and candidates or from the first three surveys.
-- `signals_102.csv`: the 102 unreported signals that passed the automatic round, with their planet odds and what became of each. The sizes in it come from that round, before the final fits.
-- `published_signals_found_again.csv`: 35 signals of this search that others had published first.
+- `signals_102.csv`: 102 signals that passed the automatic round and were on none of our lists, with their planet odds and what became of each. One of them, Ogiebo-63, turned out to have an earlier report. The sizes in it come from that round, before the final fits.
+- `published_signals_found_again.csv`: 35 signals of this search, besides Ogiebo-63, that others had published first.
 - `transit_times.csv`, `single_dips.csv`, `second_check_by_sector.csv` and `third_check_results.csv`: the timing, the single dips, the second check and the third check, as in Data Release 3.
 - `desi_velocities.csv`: the velocities of Ogiebo-61 and Ogiebo-63 from DESI Data Release 1, before and after the shift of the instrument is removed.
 
 ## Light curves
 
-`light_curves/` has one table for each of the first 55 candidates, with all bands: `ogiebo_01_tic165157353.csv.gz` is Ogiebo-1. The tables are packed with gzip. pandas opens them as they are, with `pandas.read_csv("light_curves/ogiebo_01_tic165157353.csv.gz")`. Three files that start with `set_aside_` are stars from the appendix of the first paper: TIC 406537067 (published by Benoit), TIC 274928255 (open) and TIC 25034331 (open).
+`light_curves/` has one table for each of the 81 candidates, with all bands: `ogiebo_01_tic165157353.csv.gz` is Ogiebo-1. The tables are packed with gzip. pandas opens them as they are, with `pandas.read_csv("light_curves/ogiebo_01_tic165157353.csv.gz")`. Three files that start with `set_aside_` are stars from the appendix of the first paper: TIC 406537067 (published by Benoit), TIC 274928255 (open) and TIC 25034331 (open).
 
 | Column | Meaning |
 | --- | --- |
@@ -102,7 +104,7 @@ The Ogiebo Survey IV searched 18 northern fields for years of 0.45 to 10 days an
 
 ## Code
 
-`code/` holds the scripts, as run. They contain paths from the machine they ran on, so they need changes to run elsewhere. `first_search`, `ecliptic_fields` and `neighboring_fields` belong to Survey I, `survey_2` to Survey II and `survey_3` to Survey III. The other folders hold the checks, the bulk Gaia files, the LAMOST velocities and the first paper.
+`code/` holds the scripts, as run. They contain paths from the machine they ran on, so they need changes to run elsewhere. `first_search`, `ecliptic_fields` and `neighboring_fields` belong to Survey I, `survey_2` to Survey II, `survey_3` to Survey III and `survey_4` to Survey IV. The planet odds of Survey IV come from the programs in `code/survey_3/second_computer/odds/`. The other folders hold the checks, the bulk Gaia files, the LAMOST velocities and the first paper.
 
 ## Notes
 

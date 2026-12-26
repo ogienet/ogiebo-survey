@@ -1,0 +1,21 @@
+import sys, urllib.request, time, os, concurrent.futures as cf
+sys.path.insert(0,'/home/claude/skeptic8/code')
+from gaia_nb import T,B
+typ=sys.argv[1]
+def get(t):
+    f=f"{B}gaia/{t['tic']}_{typ}.dat"
+    if os.path.exists(f): return t['tic'],'have'
+    u=f"https://gea.esac.esa.int/data-server/data?RETRIEVAL_TYPE={typ}&ID=Gaia+DR4+{t['gaia_dr4']}&RELEASE=Gaia+DR4&FORMAT=csv&DATA_STRUCTURE=DATAMODEL_STANDARD"
+    t0=time.time(); err=''
+    for k in range(4):
+        try:
+            r=urllib.request.urlopen(u,timeout=200); b=r.read()
+            open(f,'wb').write(b); return t['tic'],len(b),r.headers.get('Content-Type'),b[:60],round(time.time()-t0,1)
+        except Exception as e:
+            err=str(e)
+            try: err+=' '+e.read().decode()[:300]
+            except Exception: pass
+            time.sleep(4)
+    return t['tic'],'ERR',err
+with cf.ThreadPoolExecutor(3) as ex:
+    for r in ex.map(get,T): print(r,flush=True)
