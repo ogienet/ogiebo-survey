@@ -40,3 +40,9 @@ tic,period_d,status,reason
 336389250,1.52796,Open,"Two similar stars fit slightly better than one, and the third check sees a hint of a second eclipse, at 3σ."
 367332770,3.49391,Open,"Passes the eight tests, but its cautious odds are 68%. The margin against a hidden pair is 8.7."
 155873841,0.64010,Rejected,The Gaia spectra show two equal stars that circle each other in 1.2802 days.
+147759011,3.57289,Published,"Posted by Didh on the Planet Hunters TESS forum on December 14, 2026. Passes every test of the Ogiebo Survey V."
+335494276,6.00808,Open,Two similar stars fit the dips and the Gaia spectra slightly better than one.
+158560037,7.40447,Rejected,"Grazing, with a best-fit radius of 2.7 Jupiter radii, uncertain by 22%. Two similar stars fit slightly better than one."
+191549686,2.69501,Open,"Its size is uncertain by 18%, just above our limit."
+416457649,3.04249,Open,Two similar stars fit slightly better than one. Its Gaia spectra are very noisy.
+95954910,2.25432,Open,"Gaia DR4 sees a second star 0.35 arcseconds away and 3.5 magnitudes fainter, and it gives no RUWE for the main star. In DR3 the RUWE was 1.92, above our limit of 1.6. The margin against a hidden pair is 5.0."

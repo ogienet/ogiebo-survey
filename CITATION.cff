@@ -11,7 +11,7 @@ authors:
 repository-code: "https://github.com/ogienet/ogiebo-survey"
 url: "https://ogiebo.net"
 license: CC-BY-4.0
-date-released: 2026-12-24
+date-released: 2026-12-26
 keywords:
   - exoplanets
   - transits
@@ -30,3 +30,24 @@ preferred-citation:
   month: 12
   url: "https://www.alphaxiv.org/abs/2612.ogiebo-survey-55-giant-planet-candidates"
   notes: "Preprint, not peer reviewed. The survey has more than one paper; please cite the one that lists the find."
+references:
+  - type: article
+    title: "The Ogiebo Survey IV: 26 giant planet candidates with years of one to seven days"
+    authors:
+      - family-names: Peyton
+        given-names: Jason
+        orcid: "https://orcid.org/0009-0000-3123-2144"
+    journal: alphaXiv
+    year: 2026
+    month: 12
+    url: "https://www.alphaxiv.org/abs/2612.ogiebo-survey-iv-26-giant-planet-candidates"
+  - type: article
+    title: "The Ogiebo Survey V: 33 giant planet candidates with years of two to eight days"
+    authors:
+      - family-names: Peyton
+        given-names: Jason
+        orcid: "https://orcid.org/0009-0000-3123-2144"
+    journal: alphaXiv
+    year: 2026
+    month: 12
+    url: "https://www.alphaxiv.org/abs/2612.ogiebo-survey-v-33-giant-planet-candidates"

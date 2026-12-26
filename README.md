@@ -1,21 +1,22 @@
-# The Ogiebo Survey: 81 giant planet candidates around faint TESS stars
+# The Ogiebo Survey: 114 giant planet candidates around faint TESS stars
 
-This repository goes with two papers on alphaXiv, both first posted on December 24, 2026:
+This repository goes with three papers on alphaXiv. The first two were posted on December 24, 2026, the third on December 26:
 
-- [The Ogiebo Survey: 55 giant planet candidates around faint TESS stars](https://www.alphaxiv.org/abs/2612.ogiebo-survey-55-giant-planet-candidates), on Surveys I, II and III (years of up to 2.2 days). The files match version 6.
-- [The Ogiebo Survey IV: 26 giant planet candidates with years of one to seven days](https://www.alphaxiv.org/abs/2612.ogiebo-survey-iv-26-giant-planet-candidates). The files match version 4.
+- [The Ogiebo Survey: 55 giant planet candidates around faint TESS stars](https://www.alphaxiv.org/abs/2612.ogiebo-survey-55-giant-planet-candidates), on Surveys I, II and III (years of up to 2.2 days). The files match version 7.
+- [The Ogiebo Survey IV: 26 giant planet candidates with years of one to seven days](https://www.alphaxiv.org/abs/2612.ogiebo-survey-iv-26-giant-planet-candidates). The files match version 5.
+- [The Ogiebo Survey V: 33 giant planet candidates with years of two to eight days](https://www.alphaxiv.org/abs/2612.ogiebo-survey-v-33-giant-planet-candidates). The files match version 1.
 
-**These are candidates, not confirmed planets.** No candidate has a measured mass, and no professional astronomer has reviewed the work yet. By our own estimates about 7 to 15 of the first 55 and about four of the other 26 are not planets of the star we see, and the real numbers may be higher.
+**These are candidates, not confirmed planets.** No candidate has a measured mass, and no professional astronomer has reviewed the work yet. By our own estimates about 7 to 15 of the first 55, about four of the next 26 and about four or five of the last 33 are not planets of the star we see, and the real numbers may be higher.
 
-**For 73 of the 81 we know of no earlier report.** Others reported the other eight first, and we found them on our own: Ogiebo-11, 15, 25, 45 and 51 by dhillonv10 on [SkyDex](https://skydex.org) (December 18 to 24, 2026), Ogiebo-22 and 47 by jonathanbreitg in a [LessWrong post](https://www.lesswrong.com/posts/kdybMpcFJ5iwCDJsd/how-i-discovered-an-exoplanet-and-the-science-apocalypse) (October 20, 2026), and Ogiebo-63 by Didh on the [Planet Hunters TESS forum](https://www.zooniverse.org/projects/nora-dot-eisner/planet-hunters-tess/talk/2110/4203179?comment=6862492) (December 14, 2026). The `new` and `first_reported_by` columns in `candidates.csv` show them. The 73 also have two entries on SkyDex, one for [Surveys I to III](https://skydex.org/ogiebo-survey-giant-planets) and one for [Survey IV](https://skydex.org/ogiebo-survey-iv-giant-planets).
+**For 106 of the 114 we know of no earlier report.** Others reported the other eight first, and we found them on our own: Ogiebo-11, 15, 25, 45 and 51 by dhillonv10 on [SkyDex](https://skydex.org) (December 18 to 24, 2026), Ogiebo-22 and 47 by jonathanbreitg in a [LessWrong post](https://www.lesswrong.com/posts/kdybMpcFJ5iwCDJsd/how-i-discovered-an-exoplanet-and-the-science-apocalypse) (October 20, 2026), and Ogiebo-63 by Didh on the [Planet Hunters TESS forum](https://www.zooniverse.org/projects/nora-dot-eisner/planet-hunters-tess/talk/2110/4203179?comment=6862492) (December 14, 2026). The `new` and `first_reported_by` columns in `candidates.csv` show them. The 73 of Surveys I to IV also have two entries on SkyDex, one for [Surveys I to III](https://skydex.org/ogiebo-survey-giant-planets) and one for [Survey IV](https://skydex.org/ogiebo-survey-iv-giant-planets).
 
 **Who did what.** Jason Peyton, an amateur astronomer, started the Ogiebo Survey, asked for this search and set its goals. Claude, an AI model made by Anthropic (Claude Opus 5.6), designed and ran the search, wrote the code, made the figures and wrote the texts. If you find a mistake, please write to Jason Peyton, ogiebo@gmail.com (ORCID [0009-0000-3123-2144](https://orcid.org/0009-0000-3123-2144)).
 
 ## Start here
 
 - `candidates.csv` has one row per star, with position, period, transit time, sizes, test results and planet odds.
-- `light_curves/` has the measured brightness of all 81 candidates from TESS, Gaia DR4 and ZTF, one file per star.
-- Eighteen of the 81 are weak (`third_check` says which). For those, a pair of eclipsing stars hidden in the light could also explain the dip.
+- `light_curves/` has the measured brightness of all 114 candidates from TESS, Gaia DR4 and ZTF, one file per star.
+- Twenty-four of the 114 are weak (`third_check` says which). For those, a pair of eclipsing stars hidden in the light could also explain the dip.
 
 ## Releases
 
@@ -27,6 +28,8 @@ This repository goes with two papers on alphaXiv, both first posted on December 
 | Corrections | December 24, 2026 | Wording only: signals are now called grazing where the planet never stands fully in front of the star. No number has changed. |
 | Data Release 4, complete | December 25, 2026 | The 26 light curves, the figures and the code of Survey IV. |
 | Corrections | December 25, 2026 | Ogiebo-63 was reported first by Didh, so 73 instead of 74 candidates have no earlier report. Binnenfeld et al. 2026 are now named as the authors of the list of transit candidates from Gaia DR4. Odds above 99.9% are written as 99.9. No measurement has changed. |
+| Data Release 5 | December 26, 2026 | The Ogiebo Survey V: 42 of the fields of Surveys I to III searched again for years of 2.2 to 10 days, 20.8 million light curves, 33 candidates. `candidates.csv`, `signals_set_aside.csv` and `published_signals.csv` now cover all five parts. |
+| Corrections | December 26, 2026 | Data Release 1: one infinite depth in `second_check_by_sector.csv` (TIC 308025598, sector 24) and its error are now empty. Data Release 4: sector 79 of Ogiebo-60 is now marked as not used in the size fit, because the light of the star scatters by 11% there, so `sectors_in_size_fit` is 37 instead of 38 and its light curve no longer has a `depth_scale` in that sector. In `second_check_by_sector.csv` two infinite depths and their errors are now empty. No size, period or test result has changed. |
 
 Later parts of the survey will be added here as new data releases. Published files are not changed without a note in this table.
 
@@ -38,17 +41,18 @@ Later parts of the survey will be added here as new data releases. Published fil
 | The Ogiebo Survey II | 2 | 2 | 783,327 | Ogiebo-39 and Ogiebo-40 |
 | The Ogiebo Survey III | 3 | 11 | 12,536,088 | Ogiebo-41 to Ogiebo-56 |
 | The Ogiebo Survey IV | 4 | 18 | 8,604,331 | Ogiebo-57 to Ogiebo-82 |
+| The Ogiebo Survey V | 5 | 42, all searched before | 20.8 million, searched before | Ogiebo-83 to Ogiebo-115 |
 
 The numbers go on from one part to the next. The number 10 is not used, because Nick Benoit had already reported that signal (TIC 406537067, doi:10.5281/zenodo.24406341). A confirmed planet would take the letter b, as in Ogiebo-1 b.
 
-Of the 81 candidates, 63 are solid and 18 are weak (Ogiebo-6, Ogiebo-32 to Ogiebo-38, Ogiebo-54 to Ogiebo-56 and Ogiebo-76 to Ogiebo-82). For a weak one, a pair of eclipsing stars hidden in the light could also explain the dip. The column `third_check` says which is which.
+Of the 114 candidates, 90 are solid and 24 are weak (Ogiebo-6, Ogiebo-32 to Ogiebo-38, Ogiebo-54 to Ogiebo-56, Ogiebo-76 to Ogiebo-82, and Ogiebo-110 to Ogiebo-115). For a weak one, a pair of eclipsing stars hidden in the light could also explain the dip. The column `third_check` says which is which.
 
 ## Files for the whole survey
 
-- `candidates.csv`: all 81 candidates. One row per star, with position, period, transit time, sizes, star values, mass limits, test results and planet odds. `data_release` says which part of the survey found it. `new` is "yes" where we know of no earlier report and "no" for the eight that others reported first, and the `first_reported_by`, `first_reported_on` and `first_reported_at` columns say who, when and where.
+- `candidates.csv`: all 114 candidates. One row per star, with position, period, transit time, sizes, star values, mass limits, test results and planet odds. `data_release` says which part of the survey found it. `new` is "yes" where we know of no earlier report and "no" for the eight that others reported first, and the `first_reported_by`, `first_reported_on` and `first_reported_at` columns say who, when and where.
 - `signals_set_aside.csv`: open, published and rejected signals from the appendices of the papers.
-- `published_signals.csv`: 81 signals of our search that others had published before. 72 are on the same star, and 9 came to us from a neighbor of the published star. `passed_our_tests` says whether the signal passed our tests. Those of Survey IV, except TIC 453353493 and Ogiebo-63, went through the automatic round only. The list is not complete.
-- `figures/`: the figures of the first paper. `figure1_transits_a.png` shows Ogiebo-1 to 20, `figure1_transits_b.png` 21 to 40 and `figure1_transits_c.png` 41 to 56. `figure2_ogiebo2_velocities.png` shows the velocities of Ogiebo-2. The files that start with `survey_4_` are the figures of the second paper.
+- `published_signals.csv`: 101 signals of our search that others had published before. 92 are on the same star, and 9 came to us from a neighbor of the published star. `passed_our_tests` says whether the signal passed our tests. Those of Surveys IV and V, except TIC 99435196, 147759011, 453353493, 468905918 and 470889000 and Ogiebo-63, went through the automatic round only. The list is not complete.
+- `figures/`: the figures of the first paper. `figure1_transits_a.png` shows Ogiebo-1 to 20, `figure1_transits_b.png` 21 to 40 and `figure1_transits_c.png` 41 to 56. `figure2_ogiebo2_velocities.png` shows the velocities of Ogiebo-2. The files that start with `survey_4_` and `survey_5_` are the figures of the second and third papers.
 
 ## Data Release 1
 
@@ -88,9 +92,20 @@ The Ogiebo Survey IV searched 18 northern fields for years of 0.45 to 10 days an
 - `transit_times.csv`, `single_dips.csv`, `second_check_by_sector.csv` and `third_check_results.csv`: the timing, the single dips, the second check and the third check, as in Data Release 3.
 - `desi_velocities.csv`: the velocities of Ogiebo-61 and Ogiebo-63 from DESI Data Release 1, before and after the shift of the instrument is removed.
 
+## Data Release 5
+
+The Ogiebo Survey V went back to 42 of the 43 fields of Surveys I to III and searched them for years of 2.2 to 10 days.
+
+- `candidates_83_115.csv`: the 33 candidates, the same rows as in `candidates.csv`.
+- `fields_searched.csv`: for each of the 42 fields the number of light curves, the stars checked and the signals. "Already listed" are signals on lists of known planets and candidates, "judged before" those that an earlier part of the survey had settled.
+- `signals_255.csv`: the 255 signals that passed the automatic round, with their planet odds and what became of each. The sizes in it come from that round, before the final fits.
+- `published_signals_found_again.csv`: 23 of them that others had published first.
+- `transit_times.csv`, `single_dips.csv`, `second_check_by_sector.csv` and `third_check_results.csv`: the timing, the single dips, the second check and the third check, as in Data Release 3. New in this release: our own fits leave out dips that TESS covered by less than half and dips under strong scattered light.
+- `retimed_periods_1_82.csv` and `retimed_transit_times_1_82.csv`: the periods and transit times of the 81 earlier candidates, measured again with this new rule. No period differs from the published one by more than 1.9 times its error, so `candidates.csv` keeps the published periods.
+
 ## Light curves
 
-`light_curves/` has one table for each of the 81 candidates, with all bands: `ogiebo_01_tic165157353.csv.gz` is Ogiebo-1. The tables are packed with gzip. pandas opens them as they are, with `pandas.read_csv("light_curves/ogiebo_01_tic165157353.csv.gz")`. Three files that start with `set_aside_` are stars from the appendix of the first paper: TIC 406537067 (published by Benoit), TIC 274928255 (open) and TIC 25034331 (open).
+`light_curves/` has one table for each of the 114 candidates, with all bands: `ogiebo_01_tic165157353.csv.gz` is Ogiebo-1. The tables are packed with gzip. pandas opens them as they are, with `pandas.read_csv("light_curves/ogiebo_01_tic165157353.csv.gz")`. Three files that start with `set_aside_` are stars from the appendix of the first paper: TIC 406537067 (published by Benoit), TIC 274928255 (open) and TIC 25034331 (open).
 
 | Column | Meaning |
 | --- | --- |
@@ -100,19 +115,19 @@ The Ogiebo Survey IV searched 18 northern fields for years of 0.45 to 10 days an
 | `error` | error of one measurement |
 | `exposure_s` | exposure time in seconds |
 | `tess_sector` | TESS sector, empty for the other bands |
-| `depth_scale` | multiply the depth of a TESS dip by this to get the depth on the star itself |
+| `depth_scale` | multiply the depth of a TESS dip by this to get the depth on the star itself; empty where the sector has no good measurement |
 
 ## Code
 
-`code/` holds the scripts, as run. They contain paths from the machine they ran on, so they need changes to run elsewhere. `first_search`, `ecliptic_fields` and `neighboring_fields` belong to Survey I, `survey_2` to Survey II, `survey_3` to Survey III and `survey_4` to Survey IV. The planet odds of Survey IV come from the programs in `code/survey_3/second_computer/odds/`. The other folders hold the checks, the bulk Gaia files, the LAMOST velocities and the first paper.
+`code/` holds the scripts, as run. They contain paths from the machine they ran on, so they need changes to run elsewhere. `first_search`, `ecliptic_fields` and `neighboring_fields` belong to Survey I, `survey_2` to Survey II, `survey_3` to Survey III, `survey_4` to Survey IV and `survey_5` to Survey V. The folder of each part holds the programs that were new or had changed. The planet odds of Surveys IV and V come from the programs in `code/survey_3/second_computer/odds/`. The other folders hold the checks, the bulk Gaia files, the LAMOST velocities and the first paper.
 
 ## Notes
 
 - TESS fluxes are aperture photometry from full-frame images, divided by the median of the sector. They are not detrended. Neighboring stars add light, so multiply the depth of a TESS dip by `depth_scale` to get the depth on the star itself.
 - In `candidates.csv`, depth ratios compare one band with the common transit model, so 1.0 means that the band agrees with it.
 - Ogiebo-66 is TIC 315156720. Its TESS light curves come under the number 2047384039, which the TESS catalog lists as a duplicate of that star.
-- `target_fraction_of_tess_light` for Ogiebo-41 to Ogiebo-82 is the share of the light that comes from the star within 1.5 pixels (31 arcseconds) in the TESS images, as measured in the third check.
-- Companion masses are estimates from tides on the star and from stacked Gaia RVS spectra. Negative values count as zero in the limits. The values from the spectra lie too low by half to three quarters of their error on average, and this is not corrected. Section 6 of the first paper and Section 5 of the second say what a correction would change. For Ogiebo-2 they do not include the LAMOST velocities, and for Ogiebo-61 and Ogiebo-63 not the DESI velocities. Those set tighter limits at 3 sigma: 6 to 10 Jupiter masses for Ogiebo-2 and about 20 for the other two.
+- `target_fraction_of_tess_light` for Ogiebo-41 to Ogiebo-115 is the share of the light that comes from the star within 1.5 pixels (31 arcseconds) in the TESS images, as measured in the third check.
+- Companion masses are estimates from tides on the star and from stacked Gaia RVS spectra. Negative values count as zero in the limits. The values from the spectra lie too low by half to three quarters of their error on average, and this is not corrected. Section 6 of the first paper and Section 5 of the other two say what a correction would change. For Ogiebo-2 they do not include the LAMOST velocities, and for Ogiebo-61 and Ogiebo-63 not the DESI velocities. Those set tighter limits at 3 sigma: 6 to 10 Jupiter masses for Ogiebo-2 and about 20 for the other two.
 - `planet_vs_small_star_sigma`: how much better a planet fits than a small star of the companion's size, from the companion mass and the missing second eclipse. `third_check_planet_vs_small_star_sigma` is a separate estimate from the third check's own tide and velocity measurements.
 - `planet_vs_hidden_pair_dchi2`: how much better a planet fits than a pair of eclipsing stars hidden in the light. Values below 9 mark weak candidates. This test used the smaller of two dust values, the one from the sky map and Gaia's own for the star. The one exception is Ogiebo-39, where it used the map value although Gaia's is 0.01 magnitudes smaller.
 - `planet_odds_pct` and `planet_odds_cautious_pct` rest on assumed rates of planets, brown dwarfs and pairs of stars. They do not confirm a planet, and nobody outside this project has checked the method. For Ogiebo-2, 61 and 63 they do not include the LAMOST and DESI velocities.
@@ -121,21 +136,23 @@ The Ogiebo Survey IV searched 18 northern fields for years of 0.45 to 10 days an
 - `axis_ratio_at_1_mjup` is a prediction for a planet of 1 Jupiter mass with Love number h2 = 1.5.
 - One Jupiter radius is 71,492 km.
 
-## The three surveys
+## The other surveys
 
-Jason Peyton's three sky surveys are published in the same places: papers on alphaXiv, data [here on GitHub](https://github.com/ogienet), and every find on a wall of [ogiebo.net](https://ogiebo.net).
+Jason Peyton's sky surveys are published in the same places: papers on alphaXiv, data [here on GitHub](https://github.com/ogienet), and every find on a wall of [ogiebo.net](https://ogiebo.net).
 
 | Survey | What it looks for | Data | Papers |
 | --- | --- | --- | --- |
-| Ogiebo Survey | Giant planets that circle close to faint stars | [ogiebo-survey](https://github.com/ogienet/ogiebo-survey) | [I to III](https://www.alphaxiv.org/abs/2612.ogiebo-survey-55-giant-planet-candidates), [IV](https://www.alphaxiv.org/abs/2612.ogiebo-survey-iv-26-giant-planet-candidates) |
+| Ogiebo Survey | Giant planets that circle close to faint stars | [ogiebo-survey](https://github.com/ogienet/ogiebo-survey) | [I to III](https://www.alphaxiv.org/abs/2612.ogiebo-survey-55-giant-planet-candidates), [IV](https://www.alphaxiv.org/abs/2612.ogiebo-survey-iv-26-giant-planet-candidates), [V](https://www.alphaxiv.org/abs/2612.ogiebo-survey-v-33-giant-planet-candidates) |
 | Marion Survey | Small, rocky planets, best of all with mild light | [marion-survey](https://github.com/ogienet/marion-survey) | [I](https://www.alphaxiv.org/abs/2612.marion-survey-rocky-planet-candidates), [II](https://www.alphaxiv.org/abs/2612.marion-survey-ii-orange-and-sun-like-stars-k2), [III](https://www.alphaxiv.org/abs/2612.marion-survey-iii-faint-planets-long-years-k2), [IV](https://www.alphaxiv.org/abs/2612.marion-survey-iv-planets-long-years-k2-revisited) |
 | Peyton Survey | Oddities: stars, galaxies, radio light and spacecraft pictures that fit no pattern | [peyton-survey](https://github.com/ogienet/peyton-survey) | [I](https://www.alphaxiv.org/abs/2612.peyton-survey-unseen-lens-dusty-star-oddities), [II](https://www.alphaxiv.org/abs/2612.peyton-survey-2-euclid-ring-galaxies), [III](https://www.alphaxiv.org/abs/2612.peyton-survey-3-ugc-3911-lobes-silk-nebula), [IV](https://www.alphaxiv.org/abs/2612.peyton-survey-4-euclid-bent-galaxies) |
+| Maxwell Survey | Small, rocky planets. It goes on where the Marion Survey ends | [maxwell-survey](https://github.com/ogienet/maxwell-survey) | [I](https://www.alphaxiv.org/abs/2612.maxwell-survey-i-small-planets-kepler-orange-dwarfs) |
+| Clofine Survey | Things close to home, such as lost asteroids and comets near the Sun | in preparation | in preparation |
 
 **To cite a find,** give its number and the paper that lists it. `CITATION.cff` has the details, and GitHub shows them under "Cite this repository".
 
 ## Sources
 
-TESS (MAST: TGLC light curves and TESScut), Gaia DR4 (ESA archive), ZTF DR23, LAMOST (VizieR), DESI DR1 (Astro Data Lab and data.desi.lbl.gov), ExoFOP, NASA Exoplanet Archive, AAVSO VSX, SIMBAD.
+TESS (MAST: TGLC light curves and TESScut), Gaia DR4 (ESA archive), ZTF DR23, LAMOST (VizieR), DESI DR1 (Astro Data Lab and data.desi.lbl.gov), ExoFOP, NASA Exoplanet Archive, AAVSO VSX, VizieR.
 
 ## License
 
