@@ -1,0 +1,7 @@
+name,tic,verdict,tess_depth_pct,tess_depth_err,planet_radius_rjup,planet_vs_hidden_pair_dchi2,planet_vs_small_star_sigma,planet_vs_two_similar_stars_dchi2,single_dips_measured,single_dips_below_2_sigma,expected_below_2_sigma,star_share_of_tess_light_1px,star_share_of_tess_light_1p5px
+Ogiebo-116,207012440,solid,1.331,0.026,1.43,23.7,5.3,224.1,55,0,0.0,0.79,0.7
+Ogiebo-117,386744543,solid,0.757,0.031,1.37,26.4,4.8,1126.6,22,0,0.1,0.96,0.92
+Ogiebo-118,251788533,solid,0.655,0.028,1.64,29.6,8.0,175.3,31,2,1.8,0.73,0.62
+Ogiebo-119,418184051,solid,0.691,0.018,1.53,11.7,4.8,217.2,60,2,1.5,0.81,0.73
+Ogiebo-120,331651037,solid,0.889,0.027,1.7,71.2,5.4,268.4,29,1,0.5,0.87,0.84
+Ogiebo-121,469529048,weak,0.733,0.018,1.62,6.2,6.3,210.9,59,1,0.9,0.55,0.41

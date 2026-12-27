@@ -1,0 +1,6 @@
+vet2.py, December 26, 2026 (all search folders): one star without a Gaia DR4 match turned the whole column of DR4 star numbers into decimals, which cut off their last digits. After the call that reads the star data, vet2.py now does this:
+
+            if d.dr4.isna().any():   # one star without a DR4 match turns the whole column into rounded decimals: ask again without it
+                bad=d[d.dr4.isna()].copy(); ok=[i for i in ids if i not in set(bad.gaia.astype('int64'))]; bad['dr4']=0; d=pd.concat([gaia(ok),bad],ignore_index=True) if ok else bad; d['dr4']=d.dr4.astype('int64')
+
+fixC.py repeated the tests of the fields that this had touched, and regaia.py (first computer) those of the second look of Survey IV and of one field of Survey V.

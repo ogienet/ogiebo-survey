@@ -1,0 +1,164 @@
+tic,field,ra_deg,dec_deg,tess_mag,period_d,first_depth_pct,first_radius_rjup,planet_odds_pct,planet_odds_cautious_pct,result,note
+3374834,sector 19 camera 1,82.77417,33.43889,14.87,6.18831,0.846,1.36,7.2,1.1,open,planet odds below the bar
+6996821,,126.38284,13.59572,14.53,0.57522,0.811,1.70,0.0,0.0,open,planet odds below the bar
+8897866,sector 19 camera 2,67.04731,55.6546,13.75,4.65784,0.399,1.90,0.1,0.0,open,planet odds below the bar
+13270660,sector 18 camera 2,36.44984,62.31251,14.63,2.35077,0.933,1.87,0.7,0.1,open,planet odds below the bar
+16525823,sector 14 camera 1,307.70434,36.87829,13.96,1.53988,0.942,1.53,2.9,1.9,open,planet odds below the bar
+25792383,sector 17 camera 1,11.01641,27.71255,14.95,4.660418,1.567,1.57,5.4,3.3,open,planet odds below the bar
+27074773,sector 15 camera 2,294.09494,51.70998,14.46,5.85014,0.937,1.72,0.0,0.0,open,planet odds below the bar
+28253378,sector 19 camera 1,67.37193,47.60561,14.89,2.93274,0.462,1.71,0.3,0.1,open,planet odds below the bar
+47625332,sector 22 camera 4,278.88806,53.08683,13.77,8.28051,0.875,1.71,0.1,1.0,open,planet odds below the bar
+49417327,sector 46 camera 3,173.53076,-2.89609,14.75,6.180912,2.517,1.43,58.0,31.4,open,planet odds below the bar
+51904688,sector 25 camera 4,47.46417,85.41072,14.96,5.28423,1.458,1.52,54.1,37.9,open,planet odds below the bar
+54209659,sector 25 camera 4,19.02991,62.53206,14.01,2.42501,0.298,1.52,58.3,22.3,open,planet odds below the bar
+54266011,sector 25 camera 4,19.30204,65.28874,15.08,0.9073,0.213,1.92,0.4,0.0,open,planet odds below the bar
+63167978,sector 46 camera 1,118.20585,23.00454,13.97,5.239357,0.672,1.77,28.0,4.4,open,planet odds below the bar
+68059556,sector 23 camera 2,220.36593,37.84772,14.93,7.198189,1.3,1.03,70.7,47.7,open,planet odds below the bar
+82202335,sector 21 camera 1,147.86312,26.98445,13.56,5.115771,1.417,0.95,56.2,26.2,published,the star is on the list of Knowles 2026
+84989781,sector 19 camera 2,65.14894,60.54219,15.14,0.78896,0.47,1.91,0.1,0.0,open,planet odds below the bar
+87304702,sector 19 camera 2,78.95688,56.70216,14.29,7.04455,0.344,0.72,77.2,41.2,open,planet odds below the bar
+91482074,,44.81566,20.91177,15.34,1.441773,1.51,1.17,85.3,39.3,open,planet odds below the bar
+95836682,sector 22 camera 1,161.78297,22.9222,13.79,4.742208,0.935,1.04,46.1,36.7,published,the star is on the list of Knowles 2026
+100626655,sector 16 camera 1,337.47929,30.86466,14.4,1.88674,1.285,1.12,8.5,2.5,open,planet odds below the bar
+116392903,sector 19 camera 1,85.23359,34.58692,13.82,5.17526,0.536,1.27,81.7,53.8,open,planet odds below the bar
+120365406,sector 14 camera 2,284.9153,38.47974,13.76,3.71477,0.388,1.21,68.2,33.0,open,planet odds below the bar
+121528789,sector 19 camera 1,74.99036,36.24428,14.54,2.35809,0.655,1.76,98.6,48.2,open,planet odds below the bar
+127505862,sector 19 camera 1,80.93954,35.32712,13.54,1.77876,0.296,0.94,99.8,98.8,rejected,the light is lost 8.5 arcsec from the star
+130159312,sector 46 camera 1,117.20908,26.46059,13.98,2.723005,0.477,0.80,4.1,0.7,open,planet odds below the bar
+138421515,sector 20 camera 3,92.26741,83.88553,13.87,3.407437,0.969,1.14,85.9,62.0,open,planet odds below the bar
+139418313,sector 21 camera 1,154.29554,33.24732,13.56,4.851542,0.657,1.41,42.9,11.4,open,planet odds below the bar
+143007639,sector 15 camera 4,182.31887,67.45242,15.09,3.75006,1.986,1.55,0.9,0.1,open,planet odds below the bar
+149987280,sector 20 camera 1,99.4243,49.035,13.91,5.210564,0.818,0.96,67.8,46.8,published,the star is on the list of Knowles 2026
+155942790,sector 24 camera 1,226.96096,44.26149,14.38,6.308584,0.805,1.32,21.4,4.3,open,planet odds below the bar
+156806159,,140.24084,40.03652,15.24,0.735343,0.859,1.17,0.0,0.0,open,planet odds below the bar
+157693300,sector 26 camera 2,279.69793,38.99083,14.18,4.434492,0.531,2.06,0.0,0.0,open,planet odds below the bar
+159312915,sector 14 camera 3,230.34244,82.41138,14.24,4.43534,1.42,1.73,0.2,0.1,open,planet odds below the bar
+159342344,sector 15 camera 3,234.45511,80.45667,14.22,1.55696,0.584,1.17,0.0,0.1,open,planet odds below the bar
+159346961,sector 21 camera 3,236.32047,81.25312,15.38,9.116289,1.633,1.12,70.7,47.5,open,planet odds below the bar
+173998008,sector 17 camera 2,350.92814,43.2386,13.99,1.9624,0.266,1.66,0.0,0.0,open,planet odds below the bar
+178078731,sector 18 camera 1,49.51746,38.78979,13.51,4.81837,0.936,1.22,74.4,51.8,open,planet odds below the bar
+191511790,sector 17 camera 2,11.4184,47.75694,14.7,6.2824,0.696,2.07,2.4,2.0,open,planet odds below the bar
+193246897,sector 15 camera 2,305.34607,44.86812,13.76,0.82529,0.384,1.05,0.1,0.0,open,planet odds below the bar
+193867112,sector 25 camera 2,269.38513,46.78296,14.22,7.295565,1.013,1.07,68.8,42.4,open,planet odds below the bar
+194602762,sector 18 camera 1,50.54505,37.51565,13.73,3.402504,0.711,1.43,2.0,3.1,open,planet odds below the bar
+196474639,sector 17 camera 2,15.58858,46.03289,15.32,2.16623,0.866,1.15,22.5,7.6,open,planet odds below the bar
+198204688,sector 14 camera 3,246.87496,64.0293,14.26,6.05632,2.11,1.62,92.6,44.8,open,planet odds below the bar
+198392766,sector 17 camera 4,258.51756,54.56281,14.15,7.60958,0.948,0.93,3.9,3.9,open,planet odds below the bar
+198417417,sector 20 camera 4,260.12804,55.29436,15.29,8.48878,3.551,1.63,96.0,88.4,published,"Lastovka et al. 2026, as a false positive"
+199601080,sector 16 camera 1,335.22534,46.46771,13.68,4.56692,0.203,0.53,69.4,17.5,open,planet odds below the bar
+201739626,sector 17 camera 2,2.11153,50.47328,13.61,1.91611,2.48,1.50,0.0,0.0,open,planet odds below the bar
+202385191,sector 16 camera 4,210.54669,60.89144,14.63,1.99871,1.694,1.12,83.1,53.8,open,planet odds below the bar
+219432362,sector 15 camera 4,204.05891,75.79987,14.88,4.34897,3.383,1.54,0.3,0.1,open,planet odds below the bar
+224290890,sector 22 camera 2,183.33381,54.92181,13.93,5.028104,0.962,0.99,60.5,43.6,published,the star is on the list of Knowles 2026
+229778986,sector 14 camera 3,283.17809,68.07952,14.38,7.77584,0.278,1.83,4.3,1.4,open,planet odds below the bar
+233011604,sector 18 camera 4,248.47762,72.92735,14.76,0.7127,0.352,1.39,0.0,0.0,open,planet odds below the bar
+235676259,sector 14 camera 3,282.93861,74.85515,15.33,5.4601,2.41,1.50,15.5,5.6,open,planet odds below the bar
+235684964,sector 14 camera 3,288.2951,76.12282,13.09,1.82279,0.347,0.84,99.9,99.6,published,TESS Object of Interest TOI-5666.01
+236885620,sector 17 camera 3,303.37946,63.23535,14.6,4.99976,0.393,1.91,0.0,0.0,open,planet odds below the bar
+236982688,sector 21 camera 4,305.20845,64.32104,14.1,6.17149,1.039,1.28,88.5,72.1,open,planet odds below the bar
+237040645,sector 15 camera 2,306.39585,60.08841,14.1,4.59526,1.73,1.48,55.2,29.2,open,planet odds below the bar
+239818224,sector 19 camera 1,87.24974,32.73701,14.59,1.11109,0.328,1.92,0.0,0.0,open,planet odds below the bar
+241244356,sector 20 camera 2,94.71111,53.60047,13.85,2.484962,0.942,0.97,43.5,32.7,open,planet odds below the bar
+245499878,sector 18 camera 2,39.10806,56.70575,14.72,0.68357,0.366,2.10,0.0,0.0,open,planet odds below the bar
+252905401,,104.22786,48.49745,14.09,2.198061,0.421,1.75,72.8,33.7,open,planet odds below the bar
+252961101,sector 20 camera 2,107.70144,53.84025,14.4,6.596192,1.127,1.40,59.0,7.4,open,planet odds below the bar
+256562873,sector 14 camera 2,300.03286,62.98857,13.81,5.51015,0.453,1.32,58.3,23.9,open,planet odds below the bar
+258918831,sector 14 camera 3,288.63842,69.44307,11.81,5.98559,1.748,1.63,69.7,82.4,open,planet odds below the bar
+259621263,sector 19 camera 1,62.56399,42.82073,13.31,1.66233,0.255,1.67,0.1,0.1,open,planet odds below the bar
+259769647,sector 16 camera 2,318.18057,50.89253,14.05,8.06843,0.776,1.45,82.9,67.1,open,planet odds below the bar
+261999751,sector 19 camera 1,77.54331,43.5773,13.68,2.71006,0.43,1.29,40.0,14.7,open,planet odds below the bar
+269520278,sector 17 camera 3,350.59508,62.12458,13.59,7.92467,3.443,1.54,4.7,1.2,open,planet odds below the bar
+270239150,sector 17 camera 3,351.51064,64.51414,14.17,4.22342,0.436,1.53,32.5,12.4,open,planet odds below the bar
+271155070,sector 24 camera 4,353.99109,61.60781,15.37,0.74638,0.284,1.81,0.0,0.0,open,planet odds below the bar
+272144735,sector 17 camera 3,355.67664,62.95679,14.75,2.09989,0.378,1.95,0.0,0.0,open,planet odds below the bar
+272277032,sector 15 camera 2,296.19157,46.35841,14.12,6.28706,0.627,1.82,0.1,0.0,open,planet odds below the bar
+272824306,sector 17 camera 3,356.73894,61.54073,14.98,1.46609,0.25,1.86,0.0,0.0,open,planet odds below the bar
+274984401,sector 25 camera 4,9.44165,74.23414,14.56,3.72321,0.832,1.43,78.8,47.2,open,planet odds below the bar
+275748575,sector 14 camera 2,305.16909,46.18185,13.82,0.707833,0.321,1.61,0.1,0.0,open,planet odds below the bar
+284538824,sector 18 camera 2,10.02276,65.41598,15.01,2.56765,0.604,1.44,0.0,0.0,open,planet odds below the bar
+287132534,sector 20 camera 4,294.96261,58.64863,14.79,7.69193,0.483,1.63,49.3,18.8,open,planet odds below the bar
+288381497,sector 15 camera 3,265.70597,79.70789,14.72,0.72958,0.57,1.39,1.0,0.2,open,planet odds below the bar
+298831358,sector 15 camera 2,287.94266,53.6074,14.6,3.80877,1.562,1.21,81.7,56.4,open,planet odds below the bar
+302151594,sector 18 camera 2,41.07801,53.56444,15.2,1.47887,0.466,2.15,0.0,0.0,open,planet odds below the bar
+303756069,sector 15 camera 2,309.02252,52.6431,14.51,1.42656,0.203,1.66,0.0,0.0,open,planet odds below the bar
+310980421,sector 22 camera 3,190.5454,62.23221,14.48,4.797285,1.429,1.18,58.5,30.5,open,planet odds below the bar
+312484874,sector 19 camera 1,88.89012,34.09553,14.52,1.74919,1.285,1.78,0.1,0.1,open,planet odds below the bar
+312850928,sector 20 camera 2,125.94382,74.86152,14.13,4.345224,0.945,0.79,68.6,55.9,published,the star is on the list of Knowles 2026
+316243777,sector 18 camera 2,51.81182,57.71853,14.37,3.8754,1.454,1.12,73.1,56.6,open,planet odds below the bar
+316321423,sector 18 camera 2,52.16063,56.59823,14.68,6.50772,0.911,1.80,0.0,0.0,open,planet odds below the bar
+319428649,sector 46 camera 4,194.23489,-11.53559,14.25,3.693559,2.152,1.07,72.8,45.7,open,planet odds below the bar
+322220251,sector 19 camera 2,86.8069,57.5414,13.39,9.76564,0.418,1.55,23.3,5.2,open,planet odds below the bar
+323054971,sector 19 camera 3,319.12379,77.89382,14.5,2.80702,0.479,1.14,59.4,36.6,open,planet odds below the bar
+325293603,sector 16 camera 1,330.72399,53.21642,14.29,4.58599,1.595,1.11,70.4,45.5,published,the star is on the list of Knowles 2026
+328174778,sector 16 camera 2,331.61959,57.37035,13.61,8.51502,0.307,1.89,6.6,3.2,open,planet odds below the bar
+328719576,sector 19 camera 2,85.76411,69.33276,13.79,4.78274,0.532,1.03,47.2,39.3,published,the star is on the list of Knowles 2026
+328815057,sector 19 camera 3,137.62929,87.34356,13.89,4.13121,1.348,1.27,92.5,79.8,published,Knowles 2026
+329330783,sector 16 camera 1,314.57475,44.61599,13.74,4.8422,0.346,1.73,4.9,1.2,open,planet odds below the bar
+329629794,sector 16 camera 1,314.62323,46.55054,14.12,2.13548,0.289,2.23,0.0,0.0,open,planet odds below the bar
+334753721,sector 20 camera 4,246.58025,63.54724,14.31,4.44788,2.362,1.73,0.0,0.0,open,planet odds below the bar
+337417698,sector 42 camera 4,40.57073,21.78749,13.95,2.926665,0.625,1.17,94.6,82.2,open,two nearly equal stars 0.3 arcsec apart
+339268314,sector 19 camera 2,85.10259,62.3379,15.06,1.33038,0.548,1.24,12.5,13.8,open,planet odds below the bar
+342867365,sector 16 camera 2,328.45258,59.36851,15.34,3.77774,0.311,2.23,0.0,0.0,open,planet odds below the bar
+343877455,sector 16 camera 1,341.79934,57.98284,15.29,0.4924,0.344,1.79,0.0,0.0,open,planet odds below the bar
+351686224,sector 18 camera 3,13.08526,67.29021,14.88,4.46819,0.935,1.43,59.1,27.1,open,planet odds below the bar
+351771080,sector 18 camera 3,13.40997,69.67273,15.23,2.116475,0.289,2.16,0.0,0.0,open,planet odds below the bar
+352146955,sector 17 camera 2,0.53079,36.70455,13.67,1.44657,1.704,1.10,88.7,46.8,open,planet odds below the bar
+354839755,sector 18 camera 2,39.04176,66.44842,15.03,1.51943,0.456,1.60,0.0,0.0,open,planet odds below the bar
+357721733,sector 26 camera 2,277.14438,47.65842,14.42,6.912633,1.142,2.14,0.0,0.0,open,planet odds below the bar
+366967848,sector 19 camera 1,77.44819,33.8452,13.68,3.13453,0.439,1.49,34.7,9.4,open,planet odds below the bar
+368109713,sector 18 camera 3,357.44955,69.80257,14.8,5.45769,0.487,2.01,0.2,0.4,open,planet odds below the bar
+368800506,sector 18 camera 2,16.89052,66.24587,13.63,2.52689,0.333,1.18,69.4,34.9,open,planet odds below the bar
+372054883,sector 18 camera 3,330.25953,66.53375,14.25,4.39943,1.081,1.35,43.5,22.9,open,planet odds below the bar
+375546234,sector 16 camera 2,316.19877,59.13022,14.54,6.79244,0.994,1.75,2.8,0.7,open,planet odds below the bar
+376040851,sector 18 camera 3,337.04412,69.31434,15.35,4.33865,0.392,2.01,0.0,0.0,open,planet odds below the bar
+376917813,sector 23 camera 1,205.29107,2.10546,14.59,5.380777,1.839,1.22,95.4,86.5,rejected,the light is lost 6.5 arcsec from the star
+385115159,,20.44266,12.40378,14.1,1.665778,1.015,0.81,26.1,6.9,open,planet odds below the bar
+387287242,sector 24 camera 3,309.64928,67.01242,15.15,6.860779,2.455,1.95,7.9,3.9,open,planet odds below the bar
+388636249,sector 18 camera 3,1.91466,80.18218,14.13,5.28772,0.949,1.53,0.0,0.0,open,planet odds below the bar
+388651529,sector 17 camera 3,340.20327,54.67186,14.33,3.08415,0.489,1.36,12.2,13.8,open,planet odds below the bar
+388962402,sector 17 camera 3,340.62946,54.84267,14.55,1.33259,0.28,1.63,0.0,0.0,open,planet odds below the bar
+390659851,sector 18 camera 2,43.82008,62.00832,15.21,1.6942,0.728,1.77,0.0,0.0,open,planet odds below the bar
+395238639,sector 16 camera 1,335.22762,54.1144,13.68,3.51903,0.323,1.79,0.3,0.1,open,planet odds below the bar
+397069792,sector 19 camera 3,53.79391,78.21859,13.78,4.83123,0.913,0.78,85.2,69.0,published,the star is on the list of Knowles 2026
+399444027,sector 24 camera 4,26.70836,63.60027,14.98,2.07151,0.403,1.52,94.1,78.0,rejected,the light is lost 33 arcsec from the star
+403851807,sector 17 camera 3,322.93406,60.68527,14.89,1.5845,0.67,2.18,0.0,0.0,open,planet odds below the bar
+404469072,sector 23 camera 1,201.17122,9.96346,13.42,2.945184,1.283,1.20,73.3,51.9,open,planet odds below the bar
+406297460,sector 14 camera 1,308.13175,29.76835,14.34,1.59406,0.223,2.15,0.0,0.0,open,planet odds below the bar
+407688356,sector 16 camera 1,326.61886,38.18997,14.55,1.36129,0.256,1.64,0.0,0.0,open,planet odds below the bar
+407697017,sector 15 camera 1,328.28546,40.66515,14.84,5.49595,0.49,1.48,7.8,2.6,open,planet odds below the bar
+408429759,sector 19 camera 1,69.15664,31.18106,13.62,1.11937,0.292,1.27,1.7,0.3,open,planet odds below the bar
+410327988,sector 19 camera 1,70.13257,42.56463,14.19,1.65097,0.242,1.50,0.6,0.1,open,planet odds below the bar
+412113689,sector 16 camera 2,329.34884,64.34052,13.33,1.855712,0.539,,0.0,0.0,open,planet odds below the bar
+417663274,sector 19 camera 3,348.15733,75.1389,14.58,1.54461,0.491,1.26,99.3,96.2,rejected,two of every three expected dips are missing
+418184051,sector 18 camera 3,25.58731,74.48213,13.78,3.56125,0.641,1.45,99.9,99.1,Ogiebo-119,
+420114217,sector 22 camera 4,290.57609,73.69231,14.16,2.81856,1.041,1.39,37.4,9.9,open,planet odds below the bar
+420747173,sector 19 camera 3,64.27804,81.09811,14.11,4.47957,0.205,2.14,0.0,0.0,open,planet odds below the bar
+422111044,sector 17 camera 3,335.67303,56.60486,14.42,3.10376,0.23,1.99,0.0,0.0,open,planet odds below the bar
+422742188,sector 19 camera 2,64.45838,56.90309,14.45,6.94217,2.391,1.67,24.0,9.4,open,planet odds below the bar
+427582498,sector 22 camera 1,165.90149,14.55967,14.88,5.780363,1.947,1.30,55.8,22.8,published,the star is on the list of Knowles 2026
+430666407,sector 16 camera 1,330.26277,31.83639,14.51,2.47283,0.289,1.68,0.0,0.0,open,planet odds below the bar
+433877514,sector 24 camera 4,341.5147,60.06671,14.76,1.49044,0.221,1.21,99.6,95.0,rejected,the light is lost 24 arcsec from the star
+435744573,sector 19 camera 3,19.0934,78.34453,13.63,6.11592,0.447,1.77,1.7,0.4,open,planet odds below the bar
+440213449,sector 19 camera 1,87.71285,46.11988,13.32,7.62767,0.445,1.06,42.7,19.5,open,planet odds below the bar
+440768655,sector 46 camera 1,108.61219,17.29428,14.05,4.108622,0.718,1.38,92.3,66.3,open,planet odds below the bar
+441809482,sector 15 camera 3,266.66629,74.536,14.14,5.9449,0.671,1.17,77.1,50.0,published,the star is on the list of Knowles 2026
+444008881,sector 46 camera 2,132.1481,8.67007,13.78,4.109885,1.0,1.42,26.4,8.1,published,the star is on the list of Knowles 2026
+444175982,sector 17 camera 3,342.47321,56.95895,13.76,3.80925,0.513,1.79,2.8,0.8,open,planet odds below the bar
+445073245,sector 23 camera 2,198.28065,27.72914,14.39,3.168729,0.64,1.39,74.4,39.9,open,planet odds below the bar
+446171342,sector 14 camera 4,206.1843,77.47953,14.59,5.80984,1.442,1.10,63.9,42.7,open,planet odds below the bar
+461375806,sector 25 camera 4,2.86579,70.84271,15.13,0.9016,0.342,2.11,0.0,0.0,open,planet odds below the bar
+461576834,sector 20 camera 3,359.86442,84.46281,13.81,4.076823,1.01,1.05,82.5,58.1,open,planet odds below the bar
+468545414,sector 19 camera 3,15.267,76.92332,15.07,3.01781,2.9,1.41,10.1,2.1,open,planet odds below the bar
+469529048,sector 16 camera 2,324.20784,58.81822,13.53,2.6642,0.397,1.54,99.7,99.3,Ogiebo-121,
+500281060,,173.43682,36.9506,15.06,2.152595,1.463,0.94,30.9,27.4,open,planet odds below the bar
+506527203,sector 17 camera 1,18.88678,32.50111,14.03,6.696042,1.432,1.78,0.0,0.1,open,planet odds below the bar
+645561575,sector 18 camera 2,50.12394,54.99461,14.46,3.69187,0.464,1.47,85.9,46.5,open,planet odds below the bar
+663587174,sector 19 camera 1,78.07839,43.0128,13.5,7.37201,0.629,2.01,0.0,0.0,open,planet odds below the bar
+664252367,sector 19 camera 1,73.2152,43.61104,13.79,4.88472,1.19,1.89,2.2,0.7,open,planet odds below the bar
+701366712,sector 19 camera 1,84.22016,43.65137,14.74,1.72523,0.658,1.86,0.0,0.0,open,planet odds below the bar
+840770678,,154.99771,46.12026,14.11,1.786609,2.238,1.15,31.2,39.8,open,planet odds below the bar
+1001009896,sector 23 camera 2,210.2697,44.74509,14.18,2.671416,1.627,1.15,44.1,33.0,open,planet odds below the bar
+1400897859,sector 15 camera 3,263.45392,62.06178,14.76,2.82752,0.415,0.99,60.3,42.4,open,planet odds below the bar
+1718010948,sector 18 camera 4,286.18687,64.15237,15.16,2.40769,0.39,1.47,97.7,87.4,published,"TESS Object of Interest TOI-4057.01, on a brighter star 2.8 arcsec away"
+1947531011,sector 14 camera 1,308.53647,24.09985,15.34,2.36947,1.393,2.17,0.2,0.0,open,planet odds below the bar
+2014633447,sector 17 camera 3,338.99863,53.67617,13.63,0.81852,0.223,1.00,1.4,0.3,open,planet odds below the bar

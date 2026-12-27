@@ -45,7 +45,20 @@ tic,period_d,status,reason
 158560037,7.40447,Rejected,"Grazing, with a best-fit radius of 2.7 Jupiter radii, uncertain by 22%. Two similar stars fit slightly better than one."
 191549686,2.69501,Open,"Its size is uncertain by 18%, just above our limit."
 416457649,3.04249,Open,Two similar stars fit slightly better than one. Its Gaia spectra are very noisy.
-95954910,2.25432,Open,"Gaia DR4 sees a second star 0.35 arcseconds away and 3.5 magnitudes fainter, and it gives no RUWE for the main star. In DR3 the RUWE was 1.92, above our limit of 1.6. The margin against a hidden pair is 5.0."
 99435196,6.33911,Published,Posted by Kim on Zenodo first. Passes every test here.
 468905918,2.25926,Published,The TESS Ten Thousand list of Kostov et al. (2025) calls it an eclipsing binary. Passes every test here.
 470889000,2.23452,Published,On the list of transit candidates from Gaia DR4. Passes every test here.
+127505862,1.77876,Rejected,The light is lost 8.5 arcseconds from the star.
+376917813,5.38081,Rejected,"The light is lost 6.5 arcseconds from the star, where Gaia sees no other star that could cause the dip."
+399444027,2.07151,Rejected,The light is lost 33 arcseconds from the star.
+433877514,1.49044,Rejected,The light is lost 24 arcseconds from the star.
+417663274,1.54462,Rejected,"Two of every three expected dips are missing, and the depth differs from sector to sector."
+337417698,2.92667,Open,"Two stars of nearly equal brightness lie 0.3 arcseconds apart, with the same motion. We cannot tell which one dims."
+198417417,8.48878,Published,Lastovka et al. 2026 list it as a false positive.
+235684964,5.46839,Published,TOI-5666.01.
+1718010948,2.40769,Published,"TOI-4057.01, on a brighter star 2.8 arcseconds away."
+328815057,4.13121,Published,Knowles 2026. It passed our full tests too.
+245793449,3.41420,Published,"Roth et al. 2026, with a period of 3.4261 days."
+719283047,2.30012,Published,"Roth et al. 2026, under a star 2.1 arcseconds away."
+95954910,2.25432,Open,"A second star lies 0.35 arcseconds away, 3.5 magnitudes fainter. It was open in the third paper too."
+171196458,3.02460,Rejected,"Its Gaia spectra swing by 27 ± 5 km/s with the period of the dips. No planet does that. The tides show no heavy companion (1 ± 14 Jupiter masses), so the cause of the swing is unclear."

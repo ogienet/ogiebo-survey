@@ -11,7 +11,7 @@ authors:
 repository-code: "https://github.com/ogienet/ogiebo-survey"
 url: "https://ogiebo.net"
 license: CC-BY-4.0
-date-released: 2026-12-26
+date-released: 2026-12-27
 keywords:
   - exoplanets
   - transits
@@ -51,3 +51,13 @@ references:
     year: 2026
     month: 12
     url: "https://www.alphaxiv.org/abs/2612.ogiebo-survey-v-33-giant-planet-candidates"
+  - type: article
+    title: "The Ogiebo Survey VI: six more giant planet candidates from a second look at the northern sky"
+    authors:
+      - family-names: Peyton
+        given-names: Jason
+        orcid: "https://orcid.org/0009-0000-3123-2144"
+    journal: alphaXiv
+    year: 2026
+    month: 12
+    url: "https://www.alphaxiv.org/abs/2612.ogiebo-survey-vi-six-giant-planet-candidates"

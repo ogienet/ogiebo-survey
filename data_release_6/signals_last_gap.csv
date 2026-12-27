@@ -1,0 +1,81 @@
+tic,field,ra_deg,dec_deg,tess_mag,period_d,first_depth_pct,first_radius_rjup,dip_on_star_sigma,passed_every_test,planet_odds_pct,planet_odds_cautious_pct,result,note
+2097496,sector 44 camera 2,79.18510,30.78857,13.77,4.216232,0.208,0.88,1.9,all but the proof of place,0.7,0.1,open,planet odds below the bar
+3374834,sector 44 camera 2,82.77417,33.43889,14.87,6.188283,0.774,0.89,1.4,all but the proof of place,7.2,1.1,open,planet odds below the bar
+3458050,sector 44 camera 2,82.80576,35.78710,14.66,3.913856,0.967,0.97,0.6,all but the proof of place,0.0,0.0,open,planet odds below the bar
+6082653,sector 44 camera 2,79.62145,21.56236,14.10,2.508584,0.797,0.79,7.9,yes,54.9,52.1,published,Knowles 2026
+6244839,sector 44 camera 2,80.13810,18.29152,15.17,3.336105,1.031,1.06,1.2,all but the proof of place,0.0,0.0,open,planet odds below the bar
+19465783,sector 44 camera 2,82.45137,18.63293,14.66,6.343709,1.75,1.89,7.1,yes,9.2,5.1,open,planet odds below the bar
+26238512,sector 44 camera 3,106.67728,12.78517,13.81,1.242827,0.346,1.31,6.8,yes,0.0,0.0,open,planet odds below the bar
+26242093,sector 44 camera 3,106.78177,15.51432,14.15,2.192241,0.305,1.09,4.8,all but the proof of place,0.1,0.1,open,planet odds below the bar
+26521967,sector 44 camera 3,107.81805,16.33702,14.29,3.507066,0.997,1.14,3.8,all but the proof of place,90.6,62.7,open,planet odds below the bar
+27325312,sector 44 camera 2,77.51029,21.70136,14.53,2.874205,0.433,1.90,10.8,yes,0.1,0.2,open,planet odds below the bar
+27464096,sector 44 camera 2,78.38847,23.09711,14.79,2.590884,0.358,1.18,3.7,all but the proof of place,66.8,25.4,open,planet odds below the bar
+45445202,sector 44 camera 3,92.48664,20.85696,14.23,1.919399,0.748,1.66,5.5,yes,0.1,0.0,open,planet odds below the bar
+46781610,sector 44 camera 3,96.96418,19.07370,14.94,4.946154,1.122,1.13,1.5,all but the proof of place,21.8,9.7,open,planet odds below the bar
+54494693,sector 44 camera 3,98.10092,20.97841,14.11,1.403590,0.234,0.79,3.9,all but the proof of place,0.0,0.0,open,planet odds below the bar
+55123988,sector 44 camera 3,99.49899,21.39755,14.62,1.739768,2.274,1.36,5.3,yes,70.7,39.1,open,planet odds below the bar
+57580636,sector 44 camera 3,102.96482,19.18888,13.98,2.254863,0.54,1.96,1.7,all but the proof of place,0.0,0.0,open,planet odds below the bar
+58998843,sector 44 camera 3,104.98719,18.77096,14.85,7.852373,1.288,1.88,12.6,yes,17.5,5.8,open,planet odds below the bar
+59117438,sector 44 camera 3,105.17314,18.68612,14.16,1.344525,0.552,1.06,5.1,yes,1.4,0.3,open,planet odds below the bar
+61031956,sector 44 camera 3,112.87825,18.96574,15.21,3.315509,1.565,1.49,1.4,all but the proof of place,0.0,0.0,open,planet odds below the bar
+61227766,sector 44 camera 2,68.25879,20.01411,15.23,3.303828,2.507,1.29,5.4,yes,55.2,30.7,open,planet odds below the bar
+70546447,sector 44 camera 3,114.96023,19.27447,15.03,2.863714,2.227,1.81,8.0,yes,5.1,2.2,open,"in Data Release 5 too, planet odds below the bar"
+70551666,sector 44 camera 3,115.30522,22.94968,15.25,3.013219,2.774,1.01,9.9,yes,58.3,31.1,open,"in Data Release 5 too, planet odds below the bar"
+73962442,sector 44 camera 2,82.88496,27.99638,14.21,4.556528,0.552,1.40,0.3,all but the proof of place,0.4,0.0,open,planet odds below the bar
+78516072,sector 44 camera 2,89.09394,25.35821,13.79,5.433648,1.654,1.32,4.2,all but the proof of place,52.5,26.4,open,planet odds below the bar
+79045759,sector 44 camera 3,89.71815,24.78464,13.64,4.580254,0.584,1.96,3.0,all but the proof of place,0.4,0.1,open,planet odds below the bar
+79619451,sector 44 camera 3,90.47338,28.38784,14.39,1.852698,0.39,1.97,5.4,yes,45.8,3.4,open,planet odds below the bar
+79966136,sector 44 camera 3,90.91893,28.74099,14.30,3.719671,0.823,1.93,10.3,yes,36.5,13.0,open,planet odds below the bar
+87147890,sector 44 camera 3,99.07192,24.32718,14.21,3.353637,1.254,1.26,9.9,yes,60.1,47.3,published,Knowles 2026
+87949234,sector 44 camera 3,107.53069,28.76033,14.64,5.389021,1.068,1.67,8.2,yes,27.8,13.2,open,planet odds below the bar
+91061182,sector 44 camera 3,102.33154,24.16457,14.60,4.057299,0.888,0.84,0.0,all but the proof of place,77.3,49.8,open,planet odds below the bar
+91366644,sector 44 camera 3,104.82877,28.36513,14.81,3.570409,0.724,1.20,10.0,yes,55.5,34.6,open,planet odds below the bar
+91685776,sector 44 camera 3,105.85608,28.42978,15.27,0.557813,0.762,0.92,8.2,yes,0.0,0.0,open,planet odds below the bar
+95954910,sector 44 camera 2,71.98044,33.82388,14.30,2.254317,0.43,1.98,6.8,yes,99.9,99.0,open,open in the third paper too: second star 0.35 arcsec away
+116070663,sector 44 camera 2,84.82209,35.54199,13.76,5.405152,1.729,1.08,11.2,yes,72.1,50.3,published,Knowles 2026
+118762313,sector 44 camera 2,70.09887,23.49382,15.12,2.176044,1.653,1.78,1.7,all but the proof of place,0.0,0.0,open,planet odds below the bar
+125882845,sector 44 camera 2,69.45681,26.05865,14.62,4.804341,1.242,1.73,2.4,all but the proof of place,74.1,34.5,open,planet odds below the bar
+171196458,sector 44 camera 2,68.13460,31.70579,14.04,3.024637,0.22,0.99,2.9,all but the proof of place,99.7,98.2,rejected,Gaia spectra swing by 27 +- 5 km/s with the period of the dips
+171253634,sector 44 camera 2,68.29099,30.93686,15.16,0.699447,0.609,0.82,1.3,all but the proof of place,0.0,0.0,open,planet odds below the bar
+207012440,sector 44 camera 3,97.44731,12.04562,13.94,2.768619,1.192,1.58,13.1,yes,99.7,93.9,Ogiebo-116,
+239665107,sector 44 camera 2,64.84710,33.68828,13.86,6.711863,1.989,1.57,6.8,yes,56.8,30.3,open,"in Data Release 5 too, planet odds below the bar"
+239832617,sector 44 camera 2,87.38783,32.70325,13.89,2.959449,0.651,1.89,4.5,all but the proof of place,9.5,3.1,open,planet odds below the bar
+245793449,sector 44 camera 2,67.17391,14.62310,13.83,3.414196,0.75,1.56,5.3,yes,99.9,99.3,published,"Roth et al. 2026 (T16), with a period of 3.4261 days"
+247049258,sector 44 camera 3,112.06564,16.36945,13.99,4.289841,0.7,1.77,2.1,all but the proof of place,75.3,42.2,open,planet odds below the bar
+247093897,sector 44 camera 3,112.62391,14.33192,14.12,1.228667,1.067,1.03,1.9,all but the proof of place,65.1,30.2,open,planet odds below the bar
+262602307,sector 44 camera 3,107.81680,11.38012,14.22,6.101803,0.789,1.36,4.4,all but the proof of place,2.0,0.4,open,planet odds below the bar
+264597989,sector 44 camera 3,109.35297,11.35153,14.68,1.742390,1.014,1.31,12.4,yes,84.5,51.7,published,Roth et al. 2026 (T16)
+268508810,sector 44 camera 2,68.78532,27.33678,14.54,4.158021,0.741,1.72,2.3,all but the proof of place,52.1,20.1,open,planet odds below the bar
+284234081,sector 44 camera 2,68.74168,33.43930,15.17,4.288299,0.624,1.49,1.9,all but the proof of place,0.0,0.0,open,planet odds below the bar
+294057072,sector 44 camera 3,92.26734,17.09235,13.46,5.405604,0.223,0.86,0.0,all but the proof of place,88.4,11.2,open,planet odds below the bar
+294212560,sector 44 camera 3,92.76876,13.79181,14.86,3.079787,0.908,1.14,6.8,yes,74.1,51.5,open,planet odds below the bar
+294463027,sector 44 camera 3,110.41327,15.94465,13.84,3.796938,1.348,1.31,5.9,yes,34.6,20.2,open,"in Data Release 5 too, planet odds below the bar"
+294499043,sector 44 camera 3,110.40259,13.80728,14.82,1.450141,0.343,1.23,6.4,yes,77.2,34.4,rejected,in the first paper too
+302419958,sector 44 camera 2,81.85466,16.97286,13.70,5.175529,1.8,1.10,1.7,all but the proof of place,46.9,30.7,published,Roth et al. 2026 (T16)
+302494518,sector 44 camera 2,82.21195,14.75113,14.54,1.887662,1.118,1.15,15.5,yes,2.5,8.5,open,planet odds below the bar
+302608559,sector 44 camera 2,82.46858,15.96491,14.58,3.316418,1.141,1.22,4.5,all but the proof of place,48.0,33.2,open,planet odds below the bar
+302898940,sector 44 camera 2,83.20313,17.65811,14.41,2.482602,1.343,1.21,7.0,yes,41.4,23.5,open,planet odds below the bar
+302900620,sector 44 camera 2,83.24615,17.08609,13.99,3.703566,0.468,2.00,14.4,yes,95.9,40.9,open,planet odds below the bar
+307941179,sector 44 camera 3,99.33952,12.53845,13.69,6.815530,0.561,1.64,2.1,all but the proof of place,78.3,63.3,open,planet odds below the bar
+308812662,sector 44 camera 2,87.73816,33.85836,14.89,0.782133,0.424,1.33,2.4,all but the proof of place,0.0,0.0,open,planet odds below the bar
+309439996,sector 44 camera 3,91.77385,35.54975,13.59,3.902455,0.785,1.08,6.6,yes,47.2,29.4,open,planet odds below the bar
+353302576,sector 44 camera 3,89.87766,35.32568,14.13,3.281741,0.926,1.47,9.8,yes,35.8,30.4,published,Knowles 2026
+356909733,sector 44 camera 2,76.28874,28.84456,15.29,1.606843,0.92,1.03,4.2,all but the proof of place,,,open,no odds: its own TESS pixels show no dip
+366967848,sector 44 camera 2,77.44819,33.84520,13.68,3.134523,0.44,1.33,3.7,all but the proof of place,34.7,9.4,open,planet odds below the bar
+366967856,sector 44 camera 2,77.44672,33.84318,13.86,3.134501,0.43,0.88,1.7,all but the proof of place,0.9,0.1,open,planet odds below the bar
+372919162,sector 44 camera 2,66.08099,11.17679,14.83,2.444346,0.21,1.63,3.1,all but the proof of place,0.0,0.0,open,planet odds below the bar
+386196091,sector 44 camera 3,104.17591,12.63382,14.14,1.687585,1.109,1.68,6.6,yes,0.0,0.0,open,planet odds below the bar
+386532801,sector 44 camera 3,106.99681,15.85458,15.28,0.949191,1.924,1.80,7.0,yes,4.9,0.7,open,planet odds below the bar
+386744543,sector 44 camera 3,113.25891,21.26647,13.84,2.884357,0.742,1.40,8.8,yes,99.8,99.1,Ogiebo-117,
+400458396,sector 44 camera 3,91.95577,30.81867,13.50,0.668536,0.257,0.92,1.4,all but the proof of place,0.1,0.0,open,planet odds below the bar
+430086656,sector 44 camera 3,96.23656,17.99550,14.44,1.239080,2.376,1.91,14.0,yes,0.0,0.0,open,planet odds below the bar
+430222902,sector 44 camera 3,96.64536,19.90965,15.21,2.290434,3.345,1.21,5.8,yes,17.3,7.8,open,planet odds below the bar
+434404979,sector 44 camera 3,93.96930,13.67180,14.59,6.242121,0.307,0.99,0.0,all but the proof of place,0.0,0.0,open,planet odds below the bar
+438195766,sector 44 camera 3,96.35464,14.81100,14.61,2.514507,0.482,1.89,11.4,yes,0.2,0.5,open,planet odds below the bar
+438200357,sector 44 camera 3,96.24840,16.67959,14.60,4.521398,0.729,1.42,8.2,yes,84.7,45.7,open,planet odds below the bar
+438403367,sector 44 camera 3,97.31808,16.44745,14.20,5.219469,0.322,1.56,5.7,yes,24.1,7.4,published,Roth et al. 2026 (T16)
+450027329,sector 44 camera 2,74.93455,11.94572,15.26,1.426110,1.106,1.16,12.4,yes,82.1,50.3,open,planet odds below the bar
+457091058,sector 44 camera 3,105.58989,14.49230,13.47,0.515023,0.302,1.12,3.2,all but the proof of place,0.0,0.0,open,planet odds below the bar
+719283047,sector 44 camera 2,83.77368,16.43647,13.80,2.300133,0.826,1.83,4.4,all but the proof of place,99.9,99.9,published,"Roth et al. 2026 (T16), under TIC 719283044, 2.1 arcsec away"
+741741627,sector 44 camera 3,101.55461,31.13561,14.95,1.568286,0.694,0.90,4.4,all but the proof of place,79.9,40.6,open,planet odds below the bar
+762167916,sector 44 camera 3,111.45891,16.87955,15.00,2.592932,0.566,1.99,6.5,yes,0.1,0.0,open,planet odds below the bar
