@@ -1,7 +1,8 @@
-tic,field,ra_deg,dec_deg,tess_mag,period_d,first_depth_pct,first_radius_rjup,planet_odds_pct,planet_odds_cautious_pct,result,note
+tic,field,ra_deg,dec_deg,tess_mag,period_d,first_depth_pct,odds_fit_radius_rjup,planet_odds_pct,planet_odds_cautious_pct,result,note
 3374834,sector 19 camera 1,82.77417,33.43889,14.87,6.18831,0.846,1.36,7.2,1.1,open,planet odds below the bar
 6996821,,126.38284,13.59572,14.53,0.57522,0.811,1.70,0.0,0.0,open,planet odds below the bar
 8897866,sector 19 camera 2,67.04731,55.6546,13.75,4.65784,0.399,1.90,0.1,0.0,open,planet odds below the bar
+9058809,,222.07506,35.48473,15.13,1.577777,1.022,1.73,0.0,0.0,open,planet odds below the bar
 13270660,sector 18 camera 2,36.44984,62.31251,14.63,2.35077,0.933,1.87,0.7,0.1,open,planet odds below the bar
 16525823,sector 14 camera 1,307.70434,36.87829,13.96,1.53988,0.942,1.53,2.9,1.9,open,planet odds below the bar
 25792383,sector 17 camera 1,11.01641,27.71255,14.95,4.660418,1.567,1.57,5.4,3.3,open,planet odds below the bar
@@ -35,6 +36,7 @@ tic,field,ra_deg,dec_deg,tess_mag,period_d,first_depth_pct,first_radius_rjup,pla
 159312915,sector 14 camera 3,230.34244,82.41138,14.24,4.43534,1.42,1.73,0.2,0.1,open,planet odds below the bar
 159342344,sector 15 camera 3,234.45511,80.45667,14.22,1.55696,0.584,1.17,0.0,0.1,open,planet odds below the bar
 159346961,sector 21 camera 3,236.32047,81.25312,15.38,9.116289,1.633,1.12,70.7,47.5,open,planet odds below the bar
+171853490,,97.03838,30.69507,14.83,1.319354,0.063,,,,open,no odds: its star is so large (3.8 solar radii) that the companion would almost touch it
 173998008,sector 17 camera 2,350.92814,43.2386,13.99,1.9624,0.266,1.66,0.0,0.0,open,planet odds below the bar
 178078731,sector 18 camera 1,49.51746,38.78979,13.51,4.81837,0.936,1.22,74.4,51.8,open,planet odds below the bar
 191511790,sector 17 camera 2,11.4184,47.75694,14.7,6.2824,0.696,2.07,2.4,2.0,open,planet odds below the bar
