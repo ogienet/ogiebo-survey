@@ -1,0 +1,20 @@
+field,tess_magnitudes,light_curves_searched,signals,on_our_list_of_known_ones,judged_in_earlier_searches,passed_every_test,passed_all_but_the_proof_of_place
+sector 48 camera 1,13.3 to 15.4,127281,73,21,0,5,7
+sector 48 camera 2,13.3 to 15.4,120002,45,17,0,4,4
+sector 48 camera 3,13.3 to 15.4,164488,71,29,6,4,4
+sector 48 camera 4,13.3 to 15.4,368699,189,46,18,18,3
+sector 49 camera 1,13.3 to 15.4,99874,47,12,0,2,5
+sector 49 camera 2,13.3 to 15.4,100310,56,20,5,7,5
+sector 49 camera 3,13.3 to 15.4,145839,63,25,10,4,5
+sector 49 camera 4,13.3 to 15.4,361503,171,44,12,18,5
+sector 50 camera 1,13.3 to 16.5,196538,57,8,0,0,4
+sector 50 camera 2,13.3 to 16.5,183914,58,11,1,5,2
+sector 50 camera 3,13.3 to 16.5,246768,114,22,11,9,5
+sector 50 camera 4,13.3 to 16.5,583962,262,47,15,15,4
+sector 51 camera 1,13.3 to 16.5,355926,23,2,0,1,0
+sector 51 camera 2,13.3 to 16.5,291656,26,0,0,3,1
+sector 51 camera 3,13.3 to 16.5,334509,94,20,1,10,1
+sector 51 camera 4,13.3 to 16.5,582557,206,33,16,7,2
+sector 52 camera 1,13.3 to 16.5,590165,74,7,0,4,5
+sector 52 camera 2,13.3 to 16.5,512856,162,25,8,17,2
+sector 52 camera 3,13.3 to 16.5,601377,291,50,29,15,3

@@ -129,3 +129,67 @@ tic,our_period_d,passed_our_tests,same_star,published_by,source,note
 427582498,5.780363,automatic round only,yes,Knowles 2026,https://doi.org/10.5281/zenodo.25672450,place of the dip not proven
 441809482,5.944900,automatic round only,yes,Knowles 2026,https://doi.org/10.5281/zenodo.25672450,place of the dip not proven
 444008881,4.109885,automatic round only,yes,Knowles 2026,https://doi.org/10.5281/zenodo.25672450,place of the dip not proven
+3818412,2.999637,automatic round only,yes,Knowles 2026,https://doi.org/10.5281/zenodo.25672450,
+8770642,6.108168,automatic round only,yes,Kostov et al. 2025,https://arxiv.org/abs/2506.05631,listed as an eclipsing binary
+18067025,1.776618,automatic round only,yes,Kunimoto et al. 2022 (TESS faint star search),https://arxiv.org/abs/2112.02176,"period 5.330 days, three times ours"
+22895136,5.604917,automatic round only,yes,Knowles 2026,https://doi.org/10.5281/zenodo.25672450,
+48193941,4.879213,automatic round only,yes,Montes 2026 (EMONT),https://doi.org/10.5281/zenodo.24886983,listed as an eclipsing binary
+72765965,3.026479,automatic round only,yes,dhillonv10 2026,https://skydex.org/tic-72765965-01,"SkyDex, December 17, 2026; Star Discovery AI 2026 lists it as an eclipsing binary"
+75940449,3.748486,automatic round only,yes,Knowles 2026,https://doi.org/10.5281/zenodo.25672450,"open signal in our Data Release 5, on Knowles' list of December 26"
+116261870,3.111340,automatic round only,yes,Knowles 2026,https://doi.org/10.5281/zenodo.25672450,"open signal in our Data Release 5, on Knowles' list of December 26"
+138895770,2.117847,automatic round only,yes,Knowles 2026,https://doi.org/10.5281/zenodo.25672450,
+139115888,1.745062,no,yes,Knowles 2026,https://doi.org/10.5281/zenodo.25672450,
+157374301,1.937867,automatic round only,yes,Knowles 2026,https://doi.org/10.5281/zenodo.25672450,
+158497794,5.093338,automatic round only,yes,Lastovka et al. 2026,https://arxiv.org/abs/2610.28518,listed as a false positive
+161663730,3.766911,automatic round only,yes,dhillonv10 2026,https://skydex.org/tic-161663730-01,"SkyDex, December 17, 2026"
+162518737,6.896191,automatic round only,yes,Aggarwal 2026,https://doi.org/10.5281/zenodo.24440416,listed as an eclipsing binary
+165731905,4.909190,automatic round only,yes,Knowles 2026,https://doi.org/10.5281/zenodo.25672450,
+199548414,5.988693,automatic round only,yes,Lastovka et al. 2026,https://arxiv.org/abs/2610.28518,
+202504345,0.650288,automatic round only,yes,Montes 2026 (EMONT),https://doi.org/10.5281/zenodo.24886983,"listed as an eclipsing binary, by Lastovka et al. 2026 as a false positive"
+207424955,1.612219,automatic round only,yes,Lastovka et al. 2026,https://arxiv.org/abs/2610.28518,
+219799534,3.280586,automatic round only,yes,Lastovka et al. 2026,https://arxiv.org/abs/2610.28518,listed as a false positive
+229399921,5.260145,automatic round only,yes,Knowles 2026,https://doi.org/10.5281/zenodo.25672450,"open signal in our Data Release 4, on Knowles' list of December 26"
+229577239,1.902455,automatic round only,yes,Crockett 2026,https://doi.org/10.5281/zenodo.23934729,called likely not a planet
+229715396,2.058647,automatic round only,yes,dhillonv10 2026,https://skydex.org/tic-229715396-01,"SkyDex, December 18, 2026"
+229737478,1.294019,automatic round only,yes,Kostov et al. 2025,https://arxiv.org/abs/2506.05631,listed as an eclipsing binary
+233569851,3.673772,automatic round only,yes,Knowles 2026,https://doi.org/10.5281/zenodo.25672450,"open signal in our Data Release 4, on Knowles' list of December 26"
+236985946,2.838258,automatic round only,yes,Montes 2026 (EMONT),https://doi.org/10.5281/zenodo.24886983,listed as an eclipsing binary
+252486781,3.983130,automatic round only,yes,Knowles 2026,https://doi.org/10.5281/zenodo.25672450,
+274271066,4.106485,automatic round only,yes,Kostov et al. 2025,https://arxiv.org/abs/2506.05631,listed as an eclipsing binary
+274676955,2.984071,automatic round only,yes,Knowles 2026,https://doi.org/10.5281/zenodo.25672450,
+285004850,2.692155,automatic round only,yes,dhillonv10 2026,https://skydex.org/tic-285004850-01,"SkyDex, December 17, 2026"
+328999970,3.648542,yes,yes,Star Discovery AI 2026,https://doi.org/10.5281/zenodo.25315937,listed as an eclipsing binary
+334753721,4.447879,automatic round only,yes,Lastovka et al. 2026,https://arxiv.org/abs/2610.28518,listed as a false positive
+356008673,2.429376,automatic round only,yes,EMONT,,
+366698929,1.519325,automatic round only,yes,Lafarga et al. 2026 (RAVEN),https://arxiv.org/abs/2603.22597,"period 4.558 days, three times ours"
+411234285,3.259350,automatic round only,yes,Lafarga et al. 2026 (RAVEN),https://arxiv.org/abs/2603.22597,raw signal of an automatic search
+458446688,4.125052,automatic round only,yes,Knowles 2026,https://doi.org/10.5281/zenodo.25672450,"open signal in our Data Release 5, on Knowles' list of December 26"
+458715654,1.985394,automatic round only,yes,Knowles 2026,https://doi.org/10.5281/zenodo.25672450,
+39389902,2.872170,automatic round only,yes,Knowles 2026,https://doi.org/10.5281/zenodo.25672450,"open signal in our Data Release 5, on Knowles' list of December 26"
+66355013,2.934417,automatic round only,yes,Knowles 2026,https://doi.org/10.5281/zenodo.25672450,"open signal in our Data Release 5, on Knowles' list of December 26"
+77268591,2.841733,automatic round only,yes,Knowles 2026,https://doi.org/10.5281/zenodo.25672450,"open signal in our Data Release 5, on Knowles' list of December 26"
+100860910,3.533271,automatic round only,yes,Knowles 2026,https://doi.org/10.5281/zenodo.25672450,"open signal in our Data Release 5, on Knowles' list of December 26"
+130083374,4.131621,automatic round only,yes,Knowles 2026,https://doi.org/10.5281/zenodo.25672450,"open signal in our Data Release 5, on Knowles' list of December 26"
+219466849,2.760768,automatic round only,yes,Knowles 2026,https://doi.org/10.5281/zenodo.25672450,"open signal in our Data Release 4, on Knowles' list of December 26"
+238407540,2.904970,automatic round only,yes,Knowles 2026,https://doi.org/10.5281/zenodo.25672450,"open signal in our Data Release 5, on Knowles' list of December 26"
+240781533,2.990251,automatic round only,yes,Knowles 2026,https://doi.org/10.5281/zenodo.25672450,"open signal in our Data Release 5, on Knowles' list of December 26"
+271252837,4.044354,automatic round only,yes,Knowles 2026,https://doi.org/10.5281/zenodo.25672450,"open signal in our Data Release 4, on Knowles' list of December 26"
+275181088,2.950333,automatic round only,yes,Knowles 2026,https://doi.org/10.5281/zenodo.25672450,"open signal in our Data Release 5, on Knowles' list of December 26"
+288984251,2.919689,automatic round only,yes,Knowles 2026,https://doi.org/10.5281/zenodo.25672450,"open signal in our Data Release 5, on Knowles' list of December 26"
+302016228,3.505076,automatic round only,yes,Knowles 2026,https://doi.org/10.5281/zenodo.25672450,"open signal in our Data Release 5, on Knowles' list of December 26"
+305062883,3.508746,automatic round only,yes,Knowles 2026,https://doi.org/10.5281/zenodo.25672450,"open signal in our Data Release 5, on Knowles' list of December 26"
+307615454,6.339700,automatic round only,yes,Knowles 2026,https://doi.org/10.5281/zenodo.25672450,"open signal in our Data Release 5, on Knowles' list of December 26"
+310787757,5.373317,automatic round only,yes,Knowles 2026,https://doi.org/10.5281/zenodo.25672450,"open signal in our Data Release 5, on Knowles' list of December 26"
+327601421,3.976330,automatic round only,yes,Knowles 2026,https://doi.org/10.5281/zenodo.25672450,"open signal in our Data Release 5, on Knowles' list of December 26"
+347566446,3.993339,automatic round only,yes,Knowles 2026,https://doi.org/10.5281/zenodo.25672450,"open signal in our Data Release 5, on Knowles' list of December 26"
+367097657,2.893127,automatic round only,yes,Knowles 2026,https://doi.org/10.5281/zenodo.25672450,"open signal in our Data Release 4, on Knowles' list of December 26"
+373504742,2.529650,automatic round only,yes,Knowles 2026,https://doi.org/10.5281/zenodo.25672450,"open signal in our Data Release 5, on Knowles' list of December 26"
+388383929,4.519785,automatic round only,yes,Knowles 2026,https://doi.org/10.5281/zenodo.25672450,"open signal in our Data Release 4, on Knowles' list of December 26"
+396233575,2.847771,automatic round only,yes,Knowles 2026,https://doi.org/10.5281/zenodo.25672450,"open signal in our Data Release 5, on Knowles' list of December 26"
+434225591,3.334588,automatic round only,yes,Knowles 2026,https://doi.org/10.5281/zenodo.25672450,"open signal in our Data Release 5, on Knowles' list of December 26"
+455728784,3.439998,automatic round only,yes,Knowles 2026,https://doi.org/10.5281/zenodo.25672450,"open signal in our Data Release 5, on Knowles' list of December 26"
+440768655,4.108604,yes,yes,Tous 2026,https://doi.org/10.5281/zenodo.25680695,"posted on Zenodo on December 27, 2026, 08:36 UTC, before our final tests; open signal in our Data Release 6"
+26521967,3.507093,no,yes,Tous 2026,https://doi.org/10.5281/zenodo.25680695,"posted on Zenodo on December 27, 2026, 08:36 UTC; Gaia and ZTF show the dip on the star at 4.8 sigma, our limit is 5"
+386744543,2.884430,yes,yes,Tous 2026,https://doi.org/10.5281/zenodo.25680695,"our Ogiebo-117; posted on Zenodo on December 27, 2026, 08:36 UTC, about an hour before our sixth paper"
+198204688,6.056320,automatic round only,yes,Lastovka et al. 2026,https://arxiv.org/abs/2610.28518,place of the dip not proven
+258918831,5.985590,automatic round only,yes,Community TESS candidates (ExoFOP),https://exofop.ipac.caltech.edu/tess/,"CTOI 258918831.01, posted by essack in 2025; place of the dip not proven"

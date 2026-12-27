@@ -44,12 +44,12 @@ tic,field,ra_deg,dec_deg,tess_mag,period_d,first_depth_pct,odds_fit_radius_rjup,
 193867112,sector 25 camera 2,269.38513,46.78296,14.22,7.295565,1.013,1.07,68.8,42.4,open,planet odds below the bar
 194602762,sector 18 camera 1,50.54505,37.51565,13.73,3.402504,0.711,1.43,2.0,3.1,open,planet odds below the bar
 196474639,sector 17 camera 2,15.58858,46.03289,15.32,2.16623,0.866,1.15,22.5,7.6,open,planet odds below the bar
-198204688,sector 14 camera 3,246.87496,64.0293,14.26,6.05632,2.11,1.62,92.6,44.8,open,planet odds below the bar
+198204688,sector 14 camera 3,246.87496,64.0293,14.26,6.05632,2.11,1.62,92.6,44.8,published,Lastovka et al. 2026
 198392766,sector 17 camera 4,258.51756,54.56281,14.15,7.60958,0.948,0.93,3.9,3.9,open,planet odds below the bar
 198417417,sector 20 camera 4,260.12804,55.29436,15.29,8.48878,3.551,1.63,96.0,88.4,published,"Lastovka et al. 2026, as a false positive"
 199601080,sector 16 camera 1,335.22534,46.46771,13.68,4.56692,0.203,0.53,69.4,17.5,open,planet odds below the bar
 201739626,sector 17 camera 2,2.11153,50.47328,13.61,1.91611,2.48,1.50,0.0,0.0,open,planet odds below the bar
-202385191,sector 16 camera 4,210.54669,60.89144,14.63,1.99871,1.694,1.12,83.1,53.8,open,planet odds below the bar
+202385191,sector 16 camera 4,210.54669,60.89144,14.63,1.99871,1.694,1.12,83.1,53.8,published,Lastovka et al. 2026
 219432362,sector 15 camera 4,204.05891,75.79987,14.88,4.34897,3.383,1.54,0.3,0.1,open,planet odds below the bar
 224290890,sector 22 camera 2,183.33381,54.92181,13.93,5.028104,0.962,0.99,60.5,43.6,published,the star is on the list of Knowles 2026
 229778986,sector 14 camera 3,283.17809,68.07952,14.38,7.77584,0.278,1.83,4.3,1.4,open,planet odds below the bar
@@ -65,7 +65,7 @@ tic,field,ra_deg,dec_deg,tess_mag,period_d,first_depth_pct,odds_fit_radius_rjup,
 252905401,,104.22786,48.49745,14.09,2.198061,0.421,1.75,72.8,33.7,open,planet odds below the bar
 252961101,sector 20 camera 2,107.70144,53.84025,14.4,6.596192,1.127,1.40,59.0,7.4,open,planet odds below the bar
 256562873,sector 14 camera 2,300.03286,62.98857,13.81,5.51015,0.453,1.32,58.3,23.9,open,planet odds below the bar
-258918831,sector 14 camera 3,288.63842,69.44307,11.81,5.98559,1.748,1.63,69.7,82.4,open,planet odds below the bar
+258918831,sector 14 camera 3,288.63842,69.44307,11.81,5.98559,1.748,1.63,69.7,82.4,published,community candidate CTOI 258918831.01 on ExoFOP
 259621263,sector 19 camera 1,62.56399,42.82073,13.31,1.66233,0.255,1.67,0.1,0.1,open,planet odds below the bar
 259769647,sector 16 camera 2,318.18057,50.89253,14.05,8.06843,0.776,1.45,82.9,67.1,open,planet odds below the bar
 261999751,sector 19 camera 1,77.54331,43.5773,13.68,2.71006,0.43,1.29,40.0,14.7,open,planet odds below the bar
@@ -104,7 +104,7 @@ tic,field,ra_deg,dec_deg,tess_mag,period_d,first_depth_pct,odds_fit_radius_rjup,
 343877455,sector 16 camera 1,341.79934,57.98284,15.29,0.4924,0.344,1.79,0.0,0.0,open,planet odds below the bar
 351686224,sector 18 camera 3,13.08526,67.29021,14.88,4.46819,0.935,1.43,59.1,27.1,open,planet odds below the bar
 351771080,sector 18 camera 3,13.40997,69.67273,15.23,2.116475,0.289,2.16,0.0,0.0,open,planet odds below the bar
-352146955,sector 17 camera 2,0.53079,36.70455,13.67,1.44657,1.704,1.10,88.7,46.8,open,planet odds below the bar
+352146955,sector 17 camera 2,0.53079,36.70455,13.67,1.44657,1.704,1.10,88.7,46.8,published,dhillonv10 2026 (SkyDex)
 354839755,sector 18 camera 2,39.04176,66.44842,15.03,1.51943,0.456,1.60,0.0,0.0,open,planet odds below the bar
 357721733,sector 26 camera 2,277.14438,47.65842,14.42,6.912633,1.142,2.14,0.0,0.0,open,planet odds below the bar
 366967848,sector 19 camera 1,77.44819,33.8452,13.68,3.13453,0.439,1.49,34.7,9.4,open,planet odds below the bar

@@ -1,0 +1,7 @@
+Programs of the second computer for the second search (sectors 47 to 52). They build on those of Surveys III to VI in this repository.
+
+run_faint.py       drives the search and the checks of one set of fields. With gentle.py in place of gentle9.py it is the program that searched sectors 48 and 49.
+north4.py          sectors 47 and 50 to 52: the star sample goes to TESS magnitude 16.5 (search4 ... 13.3 16.5 ...) instead of 15.4.
+gentle9.py         the gentler rule of Survey IV, with dips up to 9 percent deep.
+gapodds.py         as in Data Release 6, called with the folders of the second search.
+odds_final7.py     as odds_final6.py, for the stars of Survey VII: planet odds with the final masses.

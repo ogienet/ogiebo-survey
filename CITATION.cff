@@ -61,3 +61,13 @@ references:
     year: 2026
     month: 12
     url: "https://www.alphaxiv.org/abs/2612.ogiebo-survey-vi-six-giant-planet-candidates"
+  - type: article
+    title: "The Ogiebo Survey VII: 30 giant planet candidates from signals just below the bar and a second search"
+    authors:
+      - family-names: Peyton
+        given-names: Jason
+        orcid: "https://orcid.org/0009-0000-3123-2144"
+    journal: alphaXiv
+    year: 2026
+    month: 12
+    url: "https://www.alphaxiv.org/abs/2612.ogiebo-survey-vii-30-giant-planet-candidates"

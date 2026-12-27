@@ -62,3 +62,32 @@ tic,period_d,status,reason
 719283047,2.30012,Published,"Roth et al. 2026, under a star 2.1 arcseconds away."
 95954910,2.25432,Open,"A second star lies 0.35 arcseconds away, 3.5 magnitudes fainter. It was open in the third paper too."
 171196458,3.02460,Rejected,"Its Gaia spectra swing by 27 ± 5 km/s with the period of the dips. No planet does that. The tides show no heavy companion (1 ± 14 Jupiter masses), so the cause of the swing is unclear."
+259413165,1.76850,Rejected,Two similar stars fit the dips and the Gaia spectra better than one.
+357868357,2.34869,Open,"With the final masses its odds are 99% and 75%. But they rest on Gaia spectra that give a motion of the wrong sign, at 3.4σ. From the tides alone the odds are 93% and 42%."
+121528789,2.35809,Rejected,With all TESS data almost no dip is left.
+312554295,2.10530,Rejected,Two similar stars fit the dips and the Gaia spectra better than one.
+323402384,2.05639,Open,"It passes all tests, but its final odds are 88% and 52%."
+137607145,2.80850,Open,"It passes all tests with odds of 91%, but its cautious odds are 63%."
+158022326,3.83493,Open,"It passes all tests, but its final odds are 85% and 55%."
+440768655,4.10860,Published,"Tous (2026) posted it first, on December 27, 2026. It passes all our tests, with final odds of 96% and 91%."
+26521967,3.50710,Published,"On the list of Tous (2026). Gaia and ZTF show the dip on the star at 4.8σ, just below our limit of 5σ."
+141129484,3.75610,Open,"Its RUWE in Gaia's third data release is 5.2, so it counts as a close double star."
+321897972,3.80485,Open,"It passes all tests, but its final odds are 97% and 69%."
+408726999,5.43469,Open,"It passes all tests, but its final odds are 90% and 65%."
+439942193,1.30553,Rejected,"Two similar stars fit the dips and the Gaia spectra better than one, the companion would have 3.6 Jupiter radii and the size of the planet is uncertain by 21%."
+470276362,3.18297,Rejected,Two similar stars fit the dips and the Gaia spectra better than one.
+328999970,3.64856,Published,From the second search. Star Discovery AI (2026) lists it as an eclipsing binary. It passes our tests.
+219825450,1.20016,Open,"From the second search. Gaia DR4 gives no RUWE for this star, and the third data release has no single-star fit, so it counts as a close double star."
+445870605,5.08775,Open,"From the second search. It passes all tests, but its odds are 84% and 66%."
+219487451,5.72567,Rejected,"From the second search. The size of the planet is uncertain by 16%, and two similar stars fit better than one."
+258875503,1.80113,Rejected,"From the second search. The companion has 2.1 Jupiter radii, and two similar stars fit better than one."
+393926229,8.59024,Rejected,"From the second search. Gaia and ZTF do not show the dip on the star, and the companion has 2.3 Jupiter radii."
+139115888,1.74507,Rejected,From the second search. The companion has 2.2 Jupiter radii. The star is on the list of Knowles (2026).
+82613230,2.63174,Open,"From the second search. It passes all tests, but its final odds are 68% and 45%."
+356013708,1.34775,Open,"From the second search. It passes all tests, but its final odds are 76% and 36%."
+166669249,3.31585,Open,"From the second search. It passes all tests, but its final odds are 44% and 29%."
+289571531,2.40762,Open,From the second search. The size of the planet is uncertain by 25%.
+41830135,9.38992,Open,From the second search. Gaia and ZTF do not show the dip on the star.
+230240826,1.81337,Rejected,From the second search. The shape of the dip does not fit a star of the density that Gaia gives.
+235594842,2.69318,Open,"From the second search. It passes all tests, but its final odds are 92% and 64%."
+230395176,3.49059,Rejected,From the second search. Two similar stars fit the dips and the Gaia spectra better than one.

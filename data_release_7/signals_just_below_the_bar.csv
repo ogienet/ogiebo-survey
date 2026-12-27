@@ -1,0 +1,135 @@
+tic,found_in,period_d,tess_mag,first_odds_pct,first_cautious_odds_pct,final_odds_pct,final_cautious_odds_pct,result,note
+8497491,Survey V,2.650394,13.88,65.9,44.0,99.4,96.8,Ogiebo-127,
+9131936,Survey V,4.068087,13.66,87.9,55.4,87.4,64.9,"passed all tests, final odds below the bar",
+12373974,Survey III,1.59149,14.43,86.8,57.8,0.0,0.0,"passed all tests, final odds below the bar",the odds program prefers a hidden pair of stars
+12800673,Survey V,6.594612,13.88,80.7,36.5,86.2,40.7,"passed all tests, final odds below the bar",
+20431105,Survey V,4.003947,14.22,63.5,38.3,96.7,81.3,Ogiebo-138,
+24090206,Survey V,3.160882,14.38,85.4,62.3,71.3,51.1,"passed all tests, final odds below the bar",
+24583296,Survey III,1.453731,14.52,62.9,21.5,44.7,15.0,"passed all tests, final odds below the bar",
+26521967,Survey VI,3.507093,14.29,90.6,62.7,,,failed the full tests,Gaia and ZTF do not show the dip on the star at 5 sigma
+27464096,Survey VI,2.590869,14.79,66.8,25.4,72.1,27.6,"passed all tests, final odds below the bar",
+47877428,Survey III,1.84032,14.43,86.6,61.7,,,left out of the full tests,RUWE of 2.20 in Gaia DR3
+47877541,Survey V,3.921454,15.28,68.8,46.3,70.1,47.0,"passed all tests, final odds below the bar",
+55123988,Survey VI,1.739769,14.62,70.7,39.1,73.2,40.4,"passed all tests, final odds below the bar",
+66272083,Survey V,5.015807,13.88,77.1,43.2,96.9,86.2,Ogiebo-151,
+68059556,Survey VI,7.19813,14.93,70.7,47.7,,,failed the full tests,Gaia and ZTF do not show the dip on the star at 5 sigma; size uncertain by more than 15%; two similar stars fit better than one
+69255815,Survey V,5.920727,14.0,69.0,49.3,48.7,39.9,"passed all tests, final odds below the bar",
+72361942,Survey V,3.976455,13.79,96.5,69.1,97.9,80.8,Ogiebo-147,
+84334408,Survey V,3.2331,14.47,63.6,31.4,72.3,35.6,"passed all tests, final odds below the bar",
+87304702,Survey VI,7.044558,14.29,77.2,41.2,,,failed the full tests,Gaia and ZTF do not show the dip on the star at 5 sigma; size uncertain by more than 15%
+91061182,Survey VI,4.057305,14.6,77.3,49.8,,,failed the full tests,Gaia and ZTF do not show the dip on the star at 5 sigma
+115469831,Survey III,1.481419,14.34,87.2,65.7,73.9,40.0,ruled out by the RUWE of Gaia DR3,RUWE of 1.66
+115552410,Survey V,5.139373,14.46,74.5,51.4,75.4,52.0,"passed all tests, final odds below the bar",
+116392903,Survey VI,5.175247,13.82,81.7,53.8,,,failed the full tests,Gaia and ZTF do not show the dip on the star at 5 sigma; companion larger than 2 Jupiter radii; size uncertain by more than 15%
+116607954,Survey V,9.490531,14.79,80.1,58.3,,,failed the full tests,two similar stars fit better than one
+116738597,Survey V,2.541485,13.99,96.2,63.6,98.4,91.5,Ogiebo-146,
+117097797,Survey V,2.857228,14.23,67.0,42.1,84.1,54.3,"passed all tests, final odds below the bar",
+120258455,Survey V,4.001703,14.16,82.2,65.4,93.2,82.0,Ogiebo-137,
+120365406,Survey VI,3.714747,13.76,68.2,33.0,,,failed the full tests,depth differs from color to color
+121528789,Survey VI,2.357924,14.54,98.6,48.2,,,failed the full tests,Gaia and ZTF do not show the dip on the star at 5 sigma; size uncertain by more than 15%
+125882845,Survey VI,4.804341,14.62,74.1,34.5,,,left out of the full tests,RUWE of 1.76 in Gaia DR3
+126456934,Survey V,2.965172,14.2,70.5,49.4,99.3,95.5,Ogiebo-128,
+137607145,Survey IV,2.808483,14.33,92.6,65.2,91.4,62.9,"passed all tests, final odds below the bar",
+138421515,Survey VI,3.407451,13.87,85.9,62.0,,,failed the full tests,Gaia and ZTF do not show the dip on the star at 5 sigma
+138672139,Survey V,2.804849,14.38,81.6,63.3,57.7,50.2,"passed all tests, final odds below the bar",
+141129484,Survey V,3.756096,14.93,90.2,63.4,,,ruled out by the RUWE of Gaia DR3,RUWE of 5.22
+141431402,Survey V,7.378451,14.43,77.4,66.7,35.8,47.3,"passed all tests, final odds below the bar",
+153829839,Survey V,4.065062,14.17,83.9,49.0,99.2,84.6,Ogiebo-139,
+158022326,Survey V,3.834929,14.03,92.6,65.0,85.1,55.4,"passed all tests, final odds below the bar",
+159346961,Survey VI,9.116335,15.38,70.7,47.5,55.1,39.9,"passed all tests, final odds below the bar",
+159508245,Survey IV,6.541057,13.78,86.5,66.3,82.7,60.4,"passed all tests, final odds below the bar",
+161716478,Survey III,1.355324,14.54,88.7,49.3,,,left out of the full tests,"a second star 0.5 arcsec away, about a third as bright: cannot tell which of the two dims"
+172033538,Survey V,2.556717,13.78,87.9,55.2,88.0,55.3,"passed all tests, final odds below the bar",
+174907549,Survey IV,5.808374,14.33,80.9,43.2,60.2,32.4,"passed all tests, final odds below the bar",
+178078731,Survey VI,4.818353,13.51,74.4,51.8,97.3,87.3,Ogiebo-142,
+186539633,Survey V,2.905311,15.24,73.5,49.6,62.2,43.4,"passed all tests, final odds below the bar",
+187484922,Survey V,3.024317,14.6,81.8,53.2,87.9,58.8,"passed all tests, final odds below the bar",
+187531135,Survey III,1.762193,14.76,83.5,50.3,73.4,41.9,"passed all tests, final odds below the bar",
+190377122,Survey V,4.949481,14.74,64.1,36.6,36.7,25.9,"passed all tests, final odds below the bar",
+193867112,Survey VI,7.295623,14.22,68.8,42.4,,,failed the full tests,Gaia and ZTF do not show the dip on the star at 5 sigma
+229615280,Survey IV,3.234469,15.29,61.6,37.8,48.3,32.3,"passed all tests, final odds below the bar",
+230027651,Survey V,7.498118,13.5,69.1,46.6,34.7,32.0,"passed all tests, final odds below the bar",
+233507158,Survey IV,5.220059,14.26,69.7,37.6,19.6,18.5,"passed all tests, final odds below the bar",
+233511611,Survey V,5.432533,14.55,87.6,67.2,75.2,56.1,"passed all tests, final odds below the bar",
+236982688,Survey VI,6.171527,14.1,88.5,72.1,,,failed the full tests,size uncertain by more than 15%; two similar stars fit better than one
+239649264,Survey V,4.171221,14.31,75.1,49.8,98.6,93.7,Ogiebo-140,
+245581939,Survey V,5.41085,14.43,79.6,60.3,,,failed the full tests,alternate dips differ
+247049258,Survey VI,4.289816,13.99,75.3,42.2,,,failed the full tests,Gaia and ZTF do not show the dip on the star at 5 sigma; companion larger than 2 Jupiter radii; size uncertain by more than 15%
+247093897,Survey VI,1.228669,14.12,65.1,30.2,,,failed the full tests,Gaia and ZTF do not show the dip on the star at 5 sigma; size uncertain by more than 15%; two similar stars fit better than one
+251412134,Survey V,4.080206,13.78,71.4,40.1,82.2,46.9,"passed all tests, final odds below the bar",
+252905401,Survey VI,2.198059,14.09,72.8,33.7,,,failed the full tests,Gaia and ZTF do not show the dip on the star at 5 sigma
+259100588,Survey IV,4.084397,14.59,83.2,54.8,72.5,46.6,"passed all tests, final odds below the bar",
+259413165,Survey III,1.768501,15.33,99.2,96.7,,,failed the full tests,two similar stars fit better than one
+259769647,Survey VI,8.06844,14.05,82.9,67.1,,,failed the full tests,Gaia and ZTF do not show the dip on the star at 5 sigma; companion larger than 2 Jupiter radii; size uncertain by more than 15%
+269236258,Survey IV,2.872078,14.85,72.2,32.6,42.1,21.6,"passed all tests, final odds below the bar",
+274984401,Survey VI,3.72321,14.56,78.8,47.2,,,left out of the full tests,RUWE of 5.61 in Gaia DR3
+275042176,Survey V,2.306453,14.47,88.3,62.4,95.7,84.6,Ogiebo-124,
+276677475,Survey V,3.479187,14.72,81.9,49.8,70.2,42.5,"passed all tests, final odds below the bar",
+287136922,Survey V,3.5005,14.4,91.2,38.3,99.9,95.7,Ogiebo-131,
+293803552,Survey V,5.163607,13.6,87.2,64.8,73.5,44.4,"passed all tests, final odds below the bar",
+294212560,Survey VI,3.079782,14.86,74.1,51.5,95.2,74.7,Ogiebo-129,
+297681001,Survey V,2.259164,14.09,82.0,51.2,85.3,75.8,"passed all tests, final odds below the bar",
+298831358,Survey VI,3.80876,14.6,81.7,56.4,,,failed the full tests,Gaia and ZTF do not show the dip on the star at 5 sigma
+302900620,Survey VI,3.703555,13.99,95.9,40.9,99.9,85.8,Ogiebo-132,
+307941179,Survey VI,6.815575,13.69,78.3,63.3,,,failed the full tests,Gaia and ZTF do not show the dip on the star at 5 sigma; companion larger than 2 Jupiter radii; size uncertain by more than 15%; two similar stars fit better than one
+310059138,Survey V,4.632355,15.06,74.7,45.8,65.3,40.3,"passed all tests, final odds below the bar",
+312554295,Survey III,2.105349,14.64,93.0,61.8,,,failed the full tests,two similar stars fit better than one
+316243777,Survey VI,3.875375,14.37,73.1,56.6,96.3,88.1,Ogiebo-135,
+316844500,Survey V,3.601423,14.57,76.1,55.1,68.7,51.1,"passed all tests, final odds below the bar",
+318944754,Survey V,3.549575,14.33,71.3,42.9,81.2,53.4,"passed all tests, final odds below the bar",
+319428649,Survey VI,3.693562,14.25,72.8,45.7,,,failed the full tests,Gaia and ZTF do not show the dip on the star at 5 sigma
+321897972,Survey V,3.804846,13.64,71.2,38.0,96.9,68.8,"passed all tests, final odds below the bar",
+323402384,Survey III,2.056392,14.96,92.9,61.2,88.5,51.7,"passed all tests, final odds below the bar",
+332368326,Survey V,3.307009,13.61,62.3,35.2,99.8,99.5,Ogiebo-130,
+336961287,Survey V,2.22559,13.88,86.2,53.2,,,left out of the full tests,RUWE of 1.96 in Gaia DR3
+346304854,Survey IV,2.155272,13.32,70.9,35.5,,,failed the full tests,two similar stars fit better than one
+349666370,Survey V,5.278124,13.61,70.0,49.9,84.5,59.7,"passed all tests, final odds below the bar",
+353485324,Survey V,4.566552,14.28,88.1,26.9,,,failed the full tests,companion larger than 2 Jupiter radii
+354418752,Survey IV,6.907603,14.41,89.4,66.7,87.9,65.1,"passed all tests, final odds below the bar",
+357868357,Survey V,2.348686,14.23,98.7,67.4,93.2,41.6,"passed all tests, final odds below the bar",99.2% and 75.1% with Gaia spectra that give a motion of the wrong sign; the final odds use the tides alone
+366639634,Survey III,1.933531,13.8,82.0,70.8,88.1,80.7,"passed all tests, final odds below the bar",
+366678144,Survey IV,4.019416,14.54,86.7,61.3,86.0,59.7,"passed all tests, final odds below the bar",
+366678547,Survey IV,4.020175,14.04,74.6,53.8,61.2,46.7,"passed all tests, final odds below the bar",
+367516240,Survey V,4.134245,13.98,73.4,47.0,84.4,57.7,"passed all tests, final odds below the bar",
+368273285,Survey V,2.346023,14.27,83.3,65.1,97.3,87.8,Ogiebo-125,
+368800506,Survey VI,2.526928,13.63,69.4,34.9,,,failed the full tests,Gaia and ZTF do not show the dip on the star at 5 sigma
+372394079,Survey V,3.186606,13.39,72.1,42.4,22.9,24.1,"passed all tests, final odds below the bar",
+373878027,Survey V,4.040715,14.21,66.7,45.0,98.0,86.7,Ogiebo-148,
+374270928,Survey V,3.277974,15.21,65.9,41.0,70.6,43.7,"passed all tests, final odds below the bar",
+374306777,Survey V,8.088506,13.57,65.4,46.6,98.6,89.9,Ogiebo-144,
+385342398,Survey III,1.835695,13.45,96.1,91.1,91.8,87.2,Ogiebo-145,
+393133361,Survey V,3.101144,15.24,71.2,53.2,21.9,30.5,"passed all tests, final odds below the bar",
+393997985,Survey V,3.707677,14.44,77.3,50.4,98.8,84.6,Ogiebo-133,
+396339342,Survey V,3.412495,14.76,69.5,37.2,63.3,34.3,"passed all tests, final odds below the bar",the Gaia spectra give a motion of the wrong sign; the final odds use the tides alone
+399625094,Survey V,4.102044,14.15,83.6,49.2,96.7,79.0,Ogiebo-149,
+400336357,Survey IV,3.766932,13.37,77.7,28.2,,,failed the full tests,two similar stars fit better than one
+400338632,Survey III,2.171557,13.97,84.2,27.9,,,failed the full tests,two similar stars fit better than one
+402894675,Survey IV,5.040303,14.38,78.5,56.2,77.4,54.4,"passed all tests, final odds below the bar",
+404469072,Survey VI,2.945184,13.42,73.3,51.9,,,left out of the full tests,the period is among the raw signals of two automatic searches (Crockett 2026; ExoMiner++ 2.0)
+408726999,Survey V,5.434693,14.74,65.5,45.7,90.1,65.5,"passed all tests, final odds below the bar",
+411582424,Survey IV,3.791158,14.56,80.2,43.2,,,left out of the full tests,RUWE of 5.07 in Gaia DR3
+416046185,Survey V,4.799214,13.64,75.1,25.2,99.9,99.3,Ogiebo-141,
+419918539,Survey V,3.799489,14.25,68.9,49.8,94.9,76.1,Ogiebo-134,
+428533060,Survey V,2.491055,13.95,87.3,48.5,99.9,99.6,Ogiebo-126,
+438200357,Survey VI,4.521461,14.6,84.7,45.7,70.1,36.5,"passed all tests, final odds below the bar",
+439942193,Survey III,1.305529,14.94,92.3,28.1,,,failed the full tests,companion larger than 2 Jupiter radii; size uncertain by more than 15%; two similar stars fit better than one
+440701239,Survey V,4.812735,14.93,78.3,53.3,72.1,49.5,"passed all tests, final odds below the bar",
+440768655,Survey VI,4.108604,14.05,92.3,66.3,96.0,90.7,"passed all tests, published first by Tous 2026",
+445073245,Survey VI,3.1687,14.39,74.4,39.9,,,failed the full tests,size uncertain by more than 15%; two similar stars fit better than one
+445380870,Survey V,4.349401,14.14,61.5,32.9,99.6,93.0,Ogiebo-150,
+445402672,Survey V,4.873079,14.1,71.9,40.7,69.3,39.4,"passed all tests, final odds below the bar",
+446079851,Survey V,3.365581,14.82,68.8,31.6,11.3,11.5,"passed all tests, final odds below the bar",
+446171342,Survey VI,5.809868,14.59,63.9,42.7,,,failed the full tests,Gaia and ZTF do not show the dip on the star at 5 sigma
+450027329,Survey VI,1.426109,15.26,82.1,50.3,,,failed the full tests,two similar stars fit better than one
+456036356,Survey IV,6.796517,14.9,64.2,32.6,58.9,30.4,"passed all tests, final odds below the bar",
+460002537,Survey V,3.584816,15.23,66.5,47.7,54.6,41.8,"passed all tests, final odds below the bar",
+461576834,Survey VI,4.076823,13.81,82.5,58.1,,,left out of the full tests,RUWE of 2.04 in Gaia DR3
+468293311,Survey IV,3.313795,14.71,86.7,57.0,70.5,45.0,"passed all tests, final odds below the bar",
+468697990,Survey III,1.124548,14.64,76.4,33.1,89.3,51.7,"passed all tests, final odds below the bar",
+469460976,Survey IV,7.135786,14.79,67.9,37.5,51.6,30.0,"passed all tests, final odds below the bar",
+470276362,Survey V,3.182969,13.64,90.3,25.3,,,failed the full tests,two similar stars fit better than one
+645561575,Survey VI,3.691834,14.46,85.9,46.5,,,failed the full tests,Gaia and ZTF do not show the dip on the star at 5 sigma; two similar stars fit better than one
+741741627,Survey VI,1.568296,14.95,79.9,40.6,,,failed the full tests,Gaia and ZTF do not show the dip on the star at 5 sigma; size uncertain by more than 15%
+1001109907,Survey IV,2.053736,14.0,83.4,36.3,,,failed the full tests,two similar stars fit better than one
+1400897859,Survey VI,2.827514,14.76,60.3,42.4,41.0,34.2,"passed all tests, final odds below the bar",
+1978857393,Survey IV,2.092912,14.9,86.7,64.7,,,failed the full tests,companion larger than 2 Jupiter radii; depth differs from color to color; two similar stars fit better than one
