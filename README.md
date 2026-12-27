@@ -41,6 +41,7 @@ This repository goes with five papers on alphaXiv. The first two were posted on 
 | Corrections | December 27, 2026 | Data Release 6: eleven more signals without proof of their place are on stars of the list of Knowles 2026. `published_signals.csv` and `published_signals_found_again.csv` now have them. `signals_without_proof_of_place.csv` now has two signals that we had left out by mistake, TIC 9058809 (planet odds of 0%) and TIC 171853490 (no odds). Its column of sizes has a new name, `odds_fit_radius_rjup`, because the sizes come from the fit of the odds program. `signals_second_look.csv` now calls TIC 353778520 by our own number, Ogiebo-90. The notes below now say which candidates have no RUWE in Gaia DR4. No candidate changed. |
 | Data Release 7 | December 27, 2026 | The Ogiebo Survey VII: full tests of 126 signals that had been just below our bar, the start of a second search of the northern sky in later TESS sectors, and a check of the star radii of all candidates. 30 candidates. `candidates.csv`, `signals_set_aside.csv` and `published_signals.csv` now cover all seven parts. |
 | Corrections | December 27, 2026 | Data Release 6: four signals in `signals_without_proof_of_place.csv` that we had called open were on other lists, and the table now says so: TIC 198204688 and 202385191 (Lastovka et al. 2026), TIC 352146955 (dhillonv10 2026 on SkyDex) and TIC 258918831 (a community candidate on ExoFOP). `published_signals.csv` now also names 28 signals that Data Releases 4 and 5 call open and that are on the list of Knowles 2026. `signals_set_aside.csv` has the signals of Survey VII that did not make the list. Ogiebo-117 is on a list that Erwan Tous posted on Zenodo about an hour before our sixth paper, and `candidates.csv`, `candidates_116_121.csv` and `published_signals.csv` now give him the credit. |
+| Data Release 8, first part | December 27, 2026 | The first signals of the next paper: 36 signals that have had the full tests since the seventh paper. Two of them are at our bar. |
 
 Later parts of the survey will be added here as new data releases. Published files are not changed without a note in this table.
 
@@ -140,6 +141,12 @@ The Ogiebo Survey VII went back to signals that had been just below our bar, and
 - `star_check.csv`: the radius of every star from its 2MASS brightness beside the one that we use, the LAMOST values where there are any, and the parallaxes and RUWE values of Gaia DR3 and DR4. For the candidates of Survey VII only the RUWE is given.
 - `published_signals_found_again.csv`: signals of the second search that others have published.
 - `transit_times.csv`, `single_dips.csv`, `second_check_by_sector.csv` and `third_check_results.csv`: the timing, the single dips, the second check and the third check, as in Data Releases 3 and 5.
+
+## Data Release 8, first part
+
+The search goes on. This release will grow until the next paper is out.
+
+- `signals_checked_december_27.csv`: 36 signals that have had the full tests since the seventh paper, one row per star. They come from the last fields of sectors 52 and 47 of the second search, from a gentler rule for the fields of sectors 47 and 50 to 52, and from older signals whose first planet odds were between 50 and 60%. The table has position, period, transit time, size, test results, planet odds and what became of each. Seventeen failed a test. Two are at our bar: TIC 150477269 and TIC 16698008. They get their numbers in the next paper. On the morning of December 27 we knew of no earlier report of them: we had looked in the lists that the seventh paper names, on SkyDex, and in the text files of 109 deposits that Zenodo had received since December 25.
 
 ## Light curves
 
