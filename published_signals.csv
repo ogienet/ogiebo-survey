@@ -84,8 +84,8 @@ tic,our_period_d,passed_our_tests,same_star,published_by,source,note
 194530060,2.576140,automatic round only,yes,Kim 2026a,https://doi.org/10.5281/zenodo.25491300,
 99435196,6.339101,yes,yes,Kim 2026b,https://doi.org/10.5281/zenodo.25536206,
 115551601,4.610335,automatic round only,yes,dhillonv10 2026 (SkyDex),https://skydex.org/tic-115551601-01,
-468784322,2.742997,automatic round only,yes,Crockett 2026,https://doi.org/10.5281/zenodo.23934729,
-408325268,4.721984,automatic round only,yes,Daniel 2026,https://doi.org/10.5281/zenodo.25209741,
+468784322,2.742997,automatic round only,no,Crockett 2026,https://doi.org/10.5281/zenodo.23934729,listed under the number of a neighbor. Star Discovery AI 2026 (https://doi.org/10.5281/zenodo.25315937) calls it an eclipsing binary
+408325268,4.721984,automatic round only,yes,Binnenfeld et al. 2026 (Gaia DR4),https://arxiv.org/abs/2612.03385,"published period 0.6331 days, corrected to 4.7220 days by Daniel 2026 (https://doi.org/10.5281/zenodo.25209741)"
 276931944,4.120149,automatic round only,yes,jonathanbreitg 2026 (LessWrong),https://www.lesswrong.com/posts/kdybMpcFJ5iwCDJsd/how-i-discovered-an-exoplanet-and-the-science-apocalypse,
 408397376,4.518975,automatic round only,yes,jonathanbreitg 2026 (LessWrong),https://www.lesswrong.com/posts/kdybMpcFJ5iwCDJsd/how-i-discovered-an-exoplanet-and-the-science-apocalypse,
 224714022,3.312277,automatic round only,yes,jonathanbreitg 2026 (LessWrong),https://www.lesswrong.com/posts/kdybMpcFJ5iwCDJsd/how-i-discovered-an-exoplanet-and-the-science-apocalypse,

@@ -3,7 +3,7 @@ import sys; sys.path.insert(0,'/home/claude/v5')
 import numpy as np,pandas as pd,matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt; import mk5 as M
 RJ=71492e3; AU=1.495979e11; ax1=lambda R,Ms,P,mp=1.:(lambda e:(1+7/6*e)/(1-5/6*e))(1.5*(Ms*1047.57/mp)*(R*RJ/((Ms*(P/365.25)**2)**(1/3)*AU))**3)
 def draw(panel_letter,check_figure,out='/home/claude/v5/fig2.png'):
-    T=M.T; old=pd.read_csv('/home/claude/night/repo/candidates.csv'); old=old[old.period_d.notna()]; o1=old[[int(str(x).split('-')[1])<=56 for x in old.name]]; o4=old[[int(str(x).split('-')[1])>56 for x in old.name]]
+    T=M.T; old=pd.read_csv('/home/claude/night/repo/candidates.csv'); old=old[old.period_d.notna()&(old.data_release<5)]; o1=old[[int(str(x).split('-')[1])<=56 for x in old.name]]; o4=old[[int(str(x).split('-')[1])>56 for x in old.name]]
     p=pd.read_csv('/home/claude/data/pscomp.csv'); k=p[(p.discoverymethod=='Transit')&p.pl_orbper.between(.6,10)&p.pl_radj.between(.65,2.2)]
     c=max(abs(ax1(r.planet_radius_rjup,r.star_mass_msun,r.period_d)-r.axis_ratio_at_1_mjup) for r in old.itertuples()); assert c<.004,c
     new=T.loc[M.ORDER]; OR='#C2410C'; BL='#1D4ED8'; TE='#0F766E'; GR='#BDBDBD'

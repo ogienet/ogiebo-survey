@@ -46,3 +46,6 @@ tic,period_d,status,reason
 191549686,2.69501,Open,"Its size is uncertain by 18%, just above our limit."
 416457649,3.04249,Open,Two similar stars fit slightly better than one. Its Gaia spectra are very noisy.
 95954910,2.25432,Open,"Gaia DR4 sees a second star 0.35 arcseconds away and 3.5 magnitudes fainter, and it gives no RUWE for the main star. In DR3 the RUWE was 1.92, above our limit of 1.6. The margin against a hidden pair is 5.0."
+99435196,6.33911,Published,Posted by Kim on Zenodo first. Passes every test here.
+468905918,2.25926,Published,The TESS Ten Thousand list of Kostov et al. (2025) calls it an eclipsing binary. Passes every test here.
+470889000,2.23452,Published,On the list of transit candidates from Gaia DR4. Passes every test here.

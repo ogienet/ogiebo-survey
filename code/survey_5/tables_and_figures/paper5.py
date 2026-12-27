@@ -49,7 +49,9 @@ The sample is again every star with a TESS magnitude of 13.3 to 15.4 and a Gaia 
 
 One detail is new. Our own fits leave out dips that TESS covered by less than half and dips under strong scattered light, when a tenth of the sky readings around the dip exceed 2.5 times the median of the sector. For a few stars such dips had moved the transit time of a sector by 20 to 40 minutes. The third check already had such a rule. We ran the new rule over the 81 earlier candidates as well. No period moves by more than 1.9 times its error, and the transit times fit straight lines better, with a total χ² of 577 instead of 694 for 512 degrees of freedom. So the periods in the first two papers stand.
 
-**The order of the steps.** As in Surveys III and IV, an automatic round of the tests came first. It left {C['round_all']} signals, and {C['round_new']} of them were neither on our lists of published planets and candidates nor known from our earlier papers. For each of these we estimated the odds that it is a planet (Section 5){H['odds_missing']}. For {C['good']} signals the odds were 90% or more and the cautious odds 70% or more. These went on to the full tests and to two more checks. {H['steps_result']} The other signals are in the appendix.
+{H['badsec']}
+
+**The order of the steps.** As in Surveys III and IV, an automatic round of the tests came first. It left {C['round_all']} signals, and {C['round_new']} of them were neither on our lists of published planets and candidates nor known from our earlier papers. For each of these we estimated the odds that it is a planet (Section 5){H['odds_missing']}. For {C['good']} signals the odds were 90% or more and the cautious odds 70% or more, both rounded to whole percent. These went on to the full tests and to two more checks. {H['steps_result']} The other signals are in the appendix.
 
 **Second check.** As in the first paper, a second instance of the same AI model ran its own code for the same tests. It places the lost light within {X['off_max'][1]} arcseconds of every candidate, a seventh of a TESS pixel. {H['second']} As in the first paper, Table 3 uses its TESS photometry for the planet sizes, so the agreement in size tests only the fit. The periods come from our own.
 
@@ -138,6 +140,8 @@ These are planet candidates, not confirmed planets.
 **Data.** Every measurement comes from public archives: MAST for TESS images and light curves, the ESA Gaia archive, the ZTF public data release, LAMOST Data Release 12, VizieR and ExoFOP. Data Releases 1 to 4 of the Ogiebo Survey, which cover the first two papers, are public at [github.com/ogienet/ogiebo-survey](https://github.com/ogienet/ogiebo-survey). {H['release']}
 
 **Acknowledgments.** This work uses data from the TESS mission, funded by NASA's Science Mission Directorate; from the ESA mission Gaia, processed by the Gaia Data Processing and Analysis Consortium; from the Zwicky Transient Facility, supported by the U.S. National Science Foundation and an international partnership; and from the Guoshoujing Telescope (LAMOST), a project of the Chinese Academy of Sciences. It made use of the NASA Exoplanet Archive and the Exoplanet Follow-up Observation Program website, both operated by Caltech under contract with NASA, of the AAVSO International Variable Star Index, and of the VizieR catalogue service, operated at CDS, Strasbourg, France. Software: astropy, batman, emcee, matplotlib, numpy, pandas and scipy.
+
+{H['versions']}
 
 ## Appendix: signals set aside
 

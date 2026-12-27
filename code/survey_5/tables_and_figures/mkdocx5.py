@@ -10,7 +10,7 @@ f1=f'![Transit curves of {a[0]} to {a[c-1]}]({D}fig1a.png)\n\n{cap}'
 if n>c: f1+=f'\n\n![Transit curves of {a[c]} to {a[-1]}]({D}fig1b.png)\n\nFigure 1, continued. {a[c]} to {a[-1]}.'+(f" The candidates from {wk[0]} on are weak." if len(wk)>1 and a.index(wk[0])>=c else '')
 assert s.count('{{FIG1}}')==1 and s.count('{{FIG2}}')==1; s=s.replace('{{FIG1}}',f1).replace('{{FIG2}}',f'![Period and radius, and the predicted stretch, of all candidates]({D}fig2.png)')
 s='\n'.join(re.sub(r' ± ','\u00a0±\u00a0',l) if l.startswith('|') else l for l in s.split('\n'))
-open(D+'doc/full.md','w').write(f'# {TITLE}\n\nDec 26, 2026 · Jason Peyton\n\nOgiebo Survey, Long Beach, California · ogiebo@gmail.com · [ORCID 0009-0000-3123-2144](https://orcid.org/0009-0000-3123-2144)\n\n'+s)
+open(D+'doc/full.md','w').write(f'# {TITLE}\n\nDecember 26, 2026, version 2 (first posted the same day) · Jason Peyton\n\nOgiebo Survey, Long Beach, California · ogiebo@gmail.com · [ORCID 0009-0000-3123-2144](https://orcid.org/0009-0000-3123-2144)\n\n'+s)
 f=D+'doc/Ogiebo Survey V.docx'; subprocess.run(['pandoc','-f','gfm','-t','docx',D+'doc/full.md','-o',f],check=True)
 d=docx.Document(f)
 for x in d.inline_shapes: r=x.height/x.width; x.width=Inches(6.95); x.height=int(Inches(6.95)*r)
