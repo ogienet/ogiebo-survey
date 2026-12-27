@@ -7,7 +7,8 @@ def sg(v,n=0): r=f"{abs(v):.{n}f}"; return (MN if v<0 and float(r)!=0 else '')+r
 import json; sys.path.insert(0,'/home/claude/v5'); from bases import B as BASES
 FIRST=83   # the numbers go on from Ogiebo-82
 T=pd.read_csv('/home/claude/v5/table.csv').set_index('tic')
-O_=pd.read_csv('/home/claude/v5/odds.csv').drop_duplicates('tic',keep='last').set_index('tic'); ODDS={t:(100*O_.planet[t],100*O_.cautious[t]) for t in T.index}
+O_=pd.read_csv('/home/claude/v5/odds_final.csv').set_index('tic');   # with the final masses, the Gaia spectra raised by 0.59 of their error
+ODDS={t:(100*O_.planet[t],100*O_.cautious[t]) for t in T.index}
 def _cat(f): return pd.concat([pd.read_csv(f'/home/claude/{v[1]}/data/{f}') for v in BASES.values() if os.path.exists(f'/home/claude/{v[1]}/data/{f}')])
 def hidden(): return _cat('fine.csv').groupby('tic').tot2.min().to_dict()
 _h=hidden(); W={t for t in T.index if _h[t]<9}

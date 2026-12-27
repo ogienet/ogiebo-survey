@@ -1,11 +1,12 @@
 # Data Release 4: the 26 candidates of the Ogiebo Survey IV, in the same form as Data Release 3
 import sys, os, json, pickle, shutil, numpy as np, pandas as pd
 sys.path.insert(0,'/home/claude/np'); sys.path.insert(0,'/home/claude/s4'); import mk4 as M
-O='/home/claude/s4/dr4/'; LCD='/home/claude/s4/dr4_lc/'; T=M.T; NAME=M.NAME; B={t:T.base[t] for t in M.ORDER}; HP=M.hidden(); S2=M.small()
+O='/home/claude/s4/dr4n/'; LCD='/home/claude/s4/dr4n_lc/'; [os.makedirs(x,exist_ok=True) for x in (O,LCD)]; T=M.T; NAME=M.NAME; B={t:T.base[t] for t in M.ORDER}; HP=M.hidden(); S2=M.small()
 SK={'np':'skeptic6','np2':'skeptic8'}; S3={'np':'skeptic7','np2':'skeptic9'}; cat=lambda f:pd.concat([pd.read_csv(f'/home/claude/{d}/{f}') for d in ('skeptic7','skeptic9')]).drop_duplicates('tic',keep='last').set_index('tic')
 f3=pd.concat([pd.read_csv(f'/home/claude/{b}/work/final3.csv').assign(base=b) for b in ('np','np2')]); f3=f3[[B.get(t)==b for t,b in zip(f3.tic,f3.base)]].set_index('tic'); sm=cat('data/small.csv'); sh=cat('data/share.csv'); main=pd.read_csv('/home/claude/merge/pkg_v2/data/candidates.csv')
+BAD={325056068:[17]}   # a dip more than 4 sigma off the star's other sectors
 def usable(t):
-    R=pd.read_csv(f'/home/claude/{SK[B[t]]}/out/{t}_sectors.csv'); ok=(R.edap<1)&(R.wcs_dx.abs()<0.35)&(R.wcs_dy.abs()<0.35); return R,ok
+    R=pd.read_csv(f'/home/claude/{SK[B[t]]}/out/{t}_sectors.csv'); ok=(R.edap<1)&(R.wcs_dx.abs()<0.35)&(R.wcs_dy.abs()<0.35)&~R.sec.isin(BAD.get(t,[])); return R,ok
 rows=[]
 for t in M.ORDER:
     d=T.loc[t]; f=f3.loc[t]; v=lambda c,p='A_':round(f[p+c],2) if pd.notna(f['A_'+c]) and f['eA_'+c]<3 else ''; aR=(f.rho*(d.P*86400)**2*6.674e-8/(3*np.pi))**(1/3); R,ok=usable(t); tot=sm.tot[t]; c15=sh.c15[t] if t in sh.index else np.nan
@@ -18,8 +19,8 @@ S=[]
 os.chdir('/home/claude/np'); from stageC2 import series; os.chdir('/home/claude/s4')
 for k in M.ORDER:
     R,ok=usable(k); x=R[['sec','cad_s','nev','dap','edap','dprf','edprf','offE','eE','offN','eN']].copy(); x.insert(0,'tic',k); x.insert(0,'name',NAME[k]); x['used_in_fit']=ok.values; S.append(x); out=[]; L=np.load(f'/home/claude/{SK[B[k]]}/out/{k}_lc.npy')
-    for r in R[ok].itertuples():
-        l=L[L[:,2]==r.sec]; dd=np.diff(l[:,1]); s=1.4826*np.median(np.abs(dd-np.median(dd)))/np.sqrt(2); out.append(pd.DataFrame(dict(bjd_tdb=np.round(l[:,0]+2457000,5),band='TESS',relative_flux=np.round(l[:,1],5),error=round(s,5),exposure_s=round(r.cad_s),tess_sector=int(r.sec),depth_scale=round(r.dprf/r.dap,3))))
+    for r in R[ok|R.sec.isin(BAD.get(k,[]))].itertuples():
+        l=L[L[:,2]==r.sec]; dd=np.diff(l[:,1]); s=1.4826*np.median(np.abs(dd-np.median(dd)))/np.sqrt(2); out.append(pd.DataFrame(dict(bjd_tdb=np.round(l[:,0]+2457000,5),band='TESS',relative_flux=np.round(l[:,1],5),error=round(s,5),exposure_s=round(r.cad_s),tess_sector=int(r.sec),depth_scale=round(r.dprf/r.dap,3) if int(r.sec) not in BAD.get(k,[]) else '')))
     zf=f'/home/claude/{B[k]}/work/ztf/{k}.pkl'; z=pickle.load(open(zf,'rb')) if os.path.exists(zf) else None
     for fid,bn in ((1,'ZTF_g'),(2,'ZTF_r'),(3,'ZTF_i')):
         s=series(z,fid) if z is not None else None

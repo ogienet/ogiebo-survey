@@ -89,7 +89,7 @@ The {N} candidates circle their stars in {X['Pmin']:.2f} to {X['Pmax']:.2f} days
 
 We used the two methods of the first paper: the wave of brightness that a companion's tide raises on its star ([Shporer 2017]({AX}1703.00496)), and the motion of the star in stacked Gaia spectra. For {num(len(X['below80']))} of the {N} candidates, {H['b80']}, they exclude a companion of 80 Jupiter masses at 3σ (Table 4). That is about the mass at which a body becomes a star. The upper end for a planet is usually set at 13. {H['tight']} All these limits hold for a body that circles the star we see on a round orbit, not for a hidden pair.
 
-**Table 4. Companion mass estimates, in Jupiter masses, two comparisons, and planet odds.** Negative masses count as zero in the limits. The column from Gaia spectra lies too low on average, by {H['bias']} of its error over all candidates of the survey, and we have not corrected it. {H['bias2']} {H['weak_tides']} The small-star column says how much better a planet fits than a star of the companion's size, from the combined mass and the missing second eclipse. {H['bias3']} The hidden-pair column says how much better a planet fits than a hidden pair of stars, and values below 9 mark weak candidates.
+**Table 4. Companion mass estimates, in Jupiter masses, two comparisons, and planet odds.** Negative masses count as zero in the limits. The column from Gaia spectra lies too low on average, by {H['bias']} of its error over all candidates of the survey, and we have not corrected it. {H['bias2']} {H['weak_tides']} The small-star column says how much better a planet fits than a star of the companion's size, from the combined mass and the missing second eclipse. {H['bias3']} The hidden-pair column says how much better a planet fits than a hidden pair of stars, and values below 9 mark weak candidates. The planet odds use the combined masses with the Gaia spectra raised by 0.6 of their error.
 
 {J['t5']}
 
@@ -99,7 +99,7 @@ We used the two methods of the first paper: the wave of brightness that a compan
 
 ### Planet odds
 
-The odds come from the method of the first paper. For each signal we drew millions of random systems of eleven kinds, weighted each by how common its kind is and by how well it fits the data, and took the share that falls on planets of the star we see. The cautious odds assume fewer planets, more pairs of stars and larger errors. We worked out both before the full tests, and they leave out the masses from the Gaia spectra. {H['odds_notes']}
+The odds come from the method of the first paper. For each signal we drew millions of random systems of eleven kinds, weighted each by how common its kind is and by how well it fits the data, and took the share that falls on planets of the star we see. The cautious odds assume fewer planets, more pairs of stars and larger errors. The choice of the signals for the full tests (Section 3) used mass limits from the automatic round, without the Gaia spectra. The odds in Table 4 use the final masses, as its note says. {H['odds_notes']}
 
 {H['odds']} The odds rest on assumed rates, and nobody outside this project has checked the method. They do not confirm a planet.
 
