@@ -35,7 +35,7 @@ if __name__=='__main__':
             f=F.loc[t]; g=G.loc[t]
             try:
                 V,L,p=run(t,f'work/rvs_{t}.zip',int(f.dr4),g.P,g.t0,tset(f.teff,f.logg)); s=L.sum(0); j=s.argmax(); sig=s[j]-np.median(s)
-                Gm,K,Z=post(V,L,p,Kmax=120,dK=3); pk=np.exp(Z-Z.max()).sum(0); pk/=pk.sum(); c=np.cumsum(pk); q=[float(np.interp(x,c,K)) for x in (.5,.16,.84,.025,.975,.0015,.9985)]
+                Gm,K,Z=post(V,L,p,Kmax=120,dK=3); pk=np.exp(Z-Z.max()).sum(0); pk/=pk.sum(); c=np.cumsum(pk); q=[float(np.interp(x,c,K+(K[1]-K[0])/2)) for x in (.5,.16,.84,.025,.975,.0015,.9985)]
                 M=f.mfl; Kstar=28.4329e-3*83.8*(M+.08)**(-2/3)*(g.P/365.25)**(-1/3); a=np.abs(K-Kstar).argmin(); z0=np.log(np.exp(Z-Z.max()).sum(0)); r=dict(tic=t,n=len(p),v=V[j],stack=sig,K=q[0],K16=q[1],K84=q[2],K975=q[4],K9985=q[6],Kstar=Kstar,dlnL_star=z0.max()-z0[a],Mmax3=q[6]/Kstar*83.8,Mmax2=q[4]/Kstar*83.8); R=[x for x in R if x['tic']!=t]+[r]; pd.DataFrame(R).to_csv(out,index=False)
                 print(f"{t} n={len(p)} stack v={V[j]:.0f} (strength {sig:.0f}; Gaia rv {f.rv:.1f}+-{f.erv:.1f}) K={q[0]:.1f} [{q[1]:.1f},{q[2]:.1f}] 3sig<{q[6]:.1f} km/s | smallest star would give K={Kstar:.1f}: disfavoured by dlnL={r['dlnL_star']:.1f} | mass 2sig<{r['Mmax2']:.0f} 3sig<{r['Mmax3']:.0f} MJ",flush=True)
             except Exception as e: print(t,'ERR',repr(e)[:150],flush=True)

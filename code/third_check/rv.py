@@ -30,7 +30,7 @@ if __name__=='__main__':
         rc=[c for c in r.columns if 'rad' in c.lower() or c.startswith('rv')]; 
         if tic==113955503: print(rc)
         T,L,k=epochs(tic); np.savez(f'{O}rvL_{tic}.npz',T=T,L=L); S=L.sum(0); j=S.argmax(); flat=np.median(S); best=V[L.argmax(1)]; pk=L.max(1)-np.median(L,1)
-        K=np.arange(-150,151,5.); G=np.arange(V[j]-60,V[j]+61,4.); Z=lnK(T,L,P,T0,K,G); p=np.exp(Z-Z.max()).sum(1); p/=p.sum(); c=np.cumsum(p); q=lambda x: np.interp(x,c,K); i0=np.abs(K).argmin(); g0=Z.max()-Z[i0].max()
+        K=np.arange(-150,151,5.); G=np.arange(V[j]-60,V[j]+61,4.); Z=lnK(T,L,P,T0,K,G); p=np.exp(Z-Z.max()).sum(1); p/=p.sum(); c=np.cumsum(p); q=lambda x: np.interp(x,c,K+(K[1]-K[0])/2); i0=np.abs(K).argmin(); g0=Z.max()-Z[i0].max()
         a=(74.6*MS[tic]*P**2)**(1/3); mj=lambda KK: KK*1000/28.43*(MS[tic])**(2/3)*(P/365.25)**(1/3)
         Z2=lnK(T,L,2*P,T0,K,G); Z3=lnK(T,L,2*P,T0+P/2,K,G); rng=np.random.default_rng(1); nul=[]
         for _ in range(60): z=lnK(T,L,P,T0+rng.uniform()*P,K[::3],G[::3]); nul.append(z.max()-z[np.abs(K[::3]).argmin()].max())

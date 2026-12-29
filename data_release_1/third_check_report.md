@@ -149,6 +149,8 @@ Line broadening in the Gaia RVS epoch spectra (new): 113955503 has v sin i <= 10
 - No non-single-star, eclipsing-binary, compact-companion or resolved-pair entry for any of the seven. ipd_frac_multi_peak 0, blended 0 and excess noise 0 for the six normal solutions; RUWE 0.93-1.01.
 - Epoch velocities: Gaia's statistics table reports scatter 4.6 and 3.7 times the errors for 88776521 and 145752521. This is not motion: 12 of 28 and 10 of 23 epoch values are false peaks (up to +-950 km/s) in spectra with S/N about 1 per epoch. Working from the spectra themselves:
 
+Note of December 28, 2026: `rv.py` read these speeds half a step of its grid (2.5 km/s) too low, so the speeds and the mass limits in this table are too low. The program is repaired; the table is left as it was. The small-star scores are not affected.
+
 | TIC | K at P (km/s, 68%) | companion mass 2 sig / 3 sig (MJ) |
 |---|---|---|
 | 113955503 | -2.6 [-4.3,-0.8] | 0 / 16 (0 = data prefer no motion) |

@@ -100,7 +100,7 @@ tic,found_in,period_d,tess_mag,first_odds_pct,first_cautious_odds_pct,final_odds
 385342398,Survey III,1.835695,13.45,96.1,91.1,91.8,87.2,Ogiebo-145,
 393133361,Survey V,3.101144,15.24,71.2,53.2,21.9,30.5,"passed all tests, final odds below the bar",
 393997985,Survey V,3.707677,14.44,77.3,50.4,98.8,84.6,Ogiebo-133,
-396339342,Survey V,3.412495,14.76,69.5,37.2,63.3,34.3,"passed all tests, final odds below the bar",the Gaia spectra give a motion of the wrong sign; the final odds use the tides alone
+396339342,Survey V,3.412495,14.76,69.5,37.2,63.3,34.3,"passed all tests, final odds below the bar",the Gaia spectra give a motion of the wrong sign; the final odds use the tides alone; after a correction of our code the motion is 2.96σ just below our limit; a fresh fit is needed
 399625094,Survey V,4.102044,14.15,83.6,49.2,96.7,79.0,Ogiebo-149,
 400336357,Survey IV,3.766932,13.37,77.7,28.2,,,failed the full tests,two similar stars fit better than one
 400338632,Survey III,2.171557,13.97,84.2,27.9,,,failed the full tests,two similar stars fit better than one

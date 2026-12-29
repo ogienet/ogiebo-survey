@@ -23,6 +23,6 @@ if __name__=='__main__':
     V,L,p=run(393946979,'/home/claude/east/work/EPOCH_SPECTRUM_RVS.csv',1505354945981466496,1.12014983,1739.38426,tm); np.savez('/home/claude/east/work/rvk_393946979.npz',V=V,L=L,p=p)
     s=L.sum(0); j=s.argmax(); print('stack, no orbital motion: best v',V[j],'dlnL over median',s[j]-np.median(s)); q=V[(s[j]-s)<0.5]; print(' 1-sigma',q.min(),q.max()); print('phases ok',np.isfinite(p).sum(), np.histogram(p,bins=[-.5,-.25,0,.25,.5])[0])
     G,K,Z=post(V,L,p); a,b=np.unravel_index(Z.argmax(),Z.shape); print('best gamma,K',G[a],K[b],'lnL gain over K=0:',Z.max()-Z[:,np.abs(K).argmin()].max())
-    pk=np.exp(Z-Z.max()).sum(0); pk/=pk.sum(); cdf=np.cumsum(pk); print('K median %.1f, 68%% [%.1f,%.1f], 95%% [%.1f,%.1f], 99.7%% [%.1f,%.1f] km/s'%tuple(np.interp(x,cdf,K) for x in (.5,.16,.84,.025,.975,.0015,.9985)))
+    pk=np.exp(Z-Z.max()).sum(0); pk/=pk.sum(); cdf=np.cumsum(pk); print('K median %.1f, 68%% [%.1f,%.1f], 95%% [%.1f,%.1f], 99.7%% [%.1f,%.1f] km/s'%tuple(np.interp(x,cdf,K+(K[1]-K[0])/2) for x in (.5,.16,.84,.025,.975,.0015,.9985)))
     np.savez('/home/claude/east/work/rvkpost_393946979.npz',G=G,K=K,Z=Z,pk=pk)
     # injection check: what would a 0.12 Msun companion (K=25 km/s) look like?

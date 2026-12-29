@@ -63,7 +63,7 @@ tic,period_d,status,reason
 95954910,2.25432,Open,"A second star lies 0.35 arcseconds away, 3.5 magnitudes fainter. It was open in the third paper too."
 171196458,3.02460,Rejected,"Its Gaia spectra swing by 27 ± 5 km/s with the period of the dips. No planet does that. The tides show no heavy companion (1 ± 14 Jupiter masses), so the cause of the swing is unclear."
 259413165,1.76850,Rejected,Two similar stars fit the dips and the Gaia spectra better than one.
-357868357,2.34869,Open,"With the final masses its odds are 99% and 75%. But they rest on Gaia spectra that give a motion of the wrong sign, at 3.4σ. From the tides alone the odds are 93% and 42%."
+357868357,2.34869,Open,"With the final masses its odds are 99% and 75%. But they rest on Gaia spectra that give a motion of the wrong sign, at 3.3σ. From the tides alone the odds are 93% and 42%."
 121528789,2.35809,Rejected,With all TESS data almost no dip is left.
 312554295,2.10530,Rejected,Two similar stars fit the dips and the Gaia spectra better than one.
 323402384,2.05639,Open,"It passes all tests, but its final odds are 88% and 52%."
